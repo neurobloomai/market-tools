@@ -72,6 +72,14 @@ TIERS = {
     'ARM': 2, 'COIN': 2,
     'BE': 3, 'AAOI': 3, 'CRDO': 3, 'ALAB': 3, 'MRVL': 3,
     'SEZL': 3, 'DAVE': 3,  # the two highest-beta names in the full UNIVERSE/WATCHLIST sweep (6.60, 4.08) -- higher than everything else in this tier
+    # Added 2026-11-28 -- checked MS/C/BLK as financial-sector liquidity candidates
+    # against the already-tracked GS. MS and C both confirmed genuinely liquid at the
+    # money (MS ATM OI 2,805/vol 332 -- actually MORE liquid than GS's own best reading
+    # of 74 OI; C ATM OI 580/vol 468, consistent 147-789 OI across the whole near-ATM
+    # range, no zero-OI strikes). BLK checked and explicitly NOT added -- ATM OI only 1,
+    # maxes at 12 across the whole chain, several strikes at zero, spreads as wide as
+    # 32% -- thinner than even LITE, which was excluded from this same list the same day.
+    'MS': 3, 'C': 3,
 }
 
 
