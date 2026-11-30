@@ -303,6 +303,7 @@ def get_signal_detail(ticker):
 UNIVERSE = [
     'AAPL','MSFT','META','NVDA','GOOGL','V','MA','UNH','LLY','JPM',
     'JNJ','PG','HD','ABBV','MRK','TMO','ACN','AVGO','TXN',
+    'UL',    # Unilever — global consumer staples portfolio (Dove, Knorr, Hellmann\'s, Vaseline, Lipton, Ben & Jerry\'s); massive brand moat + global distribution scale across developed and emerging markets; clean pass across every gate -- D/EV 0.187 (close to the 0.20 ceiling, less room than most clean passes, but clears), OM 20.0%, NM 18.3%, ROE 31.9%, FCF yield +4.8%; grade A; PE only 13.3x (fwd 16.9x); RevG essentially flat (TTM +0.5%, fy1 fwd +7.2%) -- classic large, mature consumer-staples compounder profile, not a growth story; price +5.0% vs 200d MA, mild extension, not stretched; short interest/days-to-cover both null, likely a data-coverage gap for this UK/Netherlands-domiciled ADR, not a real signal; added UNIVERSE 2026-11-30
     'QCOM','DHR','AMAT','LRCX','KLAC','MCHP','ADI','SNPS','CDNS',
     'NXPI',                       # NXP Semiconductors — auto semiconductor leader (EV power management, ADAS radar processing, V2X communication, secure NFC/payments); every EV has 2-3x NXP content vs ICE; Qualcomm bid $44B for them (blocked by China regulators) — tells you the franchise quality; GrossM 56.1%, OM 30.4%, NM 22.6%, ROE 27.9%, FCF 6.0%, D/EV 16.2%, RevG 19.5%; 6/6 gates; A+; fwdPE 12.9x cheap for this quality (market pricing it as commodity chipmaker, not EV content compounder); added 2026-08-12
     'CRM','NOW','FTNT','PANW',
