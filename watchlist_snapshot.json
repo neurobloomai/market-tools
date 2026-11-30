@@ -15,6 +15,17 @@
     "note": "[LOCKED] Gilead Sciences \u2014 HIV/HCV franchise (Biktarvy, Descovy) + Veklury (remdesivir) + oncology (Trodelvy, Yescarta via Kite); mechanically fails the quality filter on a real TTM/MRQ margin disagreement, same category as the NTNX/INVA/ZM pattern: TTM net_margin -12.5% (ROE -22.4% to match) is dragged hugely negative by a single aberrant quarter -- Q2 2026 (ended 2026-06-30) posted a -$10.5B net loss on $7.8B revenue, almost certainly a one-time charge (litigation settlement or impairment, not independently confirmed here) -- while every OTHER quarter in the trailing year was solidly profitable: Q3'25 $3.05B, Q4'25 $2.18B, Q1'26 $2.02B, and the MOST RECENT quarter (Q3'26, ended 2026-09-30) posted $2.429B net income on $8.3B revenue, a genuinely healthy ~29.3% net margin. Everything else actually clears cleanly: D/EV 0.116, OM 38.2%, GrossM 79.9%, FCF yield +5.0% (real, positive, unaffected by the one-time charge), ROA 13.5% positive (agrees with the real-business read, disagrees with the artifact-distorted ROE); RevG +6.8% modest but real; fwdPE 16.8x cheap for the margin profile; short interest negligible (1.7%/3.6d); price already +20.5% vs 200d MA, not a depressed entry. [LOCKED] per the standing margin-artifact rule -- WATCHLIST not UNIVERSE regardless of how clean the underlying business looks; gate to UNIVERSE: the TTM figure rolling the Q2'26 charge out of the trailing window (naturally resolves within ~2 more quarters) with no new one-time hits in the meantime; added 2026-11-17",
     "grade": "A"
   },
+  "DIS": {
+    "fails": [
+      [
+        "ROE/ROA",
+        "ROE 8.0% / ROA 4.8%",
+        "\u2265 10% / \u2265 15%"
+      ]
+    ],
+    "note": "Walt Disney Company \u2014 diversified media/entertainment: Parks & Experiences, Studios (Marvel/Pixar/Lucasfilm/Fox IP), Direct-to-Consumer (Disney+/Hulu/ESPN+), Linear Networks (ESPN/ABC); discretionary override, mechanically fails the quality filter on ROE/ROA, not a hairline miss: ROE 8.0% (gate \u226510%), ROA 4.8% (gate \u226515%), both real misses rather than rounding distance. Everything else clears cleanly: D/EV 0.188 (just under the 0.20 gate), OM 19.3%, NM 8.7%, GrossM 37.6%, FCF yield +2.4% positive, fwdPE 15.9x reasonable, short interest negligible (1.2%/2.4d). Cause is structural, not a one-time artifact (contrast with the GILD/NTNX/INVA/ZM margin-artifact pattern above) \u2014 decades of goodwill from the Pixar/Marvel/Lucasfilm/Fox megadeals permanently inflates the balance sheet denominator, and Parks is capital-intensive, both durably depressing ROE/ROA independent of how the underlying business is actually performing; price $118.95, +15.0% vs 200d MA, moderately extended but not stretched. Added on discretionary override despite the real (not hairline) filter fail \u2014 logged as an override against the mechanical signal, not a redefinition of the gate; gate to UNIVERSE: ROE/ROA improving as the legacy-acquisition goodwill amortizes further and/or buybacks shrink the equity base, or a reassessment that the structural ROE/ROA ceiling here is permanent enough to just keep this WATCHLIST-only; added 2026-11-23",
+    "grade": "B"
+  },
   "TCMD": {
     "fails": [
       [
@@ -30,27 +41,27 @@
     "fails": [
       [
         "Op Margin",
-        "-23.8%",
+        "-41.7%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "-76.9%",
+        "-39.9%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -87.2% / ROA -22.2%",
+        "ROE -72.5% / ROA -17.3%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
-        "-2.1%",
+        "-1.5%",
         "> 0%"
       ],
       [
         "P/E",
-        "172.3x",
+        "220.2x",
         "\u2264 100x"
       ]
     ],
@@ -61,12 +72,12 @@
     "fails": [
       [
         "Op Margin",
-        "5.2%",
+        "1.5%",
         "\u2265 10%"
       ],
       [
         "ROE/ROA",
-        "ROE 6.2% / ROA 0.5%",
+        "ROE 7.6% / ROA 0.4%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -76,9 +87,24 @@
   "MELI": {
     "fails": [
       [
+        "Debt/EV",
+        "0.209",
+        "\u2264 0.20"
+      ],
+      [
         "Op Margin",
-        "6.7%",
+        "7.4%",
         "\u2265 10%"
+      ],
+      [
+        "Net Margin",
+        "4.9%",
+        "\u2265 5%"
+      ],
+      [
+        "FCF Yield",
+        "-3.7%",
+        "> 0%"
       ]
     ],
     "note": "MercadoLibre \u2014 dominant Latin American e-commerce marketplace + Mercado Pago fintech/payments arm; the Amazon-of-Latin-America, now with a real fintech lending business layered on top; GrossM 47.7%, RevG 49.8% exceptional, ROE 27.5% strong; OM 6.7% sole blocker \u2014 Mercado Envios logistics buildout + fintech credit-loss provisioning consuming margin while scaling into underbanked LatAm markets; D/EV 0.123 fine; fwdPE 34.8x reasonable given growth; gate to UNIVERSE: OM crossing 10% as logistics scale + credit book matures",
@@ -88,7 +114,7 @@
     "fails": [
       [
         "Op Margin",
-        "-17.0%",
+        "-22.4%",
         "\u2265 10%"
       ],
       [
@@ -109,27 +135,81 @@
     "fails": [
       [
         "Debt/EV",
-        "0.433",
+        "0.338",
+        "\u2264 0.20"
+      ],
+      [
+        "Op Margin",
+        "6.2%",
+        "\u2265 10%"
+      ],
+      [
+        "Net Margin",
+        "3.1%",
+        "\u2265 5%"
+      ],
+      [
+        "ROE/ROA",
+        "ROE 1.4% / ROA 0.7%",
+        "\u2265 10% / \u2265 15%"
+      ]
+    ],
+    "note": "BILL Holdings (formerly Bill.com) \u2014 AP/AR automation + spend management for SMBs (invoicing, bill pay, expense cards); two-sided network effect as payers and payees both join the platform; GrossM 83.9% excellent, FCF yield 5.3% real cash generation despite GAAP losses; D/EV 0.457 elevated (convertible debt structure), OM 9.7% just under gate, NM -0.7%, ROE -0.3%/ROA 0.1% \u2014 four blockers though OM is close; fwdPE only 11.3x \u2014 cheap relative to growth if margins inflect, RevG 13.8% decelerating from prior years; gate to UNIVERSE: D/EV below 0.20 (debt paydown/conversion) + OM crossing 10% + NM turning positive",
+    "grade": "B"
+  },
+  "INGR": {
+    "fails": [
+      [
+        "Debt/EV",
+        "0.257",
+        "\u2264 0.20"
+      ]
+    ],
+    "note": "Ingredion \u2014 specialty food + industrial ingredients (corn wet milling -> starches, sweeteners, nutrition ingredients, biomaterials); B2B ingredient supplier to food/beverage/pharma/industrial -- sticky because reformulating a recipe around a new supplier costs more than the ingredient price itself; moved here from dividend_plays_for_longterm.py (was tracked there with its own ~3.2% yield/5-5 dividend-gate writeup; removed from there, not duplicated, now tracked once, here); real single-gate miss: D/EV 0.257 vs the \u22640.20 gate, 28% over, same category as EXP's miss; everything else clean -- OM 12.6%, NM 8.2%, ROE 13.7%, FCF yield +7.5% strong, PE only 10.5x (fwd 8.6x); RevG slow/flat (TTM +0.9%, fy0 was -5.6%) but improving (fy1 fwd +7.2%); price -9.6% vs 200d MA, real discount; grade B; gate to UNIVERSE: D/EV below 0.20; added WATCHLIST 2026-11-25",
+    "grade": "B"
+  },
+  "DAR": {
+    "fails": [
+      [
+        "Debt/EV",
+        "0.331",
         "\u2264 0.20"
       ],
       [
         "Op Margin",
         "9.7%",
         "\u2265 10%"
-      ],
+      ]
+    ],
+    "note": "Darling Ingredients \u2014 rendering/recycling of animal by-products + used cooking oil into animal feed ingredients and renewable diesel (Diamond Green Diesel JV with Valero); real moat case -- rendering has genuine regulatory/environmental barriers to entry plus long-term feedstock relationships with meat processors, hard to disrupt; real TWO-gate miss, more severe than INGR's: D/EV 0.339 (70% over the 0.20 gate) + OM 9.7% (hairline, 0.3pts under 10%); NM strong (12.5%), ROE 16.7% clears easily, FCF yield +5.7%, PE only 9.2x (fwd 7.5x) cheap; REAL CAVEAT worth flagging plainly: fy1 forward growth estimate is NEGATIVE (-3.7%) despite TTM showing +14.5% -- that TTM figure is partly a base-effect artifact (fy0_growth +606.7% off a tiny prior base, not meaningful), so the real growth trajectory here is murkier than INGR's, not confirmed either way; price -18.4% vs 200d MA, the deeper discount of the two; grade B; short interest low (4.1%/2.6d); EXPLICIT TIME-BOXED GATE per user instruction 2026-11-25, different from this list's usual open-ended gates: review in 3-4 quarters -- if D/EV/OM/the growth picture haven't genuinely improved by then, remove rather than carry indefinitely; added WATCHLIST 2026-11-25",
+    "grade": "B"
+  },
+  "NTR": {
+    "fails": [
       [
-        "Net Margin",
-        "-0.7%",
-        "\u2265 5%"
+        "Debt/EV",
+        "0.311",
+        "\u2264 0.20"
       ],
       [
         "ROE/ROA",
-        "ROE -0.3% / ROA 0.1%",
+        "ROE 8.8% / ROA 4.2%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
-    "note": "BILL Holdings (formerly Bill.com) \u2014 AP/AR automation + spend management for SMBs (invoicing, bill pay, expense cards); two-sided network effect as payers and payees both join the platform; GrossM 83.9% excellent, FCF yield 5.3% real cash generation despite GAAP losses; D/EV 0.457 elevated (convertible debt structure), OM 9.7% just under gate, NM -0.7%, ROE -0.3%/ROA 0.1% \u2014 four blockers though OM is close; fwdPE only 11.3x \u2014 cheap relative to growth if margins inflect, RevG 13.8% decelerating from prior years; gate to UNIVERSE: D/EV below 0.20 (debt paydown/conversion) + OM crossing 10% + NM turning positive",
+    "note": "Nutrien \u2014 world's largest potash producer, also nitrogen/phosphate fertilizer; already tracked in SIP_WATCHLIST (income dict) under an explicit discretionary override 2026-10-07 for the AI-disruption-resistance thesis (food security/agriculture inputs, hard to disrupt) -- this is the SEPARATE quality-filter WATCHLIST add, same name, different list; real two-gate miss, worth naming plainly: D/EV 0.316 vs the \u22640.20 gate (has gotten WORSE since the 0.281 noted in the SIP_WATCHLIST entry, not better) + ROE 8.8%/ROA 4.2% both below 10%/15%; OM 13.0% and NM 8.0% both clear their gates, FCF yield +6.2% is the genuinely strong real signal here, PE only 14.5x (fwd 13.0x) cheap; RevG soft (TTM +1.2%) but that's the potash price cycle, not company deterioration, same framing as the existing entry; price -6.7% vs 200d MA, modest discount; grade B; short interest low (1.8%/3.7d); gate to UNIVERSE: D/EV trending back below 0.20 + ROE crossing 10% as the cycle turns, same cyclical-not-structural read as the SIP_WATCHLIST entry; added WATCHLIST 2026-11-24",
     "grade": "B"
+  },
+  "EXP": {
+    "fails": [
+      [
+        "Debt/EV",
+        "0.246",
+        "\u2264 0.20"
+      ]
+    ],
+    "note": "Eagle Materials \u2014 cement + gypsum wallboard, genuine building-materials pure play (unlike SPXC in UNIVERSE above, which is industrial, not building materials); real single-gate miss, not hairline: D/EV 0.257 vs the \u22640.20 gate, 28% over; everything else strong to excellent -- OM 21.8%, NM 16.1%, ROE 24.5%, PE only 14.8x cheap, grade A despite the fail; FCF yield flat (-0.0%), consistent with cement/gypsum being continuously capital-intensive, not alarming given the rest; RevG soft (TTM +2.2%, fy0 was actually -14.9%, fy1 fwd +4.4%) -- cyclical building-demand sensitivity, not a red flag on its own; price -10.4% vs 200d MA, modest discount; short interest moderate (8.0%/5.6d); gate to UNIVERSE: D/EV below 0.20; added WATCHLIST 2026-11-24",
+    "grade": "A"
   },
   "ENTG": {
     "fails": [
@@ -146,13 +226,8 @@
     "fails": [
       [
         "Debt/EV",
-        "0.224",
+        "0.215",
         "\u2264 0.20"
-      ],
-      [
-        "FCF Yield",
-        "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
       ]
     ],
     "note": "Solstice Advanced Materials \u2014 diversified specialty materials/chemicals; spun off from Honeywell in 2025, still a young standalone reporting history; GrossM 30.6%, OM 19.3%, NM 5.1%, ROE 11.3%, RevG 11.1% (fy0_growth 93.6% is spinoff-reporting noise, not organic) \u2014 those pass; D/EV 0.207 and FCF yield -0.3% both fail, marginally \u2014 plausible post-spinoff capital-structure/one-time-cost noise rather than a structural problem, but not yet proven; price $62.02, -9.1% vs 200d MA; grade B; gate to UNIVERSE: D/EV \u2264 0.20 + FCF yield turning positive as standalone cost structure normalizes post-spinoff; added WATCHLIST 2026-09-10",
@@ -162,7 +237,7 @@
     "fails": [
       [
         "Op Margin",
-        "-2.3%",
+        "-2.5%",
         "\u2265 10%"
       ],
       [
@@ -177,18 +252,18 @@
       ],
       [
         "P/E",
-        "137.0x",
+        "142.3x",
         "\u2264 100x"
       ]
     ],
-    "note": "CrowdStrike \u2014 cloud-native endpoint + identity + cloud security platform (Falcon); dominant market share in EDR/XDR; GrossM 75.1%, RevG 25.6%, D/EV 0.004 (near-zero debt), FCF 0.9%; OM -2.2%, NM -0.6%, ROE -0.2% \u2014 all three blocking; same spend-before-earn profile as DDOG: S&M + R&D consuming gross profit, platform moat is real, margin expansion is the bet; 4/4 MA aligned, slope +4.7%, RSI 69 \u2014 technically strong, but that's the market pricing future earnings not current; gate: OM crossing 10% as ARR compounds and S&M normalizes as % of revenue; moved from UNIVERSE 2026-08-06",
+    "note": "CrowdStrike \u2014 cloud-native endpoint + identity + cloud security platform (Falcon); dominant market share in EDR/XDR; GrossM 75.1%, RevG 25.6%, D/EV 0.004 (near-zero debt), FCF 0.9%; OM -2.2%, NM -0.6%, ROE -0.2% \u2014 all three blocking; same spend-before-earn profile as DDOG: S&M + R&D consuming gross profit, platform moat is real, margin expansion is the bet; 4/4 MA aligned, slope +4.7%, RSI 69 \u2014 technically strong, but that's the market pricing future earnings not current; gate: OM crossing 10% as ARR compounds and S&M normalizes as % of revenue; moved from UNIVERSE 2026-08-06. REAL UPDATE 2026-11-23: announced the largest cybersecurity acquisition on record -- acquiring ZS (below) in an all-stock deal, 1.135 CRWD shares per ZS share, valuing ZS at ~$43.9B; expands addressable market by $185B+, combined company starts with $10B+ ARR (~$3.9B from ZS). CRWD itself stays a standalone, independent company here -- it's the acquirer, not being acquired -- so its own quality gates above remain the relevant lens, this is additional strategic context, not a structural change to how CRWD itself should be read; real near-term consideration not yet assessed: share dilution from issuing new stock to fund the deal, and integration execution risk over the long runway to close (H2 of CRWD's FY2028, beginning Feb 2027 -- well over a year out)",
     "grade": "B"
   },
   "ZS": {
     "fails": [
       [
         "Op Margin",
-        "-1.0%",
+        "-3.5%",
         "\u2265 10%"
       ],
       [
@@ -202,14 +277,14 @@
         "\u2265 10% / \u2265 15%"
       ]
     ],
-    "note": "Zscaler \u2014 zero-trust network security (ZIA + ZPA + ZDX); every enterprise moving to cloud needs ZTNA to replace VPN \u2014 ZS is the category leader; GrossM 76.7%, RevG 25.4%, D/EV 0.076, FCF 4.2% (healthier than CRWD); OM -3.3%, NM -2.4%, ROE -3.7% \u2014 all blocking; structurally same story as CRWD/DDOG: massive S&M spend to win enterprise contracts, gross economics are real, operating leverage hasn't printed; FCF 4.2% is the one honest signal \u2014 cash generation above the GAAP losses; 2/4 MA, slope -1.9% flat \u2014 technically weaker than CRWD; gate: OM turning positive + sustained positive + crossing 10%; moved from UNIVERSE 2026-08-06",
+    "note": "Zscaler \u2014 zero-trust network security (ZIA + ZPA + ZDX); every enterprise moving to cloud needs ZTNA to replace VPN \u2014 ZS is the category leader; GrossM 76.7%, RevG 25.4%, D/EV 0.076, FCF 4.2% (healthier than CRWD); OM -3.3%, NM -2.4%, ROE -3.7% \u2014 all blocking; structurally same story as CRWD/DDOG: massive S&M spend to win enterprise contracts, gross economics are real, operating leverage hasn't printed; FCF 4.2% is the one honest signal \u2014 cash generation above the GAAP losses; 2/4 MA, slope -1.9% flat \u2014 technically weaker than CRWD; gate: OM turning positive + sustained positive + crossing 10%; moved from UNIVERSE 2026-08-06. REAL UPDATE 2026-11-23: being acquired by CRWD (above) in an all-stock deal -- 1.135 CRWD shares per ZS share, ~$43.9B deal value, announced 2026-11-23, expected to close H2 of CRWD's FY2028 (beginning Feb 2027) -- a long runway, well over a year out, NOT a near-term close like a cash deal (contrast with MKTX/ICE, a cash deal closing much sooner). Being all-stock, not cash, means there's no fixed arb target price -- ZS now effectively trades as a leveraged proxy on CRWD's own stock at the 1.135x exchange ratio, with the spread reflecting both deal-completion risk and CRWD's own price moves over a much longer horizon than a typical cash-deal arb. From here this is a merger-arb/CRWD-proxy position, not a standalone quality-fundamentals read -- the normal gates above are no longer the primary lens. REMOVE FROM WATCHLIST once the deal actually closes (ZS ticker delists, converts to CRWD shares); don't remove prematurely given the long runway to close",
     "grade": "B"
   },
   "DDOG": {
     "fails": [
       [
         "Op Margin",
-        "6.2%",
+        "2.4%",
         "\u2265 10%"
       ],
       [
@@ -236,7 +311,7 @@
     "fails": [
       [
         "Op Margin",
-        "3.7%",
+        "-0.5%",
         "\u2265 10%"
       ],
       [
@@ -257,18 +332,8 @@
     "fails": [
       [
         "Op Margin",
-        "4.9%",
+        "5.5%",
         "\u2265 10%"
-      ],
-      [
-        "Net Margin",
-        "4.3%",
-        "\u2265 5%"
-      ],
-      [
-        "ROE/ROA",
-        "ROE 7.9% / ROA 2.4%",
-        "\u2265 10% / \u2265 15%"
       ]
     ],
     "note": "",
@@ -277,24 +342,29 @@
   "TEAM": {
     "fails": [
       [
+        "Op Margin",
+        "7.6%",
+        "\u2265 10%"
+      ],
+      [
         "Net Margin",
-        "-0.8%",
+        "1.3%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -4.5% / ROA 3.0%",
+        "ROE 7.8% / ROA 5.8%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
     "note": "",
-    "grade": "A"
+    "grade": "B"
   },
   "MKC": {
     "fails": [
       [
         "Debt/EV",
-        "0.266",
+        "0.278",
         "\u2264 0.20"
       ]
     ],
@@ -305,7 +375,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.318",
+        "0.313",
         "\u2264 0.20"
       ]
     ],
@@ -327,7 +397,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.224",
+        "0.242",
         "\u2264 0.20"
       ]
     ],
@@ -338,33 +408,65 @@
     "fails": [
       [
         "Op Margin",
-        "5.5%",
+        "5.8%",
         "\u2265 10%"
       ]
     ],
     "note": "Monday.com \u2014 work OS (project mgmt + CRM + dev + marketing) built on a flexible canvas; Israel-based; GrossM 89.2%, FCF 25.2%, RevG 24.5% \u2014 the three honest signals; OM -0.1% (essentially breakeven, hairline below gate) + ROE 9.5% (hairline below 10% gate) both blocking; D/EV 0.064 (near-zero debt); fwdPE 16.9x; differentiated from MSFT Project/Asana/Smartsheet by flexibility (no-code automation, cross-team use cases) + Shopify/Salesforce integrations; gate: OM crossing 10% as S&M leverage builds + ROE crossing 10%; 2 hairline blockers \u2014 could clear in 1-2 quarters; added WATCHLIST 2026-08-07",
     "grade": "B"
   },
-  "AAOI": {
+  "SFM": {
+    "fails": [
+      [
+        "Debt/EV",
+        "0.331",
+        "\u2264 0.20"
+      ],
+      [
+        "Op Margin",
+        "7.3%",
+        "\u2265 10%"
+      ]
+    ],
+    "note": "Sprouts Farmers Market \u2014 natural/organic grocery retailer; thin-margin grocery-sector representative for sector-rotation diversity (structural to the category, same read already given to KR elsewhere); fails 2 gates: D/EV 0.331 (real miss, 65% over the 0.20 gate) + OM 7.3% (real miss, not hairline); NM 5.4% clears, FCF yield +7.8% strong, ROE 33.5%/ROA 9.8%; PE only 9.8x, price -31.0% vs 200d MA -- looks cheap, but REAL CAVEAT worth naming plainly: forward growth estimates are negative (fy0 -7.3%, fy1 -15.3%), paired with elevated short interest (13.2%/4.0d) -- cheap + declining growth outlook + real short positioning reads more like a priced-in competitive headwind (mainstream grocers expanding into natural/organic, squeezing the niche) than an obvious discount; grade B; gate to UNIVERSE: D/EV below 0.20 + OM crossing 10% + forward growth estimates turning positive again -- that last one matters most, the cheapness alone doesn\\'t resolve this; added WATCHLIST 2026-11-28",
+    "grade": "B"
+  },
+  "CASY": {
     "fails": [
       [
         "Op Margin",
-        "-12.9%",
+        "5.9%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "-9.6%",
+        "4.1%",
+        "\u2265 5%"
+      ]
+    ],
+    "note": "Casey\\'s General Stores \u2014 convenience store/gas station chain with food service (pizza); thin-margin convenience-retail representative, same sector-rotation-diversity rationale as SFM above; fails 2 gates, both structural to the format: OM 5.9% + NM 4.1% (real misses, not hairline, but the convenience-store/fuel-retail margin ceiling is a known category trait); everything else clean: D/EV only 0.10 (very low debt), ROE 20.0%, ROA 7.9%; RevG real and consistent, no red flags -- TTM +24.3%, fy0 +11.5%, fy1 fwd +10.0%, unlike SFM\\'s negative forward estimates; REAL CAVEAT: expensive, not a discount -- PE 34.4x (fwd 30.4x), price only -4.4% vs 200d MA, paying full price for the cleaner growth story; FCF yield thin (+1.9%), consistent with a capex-heavy store/fuel-infrastructure buildout model; grade B; gate to UNIVERSE: OM crossing 10% + NM crossing 5% as scale/fuel-margin mix improves; added WATCHLIST 2026-11-28",
+    "grade": "B"
+  },
+  "AAOI": {
+    "fails": [
+      [
+        "Op Margin",
+        "-6.8%",
+        "\u2265 10%"
+      ],
+      [
+        "Net Margin",
+        "-4.4%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -5.4% / ROA -2.7%",
+        "ROE -2.3% / ROA -1.5%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
-        "-21.4%",
+        "-43.8%",
         "> 0%"
       ]
     ],
@@ -373,6 +475,11 @@
   },
   "MXL": {
     "fails": [
+      [
+        "Op Margin",
+        "-0.8%",
+        "\u2265 10%"
+      ],
       [
         "Net Margin",
         "-4.4%",
@@ -396,23 +503,18 @@
     "fails": [
       [
         "Op Margin",
-        "-4.7%",
+        "0.5%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "-4.6%",
+        "-2.3%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -3.6% / ROA -2.2%",
+        "ROE -1.9% / ROA 0.2%",
         "\u2265 10% / \u2265 15%"
-      ],
-      [
-        "FCF Yield",
-        "-0.2%",
-        "> 0%"
       ]
     ],
     "note": "Silicon Laboratories \u2014 pure-play IoT wireless MCU maker; divested infrastructure & automotive to Skyworks in 2021 ($2.75B) and went all-in on IoT; EFR32 wireless MCUs handle Bluetooth + Zigbee + Z-Wave + Thread + Wi-Fi in a single chip \u2014 Matter protocol (Apple/Google/Amazon/Samsung smart home standard) runs on SLAB silicon; industrial IoT + medical IoT = longer design cycles, stickier revenue than consumer; GrossM 59.3% (fabless model, underlying quality real); RevG 20.1% = IoT inventory correction ending, demand recovering; OM -8.0% + ROE -4.6% + FCF ~0 all blocking \u2014 losses are scale-gap, not business-model failure; fwdPE 51x priced for recovery; gate: OM crossing 0% sustained + FCF building above 5% as IoT volume absorbs fixed R&D cost base; added 2026-07-30",
@@ -422,13 +524,8 @@
     "fails": [
       [
         "Op Margin",
-        "5.3%",
+        "6.7%",
         "\u2265 10%"
-      ],
-      [
-        "FCF Yield",
-        "-0.4%",
-        "> 0%"
       ]
     ],
     "note": "Everpure (formerly Pure Storage / PSTG) \u2014 all-flash storage platform for enterprise + AI workloads; AI training/inference data lives on flash, not spinning disk = durable demand floor as AI scales; GrossM 70.2% (software-like storage economics), ROE 16.8%, D/EV 0.031 (nearly debt-free), FCF 0.9%; OM -18.5% GAAP blocker (stock-comp heavy, same structural pattern as NET/MNDY \u2014 non-GAAP OM meaningfully better); NM 5.7% > OM = non-operating income offsetting GAAP drag; RevG 0% \u2014 transition year or data gap from ticker/name change; 4/4 MA aligned, RSI 62.2; gate: OM crossing 0% GAAP sustained + RevG re-accelerating as AI storage demand ramps; added WATCHLIST 2026-08-08",
@@ -436,6 +533,11 @@
   },
   "DELL": {
     "fails": [
+      [
+        "Op Margin",
+        "9.9%",
+        "\u2265 10%"
+      ],
       [
         "ROE/ROA",
         "ROE None% / ROA 8.6%",
@@ -448,6 +550,11 @@
   "FERG": {
     "fails": [
       [
+        "Op Margin",
+        "8.6%",
+        "\u2265 10%"
+      ],
+      [
         "ROE/ROA",
         "ROE None% / ROA None%",
         "\u2265 10% / \u2265 15%"
@@ -455,7 +562,7 @@
       [
         "FCF Yield",
         "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
+        "> 0% or rev_growth>=50%+NM>=10% or NM>=15%"
       ]
     ],
     "note": "Ferguson Enterprises \u2014 largest North American wholesale distributor of plumbing + HVAC products; 1,600+ branches, next-day delivery, deep contractor credit relationships = switching cost moat (same distribution archetype as GWW); serves residential, commercial, civil infrastructure, and industrial customers; $50B market cap on ~$30B revenue; OM 8.1% (just below 10% gate \u2014 structural for distribution) + GrossM 30.7% (structural, same as GWW) + ROE/FCF likely yfinance artifacts from UK\u2192US re-domicile (Ferguson plc \u2192 Ferguson Enterprises, NYSE 2022); NM 6.3%, D/EV 0.110, RevG 3.6%; gate: OM crossing 10% sustained + yfinance data normalizing post re-domicile; added WATCHLIST 2026-08-08",
@@ -465,24 +572,29 @@
     "fails": [
       [
         "Debt/EV",
-        "0.837",
+        "0.769",
         "\u2264 0.20"
+      ],
+      [
+        "Net Margin",
+        "2.5%",
+        "\u2265 5%"
+      ],
+      [
+        "ROE/ROA",
+        "ROE 7.0% / ROA 4.9%",
+        "\u2265 10% / \u2265 15%"
       ]
     ],
     "note": "Charter Communications \u2014 #2 US cable/broadband (Spectrum brand, ~32M passings); broadband infrastructure moat \u2014 last-mile coax/fiber built over decades, expensive to replicate; OM 23.5%, NM 9.1%, ROE 27.2%, FCF 10.6%, GrossM 55.2%; D/EV 0.806 primary blocker (levered cable buyout structure) + RevG -1.7% (cable TV subscriber bleed offsetting broadband); price $153 is -42.8% below 87w MA \u2014 market pricing secular cable decline; key risk: fiber overbuild (AT&T), fixed wireless (T-Mobile Home Internet) eating broadband share; counter: CHTR all-digital network + RDOF rural buildout funded by govt grants; gate: D/EV trending toward 0.50 via FCF deleveraging + RevG turning positive as broadband holds + streaming DTC deals stabilize video ARPU; added WATCHLIST 2026-08-07",
-    "grade": "A"
+    "grade": "B"
   },
   "RJF": {
     "fails": [
       [
         "Debt/EV",
-        "0.27",
+        "0.303",
         "\u2264 0.20"
-      ],
-      [
-        "FCF Yield",
-        "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
       ]
     ],
     "note": "Raymond James Financial \u2014 independent full-service wealth management + investment banking + asset management; ~9,000 financial advisors in Private Client Group (PCG) = recurring AUM fee base that grows with markets and net new asset flows regardless of trading activity; PCG is the flywheel: advisors bring clients, clients bring AUM, AUM fees compound; not a bulge-bracket (Goldman trading-desk risk), not a robo-advisor (Betterment commoditization) \u2014 the trusted-advisor middle path at scale; OM 19.4%, fwdPE 12.3x cheap, RevG 15.2%, GrossM 93.2%; NM/ROE/FCF blank in yfinance (financial firm reporting artifact \u2014 same sector gap as PNC/PRU, not actual failures); gate: yfinance data stabilizing on NM/ROE so screener can grade fairly; added 2026-07-30",
@@ -490,11 +602,6 @@
   },
   "MKL": {
     "fails": [
-      [
-        "Op Margin",
-        "9.9%",
-        "\u2265 10%"
-      ],
       [
         "ROE/ROA",
         "ROE 9.8% / ROA 2.2%",
@@ -513,17 +620,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.509",
+        "0.519",
         "\u2264 0.20"
       ],
       [
-        "Op Margin",
-        "7.6%",
-        "\u2265 10%"
-      ],
-      [
         "ROE/ROA",
-        "ROE 8.9% / ROA 2.5%",
+        "ROE 7.9% / ROA 2.2%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -534,22 +636,22 @@
     "fails": [
       [
         "Op Margin",
-        "-7.6%",
+        "-7.9%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "-8.2%",
+        "-8.7%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -14.4% / ROA -2.0%",
+        "ROE -17.0% / ROA -2.0%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "P/E",
-        "142.0x",
+        "147.6x",
         "\u2264 100x"
       ]
     ],
@@ -560,23 +662,23 @@
     "fails": [
       [
         "Debt/EV",
-        "0.296",
+        "0.393",
         "\u2264 0.20"
       ]
     ],
     "note": "Affirm Holdings \u2014 BNPL (buy-now-pay-later) consumer lender, point-of-sale installment loans at Amazon/Shopify/Walmart checkout; genuine blocker: D/EV 0.314, meaningfully over the 0.20 gate (not a hairline miss like HPE/TDY \u2014 real leverage from the lending model, Schwab's totalDebtToEquity 182.7%/totalDebtToCapital 64.6% confirm it's not a fluke); ARTIFACT WARNING on top of that: net margin reads 45.3% TTM but Schwab's own netProfitMarginMRQ is 138.65% -- literally impossible for an operating business (net income can't exceed revenue organically), and epsChangePercentTTM is +3515% -- the same one-time-item signature already documented for NTNX (deferred-tax-asset-style release, not real operating economics); ROA (this framework's own designed fallback when ROE looks artifact-inflated) is only 1.9%, nowhere near the 15% floor, confirming the headline 45.1% ROE isn't real capital efficiency; OM 12.6% and FCF yield 2.0% are the only clean, trustworthy numbers here; RevG +33.0% TTM; PE 12.6x looks cheap for the same reason the margin looks rich (one-time-item-distorted denominator); gate to UNIVERSE: D/EV compressing below 0.20 as the loan book scales AND the margin/EPS artifact rolling out of the TTM window to confirm real underlying profitability (don't trust a future \"OM/NM clears\" read without re-checking TTM-vs-MRQ agreement first); added WATCHLIST 2026-10-26",
-    "grade": "A"
+    "grade": "B"
   },
   "TREE": {
     "fails": [
       [
         "Debt/EV",
-        "0.45",
+        "0.48",
         "\u2264 0.20"
       ],
       [
         "Op Margin",
-        "8.5%",
+        "8.3%",
         "\u2265 10%"
       ]
     ],
@@ -587,7 +689,7 @@
     "fails": [
       [
         "ROE/ROA",
-        "ROE 2.9% / ROA 2.8%",
+        "ROE 3.0% / ROA 2.8%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -603,13 +705,13 @@
       ],
       [
         "ROE/ROA",
-        "ROE 1.1% / ROA 2.4%",
+        "ROE 1.1% / ROA 3.9%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
-        "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
+        "-0.2%",
+        "> 0%"
       ]
     ],
     "note": "Waters Corporation \u2014 premium HPLC + mass spectrometry instruments for pharma QC, protein analysis, biopolymer characterization; most precise analytical chemistry instruments in pharma (Acquity UPLC, Xevo MS); consumables moat same as Agilent \u2014 validated pharma methods locked to Waters columns + software; Wyatt Technology acquisition 2023 (~$1.36B, light scattering for biologics) distorting all margin metrics: NM 3.6%, ROE 1.9%, FCF 0.0%, RevG 113.3% all yfinance acquisition artifacts \u2014 real Waters is historically ROE 30%+, NM 20%+; GrossM 56.3%, OM 10.0%, D/EV 0.114 real; 4/4 MA + 4/4 weekly momentum, RSI 64.5, MACD expanding; 87w ext +17.3% mild \u2014 chart confirming recovery; \u26a0 no MOS at current price \u2014 full suite of life sciences tools running simultaneously; gate: data normalizing post-Wyatt + ROE recovering toward 20%; added WATCHLIST 2026-08-10",
@@ -618,9 +720,9 @@
   "BIO": {
     "fails": [
       [
-        "ROE/ROA",
-        "ROE 3.1% / ROA 1.7%",
-        "\u2265 10% / \u2265 15%"
+        "Op Margin",
+        "9.5%",
+        "\u2265 10%"
       ]
     ],
     "note": "Bio-Rad Laboratories \u2014 PCR/qPCR instruments, gel electrophoresis, western blot, ddPCR (Droplet Digital PCR \u2014 most accurate low-abundance nucleic acid quantification, specialty moat for liquid biopsy + food safety + environmental); also clinical quality control products for hospital labs; Sartorius stake accounting drag: owns ~13% of Sartorius AG (~$2.5B), Sartorius corrected -60%+ from peak \u2014 unrealized losses flooded through balance sheet, suppressing stated ROE 3.1% (not operational failure); RevG -0.1% barely negative \u2014 essentially flat from biotech funding cycle; GrossM 52.0%, OM 11.2%, NM 8.6%, D/EV 0.149, FCF 3.0%; 5/7 gates; 4/4 MA + 4/4 weekly momentum, RSI 67.3, MACD expanding; 87w ext +23.9% moderate \u2014 no MOS currently; gate: RevG turning positive + Sartorius stake stabilizing/recovering as ROE corrects upward; added WATCHLIST 2026-08-10",
@@ -630,7 +732,7 @@
     "fails": [
       [
         "ROE/ROA",
-        "ROE 3.5% / ROA 2.5%",
+        "ROE 3.5% / ROA 2.6%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -641,12 +743,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.27",
+        "0.29",
         "\u2264 0.20"
       ],
       [
         "ROE/ROA",
-        "ROE 6.4% / ROA 3.9%",
+        "ROE 6.0% / ROA 3.8%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -657,7 +759,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.297",
+        "0.26",
         "\u2264 0.20"
       ]
     ],
@@ -667,13 +769,18 @@
   "OSCR": {
     "fails": [
       [
+        "Debt/EV",
+        "0.717",
+        "\u2264 0.20"
+      ],
+      [
         "Op Margin",
-        "8.0%",
+        "5.4%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "3.6%",
+        "4.9%",
         "\u2265 5%"
       ]
     ],
@@ -684,12 +791,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.524",
+        "0.658",
         "\u2264 0.20"
       ],
       [
         "Op Margin",
-        "0.7%",
+        "1.9%",
         "\u2265 10%"
       ],
       [
@@ -710,7 +817,7 @@
     "fails": [
       [
         "Op Margin",
-        "1.3%",
+        "1.4%",
         "\u2265 10%"
       ],
       [
@@ -725,32 +832,26 @@
   "COO": {
     "fails": [
       [
+        "Debt/EV",
+        "0.202",
+        "\u2264 0.20"
+      ],
+      [
         "ROE/ROA",
         "ROE 6.8% / ROA 2.7%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
     "note": "Cooper Companies \u2014 #2 global contact lens maker (CooperVision: Biofinity, MyDay, clariti) + CooperSurgical (fertility clinic media/devices, OBGYN instruments); contact lens moat = FDA-regulated, eye doctor channel loyalty, patients don't switch brands; daily disposable + myopia management tailwinds secular; GrossM 65.5%, OM 16.7%, NM 9.2%, D/EV ~0.065, FCF 10.6%, RevG 7.9%; ROE 4.6% only blocker \u2014 goodwill ($3.85B) from acquisitions suppresses stated ROE; ROTCE ~8.5% ex-goodwill, still below gate; gate: ROE crossing 10% as NI scales; added WATCHLIST 2026-08-07",
-    "grade": "A"
-  },
-  "CELH": {
-    "fails": [
-      [
-        "Net Margin",
-        "4.2%",
-        "\u2265 5%"
-      ],
-      [
-        "ROE/ROA",
-        "ROE 5.1% / ROA 8.9%",
-        "\u2265 10% / \u2265 15%"
-      ]
-    ],
-    "note": "Celsius Holdings \u2014 energy drink challenger (PepsiCo distribution deal = real national shelf presence); RevG 137%, GM 50.4%, OM 19.8%, NM 5.9%, FCF $178M \u2014 6/7; ROE 8.1% only blocker (gate \u2265 10%); 0/4 MA, -58% from highs \u2014 structure badly broken post-PepsiCo inventory reset; gate: ROE \u2265 10% as scale drives equity returns + MA structure recovers from 0/4",
     "grade": "B"
   },
   "SAM": {
     "fails": [
+      [
+        "Op Margin",
+        "5.6%",
+        "\u2265 10%"
+      ],
       [
         "Net Margin",
         "-3.8%",
@@ -769,7 +870,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.303",
+        "0.315",
         "\u2264 0.20"
       ]
     ],
@@ -780,13 +881,8 @@
     "fails": [
       [
         "Debt/EV",
-        "0.249",
+        "0.253",
         "\u2264 0.20"
-      ],
-      [
-        "Op Margin",
-        "9.9%",
-        "\u2265 10%"
       ]
     ],
     "note": "Darden Restaurants \u2014 Olive Garden + LongHorn + Fine Dining (Capital Grille/Eddie V's); casual dining scale moat + loyalty data + franchise-like unit economics; ROE 53.7%, FCF 4.6%, OM 14.3%, RevG 13.7%, P/E 19.3x \u2014 strong across the board; D/EV 0.259 only blocker (restaurant operating leverage + lease obligations, not acquisition debt); grade B; gate: D/EV \u2264 0.20 as FCF compounds down the debt",
@@ -796,17 +892,17 @@
     "fails": [
       [
         "Op Margin",
-        "-7.1%",
+        "-6.8%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "-7.3%",
+        "-3.3%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -4.9% / ROA -2.9%",
+        "ROE -2.3% / ROA -1.9%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -817,7 +913,7 @@
     "fails": [
       [
         "Op Margin",
-        "-11.5%",
+        "-6.1%",
         "\u2265 10%"
       ],
       [
@@ -838,7 +934,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.419",
+        "0.417",
         "\u2264 0.20"
       ],
       [
@@ -854,12 +950,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.371",
+        "0.385",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-11.5%",
+        "-12.1%",
         "> 0%"
       ]
     ],
@@ -870,7 +966,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.389",
+        "0.399",
         "\u2264 0.20"
       ],
       [
@@ -886,7 +982,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.371",
+        "0.373",
         "\u2264 0.20"
       ],
       [
@@ -902,12 +998,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.397",
+        "0.404",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-8.1%",
+        "-8.2%",
         "> 0%"
       ]
     ],
@@ -918,12 +1014,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.465",
+        "0.469",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-16.3%",
+        "-16.4%",
         "> 0%"
       ]
     ],
@@ -934,7 +1030,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.241",
+        "0.257",
         "\u2264 0.20"
       ]
     ],
@@ -945,13 +1041,8 @@
     "fails": [
       [
         "Debt/EV",
-        "0.404",
+        "0.434",
         "\u2264 0.20"
-      ],
-      [
-        "FCF Yield",
-        "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
       ]
     ],
     "note": "Northern Trust \u2014 UHNW wealth management + global asset servicing (custody for institutional); deep trust bank franchise: serves family offices, endowments, ultra-high-net-worth individuals where relationships are generational and switching is rare; OM 42.5% exceptional (best-in-class among banks), NM 24.7%, ROE 17.1%, RevG 36.4%; D/EV 0.397 primary blocker (real bank debt \u2014 structured notes + long-term borrowings, not a yfinance artifact); FCF 0%, GrossM 0% banking artifacts; 4/4 MA aligned, RSI 74.9; gate: D/EV compressing below 0.25 as structured note maturity schedule reduces leverage; judge by: UHNW AUM + trust fee revenue + NIM trend; added WATCHLIST 2026-08-08",
@@ -961,7 +1052,7 @@
     "fails": [
       [
         "Op Margin",
-        "5.6%",
+        "5.2%",
         "\u2265 10%"
       ],
       [
@@ -977,7 +1068,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.258",
+        "0.282",
         "\u2264 0.20"
       ]
     ],
@@ -988,12 +1079,17 @@
     "fails": [
       [
         "Debt/EV",
-        "0.566",
+        "0.55",
         "\u2264 0.20"
       ],
       [
+        "Op Margin",
+        "7.9%",
+        "\u2265 10%"
+      ],
+      [
         "Net Margin",
-        "2.6%",
+        "3.6%",
         "\u2265 5%"
       ]
     ],
@@ -1004,8 +1100,13 @@
     "fails": [
       [
         "Debt/EV",
-        "0.408",
+        "0.403",
         "\u2264 0.20"
+      ],
+      [
+        "Op Margin",
+        "3.3%",
+        "\u2265 10%"
       ],
       [
         "Net Margin",
@@ -1025,7 +1126,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.326",
+        "0.358",
         "\u2264 0.20"
       ]
     ],
@@ -1036,7 +1137,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.304",
+        "0.302",
         "\u2264 0.20"
       ]
     ],
@@ -1047,7 +1148,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.291",
+        "0.314",
         "\u2264 0.20"
       ]
     ],
@@ -1057,18 +1158,13 @@
   "MOD": {
     "fails": [
       [
-        "Op Margin",
-        "9.0%",
-        "\u2265 10%"
-      ],
-      [
         "Net Margin",
-        "4.3%",
+        "3.6%",
         "\u2265 5%"
       ],
       [
         "FCF Yield",
-        "-1.5%",
+        "-1.6%",
         "> 0%"
       ]
     ],
@@ -1079,22 +1175,22 @@
     "fails": [
       [
         "Op Margin",
-        "-0.2%",
+        "0.8%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "2.0%",
+        "1.3%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE 1.1% / ROA 0.4%",
+        "ROE 0.8% / ROA 0.2%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
-        "-1.9%",
+        "-2.2%",
         "> 0%"
       ]
     ],
@@ -1105,12 +1201,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.5",
+        "0.557",
         "\u2264 0.20"
       ],
       [
         "Op Margin",
-        "-16.8%",
+        "-0.5%",
         "\u2265 10%"
       ],
       [
@@ -1120,12 +1216,12 @@
       ],
       [
         "ROE/ROA",
-        "ROE -13.5% / ROA -0.9%",
+        "ROE -13.5% / ROA -0.2%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
-        "-10.3%",
+        "-9.1%",
         "> 0%"
       ]
     ],
@@ -1136,7 +1232,7 @@
     "fails": [
       [
         "Op Margin",
-        "7.9%",
+        "8.3%",
         "\u2265 10%"
       ]
     ],
@@ -1147,18 +1243,18 @@
     "fails": [
       [
         "Debt/EV",
-        "0.424",
+        "0.454",
         "\u2264 0.20"
       ]
     ],
     "note": "Progress Software \u2014 serial acquirer of mature enterprise software: OpenEdge (30-40yr installed base low-code apps, near-impossible to rip out), Telerik/Kendo UI (developer UI components), MOVEit (managed file transfer); GrossM 85.6%, FCF 18.6% (exceptional), fwdPE 6.5x = priced like broken, runs like cash cow; OM 18.5% + ROE 18.6% both 1-2% below gate; D/EV 0.461 serial acquisition debt = main blocker; RevG 6.8% \u2014 mature, not a growth story; MOVEit 2023 ransomware breach created liability overhang + reputational hit, but customers stayed (switching costs > breach risk); value play: FCF at 6.5x is the signal, not the headline metrics; grade B; gate: D/EV \u2264 0.25 as FCF deleverages + OM crossing 20% as acquired businesses optimize",
-    "grade": "A"
+    "grade": "B"
   },
   "SSNC": {
     "fails": [
       [
         "Debt/EV",
-        "0.296",
+        "0.311",
         "\u2264 0.20"
       ]
     ],
@@ -1169,7 +1265,7 @@
     "fails": [
       [
         "Op Margin",
-        "4.6%",
+        "0.5%",
         "\u2265 10%"
       ],
       [
@@ -1190,7 +1286,7 @@
     "fails": [
       [
         "Op Margin",
-        "2.6%",
+        "4.4%",
         "\u2265 10%"
       ]
     ],
@@ -1201,23 +1297,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.274",
+        "0.294",
         "\u2264 0.20"
       ]
     ],
     "note": "Bristol-Myers Squibb \u2014 de-lever + profit growth play; Celgene debt paydown near complete, Eliquis+Opdivo FCF, NI inflecting",
     "grade": "A+"
-  },
-  "TGTX": {
-    "fails": [
-      [
-        "Op Margin",
-        "9.0%",
-        "\u2265 10%"
-      ]
-    ],
-    "note": "TG Therapeutics \u2014 Briumvi (ublituximab, anti-CD20 MS); faster infusion than Ocrevus, scaling fast; STALE SNAPSHOT REFRESHED 2026-09-29 \u2014 old figures (NM 66%, OM 17%, ROE 112%) no longer match current data, real drift not a typo: GrossM 82.4% (MRQ 82.9%), OM/NM TTM +55.2% but MRQ decelerated sharply to +3.2% \u2014 a real, large step-down worth tracking, though still positive not a loss; ROE +100.3% (small-equity-base effect from a young commercial-stage company, treat as directional not literal) vs ROA a much more modest +7.3% \u2014 use ROA as the sanity check; RevG TTM +76.1%, YoY +87.3% \u2014 the real commercial-ramp story, still strong and accelerating; EPS Growth TTM +1746.7% (extreme, small-base effect off early commercialization, not confirmed artifact); D/E 124.6%, D/Capital 55.4% \u2014 real leverage, current ratio 4.27 still comfortable; still the same original thesis: watching from distance, wait for a real discount, but the MRQ margin deceleration is new information worth a closer look next print; refreshed 2026-09-29",
-    "grade": "A"
   },
   "BIIB": {
     "fails": [
@@ -1255,12 +1340,12 @@
     "fails": [
       [
         "Op Margin",
-        "3.5%",
+        "4.5%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "3.0%",
+        "2.8%",
         "\u2265 5%"
       ]
     ],
@@ -1271,7 +1356,7 @@
     "fails": [
       [
         "ROE/ROA",
-        "ROE None% / ROA 13.9%",
+        "ROE None% / ROA 13.7%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -1282,12 +1367,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.341",
+        "0.371",
         "\u2264 0.20"
       ],
       [
         "ROE/ROA",
-        "ROE None% / ROA 11.8%",
+        "ROE None% / ROA 12.1%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -1298,12 +1383,12 @@
     "fails": [
       [
         "ROE/ROA",
-        "ROE 9.5% / ROA 5.1%",
+        "ROE 9.1% / ROA 5.4%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
     "note": "ESCO Technologies \u2014 niche industrials: RF/EMC test chambers (ETS-Lindgren), utility grid modernization/power quality, aerospace filtration (VACCO); GrossM 41.9%, OM 15.5%, FCF $320M positive, RevG 33.5%, D/EV 0.024 (near zero debt); ROE 9.2% only blocker \u2014 same niche-industrial profile as HEICO but murkier moat (collection of niches vs HEICO's unambiguous FAA-PMA franchise); NM 24.7% > OM 15.5% anomaly \u2014 likely one-time tax benefit, watch normalize; fwd PE 36x (cheaper than HEI at 50x); B grade; gate: ROE crossing 12%+ as revenue scale compounds",
-    "grade": "A"
+    "grade": "B"
   },
   "FISV": {
     "fails": [
@@ -1330,7 +1415,7 @@
       [
         "FCF Yield",
         "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
+        "> 0% or rev_growth>=50%+NM>=10% or NM>=15%"
       ]
     ],
     "note": "Fiserv \u2014 payment processing + Clover POS + banking tech, extreme switching costs; ~33% OM, 15% NM; D/EV ~0.26 from First Data acquisition; ~$3-4B FCF/yr paydown, 1-2yr to threshold",
@@ -1340,22 +1425,22 @@
     "fails": [
       [
         "Debt/EV",
-        "0.201",
+        "0.214",
         "\u2264 0.20"
       ],
       [
         "Net Margin",
-        "-0.4%",
+        "4.1%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE 0.0% / ROA 4.7%",
+        "ROE 3.2% / ROA 4.8%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
-        "-2.2%",
+        "-0.4%",
         "> 0%"
       ]
     ],
@@ -1366,7 +1451,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.264",
+        "0.295",
         "\u2264 0.20"
       ]
     ],
@@ -1377,7 +1462,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.414",
+        "0.456",
         "\u2264 0.20"
       ]
     ],
@@ -1425,7 +1510,7 @@
     "fails": [
       [
         "Op Margin",
-        "8.6%",
+        "7.1%",
         "\u2265 10%"
       ],
       [
@@ -1441,12 +1526,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.335",
+        "0.343",
         "\u2264 0.20"
       ],
       [
         "Op Margin",
-        "9.6%",
+        "8.1%",
         "\u2265 10%"
       ],
       [
@@ -1461,14 +1546,24 @@
   "SITM": {
     "fails": [
       [
+        "Op Margin",
+        "6.5%",
+        "\u2265 10%"
+      ],
+      [
         "Net Margin",
-        "3.0%",
+        "3.9%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE 1.3% / ROA -0.0%",
+        "ROE 1.2% / ROA 0.9%",
         "\u2265 10% / \u2265 15%"
+      ],
+      [
+        "FCF Yield",
+        "-0.1%",
+        "> 0%"
       ]
     ],
     "note": "SiTime \u2014 MEMS-based silicon timing near-monopoly (~70% share) displacing quartz crystal oscillators across 5G base stations, AI datacenter synchronization, automotive ADAS, industrial IoT; fabless, TSMC-manufactured; moat = MEMS expertise + software-programmable frequency (quartz is fixed, silicon is tunable) + qualification switching costs in telecom/auto; GrossM 58.7%, OM 10.6% (just clearing gate for first time post-trough), NM 3.0% + ROE 1.3% blocking \u2014 cyclical recovery from brutal 2022-23 inventory correction, earnings lagging revenue; RevG 126.5% = recovery base effect + real demand, not steady-state; D/EV 0.063; 4/4 MA but +116.2% above 87w MA = extreme structural extension (price $725, 87w MA $335) \u2014 market pricing years of monopoly earnings ahead of actual earnings; 10w slope -5.9% turning down; gate to UNIVERSE: NM \u2265 5% + ROE \u2265 10% as revenue scale absorbs fixed R&D/opex \u2014 likely 2-3 quarters if RevG sustains at 40-50%",
@@ -1489,8 +1584,13 @@
     "fails": [
       [
         "Debt/EV",
-        "0.252",
+        "0.297",
         "\u2264 0.20"
+      ],
+      [
+        "Op Margin",
+        "8.1%",
+        "\u2265 10%"
       ]
     ],
     "note": "Hewlett Packard Enterprise \u2014 enterprise servers/networking/storage; AI server demand driving RevG +33.7%, but that growth doesn't buy quality (post-2026-10-24 fix) \u2014 gate is purely capital efficiency: OM 12.6% \u2713, NM 6.7% \u2713, ROE 10.9% \u2713, FCF yield 6.3% \u2713; single blocker is D/EV 0.227, a hairline miss vs the 0.20 gate (one tick over, not a leverage concern); fwdPE 29.2x; gate: D/EV crossing below 0.20 as FCF-funded deleveraging continues; added WATCHLIST 2026-10-24",
@@ -1498,6 +1598,11 @@
   },
   "OKTA": {
     "fails": [
+      [
+        "Op Margin",
+        "7.7%",
+        "\u2265 10%"
+      ],
       [
         "ROE/ROA",
         "ROE 4.3% / ROA 1.6%",
@@ -1511,7 +1616,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.308",
+        "0.32",
         "\u2264 0.20"
       ]
     ],
@@ -1522,12 +1627,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.256",
+        "0.329",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-6.3%",
+        "-5.7%",
         "> 0%"
       ]
     ],
@@ -1538,7 +1643,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.444",
+        "0.522",
         "\u2264 0.20"
       ]
     ],
@@ -1549,7 +1654,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.223",
+        "0.222",
         "\u2264 0.20"
       ],
       [
@@ -1565,7 +1670,7 @@
     "fails": [
       [
         "Op Margin",
-        "9.6%",
+        "9.2%",
         "\u2265 10%"
       ]
     ],
@@ -1587,12 +1692,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.94",
+        "1.05",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-283.0%",
+        "-287.7%",
         "> 0%"
       ]
     ],
@@ -1603,7 +1708,7 @@
     "fails": [
       [
         "ROE/ROA",
-        "ROE 6.8% / ROA 4.8%",
+        "ROE 7.6% / ROA 6.2%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -1630,7 +1735,7 @@
     "fails": [
       [
         "Op Margin",
-        "8.6%",
+        "7.3%",
         "\u2265 10%"
       ]
     ],
@@ -1641,17 +1746,17 @@
     "fails": [
       [
         "Op Margin",
-        "-31.7%",
+        "-40.5%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "-123.1%",
+        "-40.2%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -108.6% / ROA -45.2%",
+        "ROE -38.4% / ROA -15.5%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -1661,8 +1766,13 @@
   "COIN": {
     "fails": [
       [
+        "Debt/EV",
+        "0.275",
+        "\u2264 0.20"
+      ],
+      [
         "Op Margin",
-        "-1.4%",
+        "0.1%",
         "\u2265 10%"
       ],
       [
@@ -1683,12 +1793,12 @@
     "fails": [
       [
         "ROE/ROA",
-        "ROE 8.0% / ROA 3.4%",
+        "ROE 9.3% / ROA 4.0%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
-        "-1.9%",
+        "-4.6%",
         "> 0%"
       ]
     ],
@@ -1699,7 +1809,7 @@
     "fails": [
       [
         "FCF Yield",
-        "-2.3%",
+        "-2.4%",
         "> 0%"
       ]
     ],
@@ -1710,7 +1820,7 @@
     "fails": [
       [
         "Op Margin",
-        "-2.3%",
+        "-0.6%",
         "\u2265 10%"
       ],
       [
@@ -1725,45 +1835,29 @@
       ],
       [
         "FCF Yield",
-        "-0.5%",
+        "-0.6%",
         "> 0%"
       ]
     ],
     "note": "AeroVironment \u2014 defense drones (Switchblade loitering munition, Puma ISR); RevG 143.4%, D/EV 0.108; OM -5.1% scaling with DoD contracts; proven battlefield platform",
     "grade": "B"
   },
-  "CENX": {
-    "fails": [
-      [
-        "FCF Yield",
-        "-1.5%",
-        "> 0%"
-      ]
-    ],
-    "note": "Century Aluminum \u2014 US aluminum smelter (Hawesville KY + Sebree KY + Mt. Holly SC + Iceland); GrossM 18.9% structural exception (aluminum smelting is energy-intensive commodity processing \u2014 same lens as FERG/COR/FN, this is the margin ceiling for the business model, not a quality failure); OM 28.1%, NM 22.6%, ROE 51.7% exceptional, D/EV 0.098, RevG 19.7%; FCF -1.0% sole blocker (barely negative \u2014 capex cycle, not structural cash burn); US reshoring + defense aluminum demand tailwind; cyclical: aluminum spot prices + power costs (energy ~30% of production cost) drive margin swings; gate: FCF turning consistently positive as capex cycle normalizes; added WATCHLIST 2026-09-02",
-    "grade": "A"
-  },
   "ALB": {
     "fails": [
       [
-        "Net Margin",
-        "3.8%",
-        "\u2265 5%"
-      ],
-      [
         "ROE/ROA",
-        "ROE 2.6% / ROA 3.2%",
+        "ROE 7.0% / ROA 4.0%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
     "note": "Albemarle \u2014 largest lithium producer (Chile/Australia mines); OM 24.8%, FCF 4.1%, D/EV 0.095; NM -4.2% from lithium price cycle (not structural); long-term EV battery supply chain position",
-    "grade": "A"
+    "grade": "B"
   },
   "S": {
     "fails": [
       [
         "Op Margin",
-        "-22.7%",
+        "-26.0%",
         "\u2265 10%"
       ],
       [
@@ -1784,18 +1878,23 @@
     "fails": [
       [
         "Op Margin",
-        "7.6%",
+        "5.3%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "4.8%",
+        "4.5%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE 8.3% / ROA 3.5%",
+        "ROE 7.9% / ROA 3.3%",
         "\u2265 10% / \u2265 15%"
+      ],
+      [
+        "FCF Yield",
+        "-0.2%",
+        "> 0%"
       ]
     ],
     "note": "CAVA Group \u2014 Mediterranean fast-casual (hummus/pita/bowls); the CMG analog in a less-penetrated cuisine category; company-owned model, same unit economics playbook; RevG 32.1% (still expanding rapidly, ~350 locations vs CMG's ~3,500 = long runway); GrossM 37.7% (restaurant ceiling, same as CMG); OM 6.4% (needs 10%), NM 4.8% (needs 5%), ROE 8.0% (needs 10%), FCF -0.2% (essentially breakeven) \u2014 all 4 within 2-3 quarters of clearing as new units mature and operating leverage kicks in; D/EV 0.066 (near-zero debt, clean balance sheet); fwd P/E 84x (growth premium, not a value entry); gate: OM \u2265 10% + NM \u2265 5% + FCF positive + ROE \u2265 10% \u2014 unit-level AUV growth + store maturity is the path, not a business model change; added 2026-08-04",
@@ -1805,7 +1904,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.34",
+        "0.418",
         "\u2264 0.20"
       ],
       [
@@ -1815,13 +1914,18 @@
       ]
     ],
     "note": "[LOCKED] Etsy \u2014 handmade/vintage marketplace; pure two-sided marketplace (no inventory, no fulfillment): 7.5M active sellers + 90M active buyers; GMS-based take rate ~21% = near-zero marginal cost per transaction once marketplace is liquid; GrossM 72.6%, FCF 16.3% (exceptional for marketplace), D/EV 0.13, fwd P/E 14.8x; OM 10.4% just above gate, NM 11.6% (yfinance TTM \u2014 see contamination note below), ROE 2.3% (gate \u226510%) only mechanical blocker (buyback-distorted equity base, ROIC cleaner signal); CONTAMINATED, per internal_margin_trend_scanner.py (2026-09-28): Schwab's raw netProfitMarginTTM/MRQ show a real sign flip, +7.1% TTM vs -7.0% MRQ \u2014 the most recent quarter alone was a net LOSS, not just softer margin, contradicting the positive NM this comment's yfinance figure implies; not an urgent promotion risk right now since ROE 2.3% already blocks it mechanically regardless (same reasoning as INVA elsewhere in this file), but the NM/ROE numbers here aren't fully trustworthy until a clean quarter shows TTM/MRQ converging \u2014 [LOCKED] added 2026-09-28 so this isn't silently promoted on the ROE gate clearing before the MRQ loss is understood; RevG -1.0% (post-COVID normalization \u2014 GMS peaked 2021, now stabilizing at higher baseline); differentiated from Amazon/Shopify: handmade/vintage category = not commoditizable (buyers come for uniqueness, not price), high repeat purchase intent; Depop (gen-z resale) + Reverb (music gear) extend addressable categories; gate: ROE inflecting toward 10% as earnings rebuild equity base + RevG turning positive as GMS stabilizes + MRQ net margin returning positive and converging with TTM; added 2026-08-04",
-    "grade": "A"
+    "grade": "B"
   },
   "W": {
     "fails": [
       [
+        "Debt/EV",
+        "0.235",
+        "\u2264 0.20"
+      ],
+      [
         "Op Margin",
-        "3.1%",
+        "2.5%",
         "\u2265 10%"
       ],
       [
@@ -1831,7 +1935,7 @@
       ],
       [
         "ROE/ROA",
-        "ROE None% / ROA 5.8%",
+        "ROE None% / ROA 6.6%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -1842,13 +1946,8 @@
     "fails": [
       [
         "Debt/EV",
-        "0.413",
+        "0.468",
         "\u2264 0.20"
-      ],
-      [
-        "Op Margin",
-        "9.9%",
-        "\u2265 10%"
       ],
       [
         "Net Margin",
@@ -1859,33 +1958,17 @@
     "note": "Aptiv \u2014 vehicle electrical architecture + ADAS components; makes the wiring harnesses and high-voltage distribution systems that connect every sensor, actuator, and ECU in a modern vehicle; EV vehicles require 2-3\u00d7 more electrical content than ICE \u2192 Aptiv revenue per vehicle grows as EV mix rises regardless of who wins the EV platform war; Signal & Power Solutions (70% of revenue, high-voltage wiring/connectors) + Advanced Safety & User Experience (ADAS sensors, domain controllers); GrossM 13.1% (auto-supplier margins, volume leverage story), OM 7.0% (below 10% gate), NM 4.3% (below 5%), D/EV 0.28, RevG 2.3% sluggish; all filters blocking \u2014 auto-supplier margins thin in trough; Motional autonomous driving JV (w/ Hyundai) written down in 2024, cleaned off balance sheet = cleaner story going forward; gate: OM \u2265 10% + NM \u2265 5% as EV platform launches drive content-per-vehicle expansion + D/EV \u2264 0.20 as FCF deleverages; added 2026-08-04",
     "grade": "B"
   },
-  "TPL": {
-    "fails": [
-      [
-        "FCF Yield",
-        "-0.2%",
-        "> 0%"
-      ]
-    ],
-    "note": "Texas Pacific Land \u2014 largest private landowner in Permian Basin (~880K acres); land royalty owner: leases surface + mineral acres to Permian operators (Pioneer, Occidental, Devon etc.) and collects a royalty % of every barrel/mcf produced on their land \u2014 no drilling, no capex, no operational risk; also runs water services (sourcing + disposal for Permian operators); GrossM 93.2%, OM 77.2%, NM 60.0%, ROE 36.5%, ROA 25.2%, D/EV 0.001 (zero debt), RevG 20.8% \u2014 A+ on every metric; FCF -0.2% only blocker (almost certainly yfinance artifact \u2014 a passive land royalty business with 60% NM doesn't structurally burn cash); gate: FCF confirmed positive next quarter data refresh; added WATCHLIST 2026-07-29",
-    "grade": "A+"
-  },
   "RPRX": {
     "fails": [
       [
         "Debt/EV",
-        "missing",
+        "0.207",
         "\u2264 0.20"
       ],
       [
-        "ROE/ROA",
-        "ROE None% / ROA None%",
-        "\u2265 10% / \u2265 15%"
-      ],
-      [
         "FCF Yield",
-        "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
+        "-1.1%",
+        "> 0%"
       ]
     ],
     "note": "Royalty Pharma \u2014 largest pharma royalty acquirer; owns royalty rights on ~35+ approved drugs (Vertex CF franchise/Trikafta, J&J Imbruvica, AZ Farxiga, Biogen Leqembi, Novartis Promacta, BMS Opdivo); same model as TPL but for drugs: funds late-stage trials or buys existing royalty streams from universities/biotechs, then collects % of drug sales for patent life \u2014 no clinical risk, no manufacturing, no sales force; D/EV 0.236 (deliberate leverage to fund royalty acquisitions, amortizes on incoming royalty cash \u2014 gate \u2264 0.20) + FCF -2.8% (royalty acquisition spend coded as investing outflow, same artifact as TPL \u2014 not structural cash burn) both blocking; grade A; REAL WITHIN-YEAR DETERIORATION, refreshed 2026-09-29 rather than left at the original NM 33.9%/ROE 13.8% snapshot: Schwab's raw netProfitMarginTTM/MRQ now show 32.0%/2.6% and operatingMarginTTM/MRQ show 53.1%/12.1% \u2014 the TTM average is being propped up by much stronger earlier quarters, and the trend has genuinely weakened, not just cooled slightly; epsChangePercentTTM -6.8% (real, mild, consistent direction, not an artifact contradiction); still no clinical/manufacturing risk structurally, this is a real earnings-trajectory softening worth tracking, not a data-quality flag; gate: OM/NM MRQ recovering back toward the TTM average, not just FCF/D-EV compressing as originally framed \u2014 the margin trend itself now needs watching too; added WATCHLIST 2026-07-29, refreshed 2026-09-29",
@@ -1895,12 +1978,12 @@
     "fails": [
       [
         "Op Margin",
-        "-265.0%",
+        "-99.3%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "-75.3%",
+        "-86.2%",
         "\u2265 5%"
       ],
       [
@@ -1911,7 +1994,7 @@
       [
         "FCF Yield",
         "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
+        "> 0% or rev_growth>=50%+NM>=10% or NM>=15%"
       ]
     ],
     "note": "Cerebras Systems \u2014 Wafer-Scale Engine (WSE-3): entire silicon wafer as single chip, 900K AI cores, 44GB on-chip SRAM; auto-promoted from FUTURE_RADAR 2026-07-29 [grade B, blocking: Op Margin -7.8%, P/E 183.3x]",
@@ -1921,7 +2004,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.231",
+        "0.225",
         "\u2264 0.20"
       ]
     ],
@@ -1932,12 +2015,17 @@
     "fails": [
       [
         "Debt/EV",
-        "0.355",
+        "0.442",
         "\u2264 0.20"
       ],
       [
+        "Op Margin",
+        "8.3%",
+        "\u2265 10%"
+      ],
+      [
         "FCF Yield",
-        "-44.8%",
+        "-57.4%",
         "> 0%"
       ]
     ],
@@ -1948,12 +2036,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.472",
+        "0.491",
         "\u2264 0.20"
       ],
       [
         "Op Margin",
-        "-45.0%",
+        "9.2%",
         "\u2265 10%"
       ],
       [
@@ -1963,13 +2051,13 @@
       ],
       [
         "ROE/ROA",
-        "ROE None% / ROA None%",
+        "ROE 1.9% / ROA 0.2%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
         "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
+        "> 0% or rev_growth>=50%+NM>=10% or NM>=15%"
       ]
     ],
     "note": "Apollo Global Management \u2014 ~$700B+ AUM across PE, credit, real assets, infrastructure; GP franchise + Athene Holdings (2022 merger, ~$250B life insurance/annuity reserves) \u2014 permanent capital moat: Athene reserves must be invested, and they flow into Apollo credit strategies, making Apollo both the GP and the structural LP (ARES/BX cannot replicate this); OM 21.9%, NM 5.3%, ROE 11.4%; D/EV 45.1% + FCF None both yfinance artifacts from Athene insurance consolidation (same read as AXP/VIRT \u2014 financial firm D/EV is not corporate debt risk); RevG 63.8% (Athene premium revenue in consolidated headline \u2014 fee-based AUM growth is the cleaner signal); fwdPE 12.1x cheap for the GP franchise; structural risks: (1) credit cycle \u2014 Athene invests in credit, marks down in a credit downturn unlike pure GPs; (2) insurance regulatory leash \u2014 RBC requirements constrain Athene's investment flexibility; (3) complexity \u2014 consolidated vs segment financials diverge, harder to model than BX/ARES; gate: fee-based revenue growth re-accelerating above 20% as AUM compounds + yfinance D/EV/FCF normalizing on segment basis; added WATCHLIST 2026-08-21",
@@ -1979,18 +2067,18 @@
     "fails": [
       [
         "Debt/EV",
-        "0.371",
+        "0.408",
         "\u2264 0.20"
       ],
       [
         "ROE/ROA",
-        "ROE 7.3% / ROA 1.4%",
+        "ROE 6.3% / ROA 1.2%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
         "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
+        "> 0% or rev_growth>=50%+NM>=10% or NM>=15%"
       ]
     ],
     "note": "KKR & Co. \u2014 ~$600B+ AUM across PE, credit, infrastructure, real assets; leading PE franchise (KKR buyout vintages among best-performing in industry) + Global Atlantic (2021 insurance acquisition, ~$160B reserves, same permanent capital thesis as APO/Athene but smaller relative scale); OM 20.7%, NM 12.2%, GrossM 54.8% \u2014 fee income economics clean; ROE 7.3% \u274c (below 10% gate \u2014 Global Atlantic insurance equity base compressing ROE, same artifact as ARES) + D/EV 35.9% \u274c (insurance liabilities, not corporate debt deterioration) + FCF None \u274c (financial firm artifact); RevG 7.8% (headline slow \u2014 Global Atlantic mix; AUM-driven fee RevG runs faster); fwdPE 14.5x; differentiated from APO: KKR Infrastructure is one of the most respected infra platforms globally (energy transition, digital infra, transport) \u2014 fee-based infrastructure AUM compounds at lower volatility than PE carry; gate: ROE crossing 10% as Global Atlantic equity base stabilizes + fee-based RevG re-accelerating above 15% + yfinance data normalizing; added WATCHLIST 2026-08-21",
@@ -2000,7 +2088,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.319",
+        "0.346",
         "\u2264 0.20"
       ]
     ],
@@ -2011,12 +2099,12 @@
     "fails": [
       [
         "Net Margin",
-        "-2.0%",
+        "4.0%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -2.7% / ROA 4.6%",
+        "ROE 6.5% / ROA 6.7%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -2027,7 +2115,7 @@
     "fails": [
       [
         "Op Margin",
-        "-32.5%",
+        "-28.2%",
         "\u2265 10%"
       ],
       [
@@ -2037,13 +2125,18 @@
       ],
       [
         "ROE/ROA",
-        "ROE -11.3% / ROA -7.2%",
+        "ROE -11.3% / ROA -7.9%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
-        "-3.5%",
+        "-4.6%",
         "> 0%"
+      ],
+      [
+        "P/E",
+        "250.5x",
+        "\u2264 100x"
       ]
     ],
     "note": "Ouster Inc. \u2014 digital LiDAR sensors (post-merger with Velodyne 2023); 3D perception for autonomous vehicles, mobile robotics, intelligent transportation, and industrial automation; digital ASIC-based architecture enables software-upgradeable firmware in the field + commoditization-resistant manufacturing roadmap; GrossM 46.6%, D/EV 3.1% (near-zero debt), RevG 62.8% \u2014 real industrial demand scaling; OM -26.0%, NM -26.0%, ROE -18.0%, FCF negative \u2014 deep investment phase, unit economics improving as ASIC cost curve runs; 3 blockers; gate: OM inflecting toward 0% as ASIC roadmap drives GrossM above 55% + FCF turning positive as robotics/AV volume scales; added WATCHLIST 2026-08-23",
@@ -2053,22 +2146,22 @@
     "fails": [
       [
         "Op Margin",
-        "-48.5%",
+        "-40.6%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "-46.7%",
+        "-44.8%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -131.4% / ROA -14.2%",
+        "ROE -153.2% / ROA -14.1%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "P/E",
-        "129.6x",
+        "134.3x",
         "\u2264 100x"
       ]
     ],
@@ -2079,13 +2172,8 @@
     "fails": [
       [
         "Debt/EV",
-        "0.504",
+        "0.555",
         "\u2264 0.20"
-      ],
-      [
-        "FCF Yield",
-        "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
       ]
     ],
     "note": "QCR Holdings \u2014 Midwest community bank holding company (Quad Cities IA/IL + St. Louis + Denver + Milwaukee markets); commercial banking + m2 Lease Funds (equipment leasing arm adds asset-light recurring fee income); community bank structural advantage: relationship lending + local credit underwriting = lower default rates in Midwest markets vs national peers; OM 37.5% (top-quartile community bank efficiency), NM 37.5%, ROE 12.9% \u2713, RevG 17.5% \u2713; D/EV and FCF screen as blockers (bank artifacts \u2014 deposits are liabilities by structure, bank FCF is not comparable to industrial FCF; same lens as NTRS/SCHW/IBKR); judge by: NIM trend + non-performing loans + tangible book value per share growth; gate: ROE consistently above 15% across a full rate cycle + RevG sustained above 10%; added WATCHLIST 2026-08-23",
@@ -2095,23 +2183,28 @@
     "fails": [
       [
         "Op Margin",
-        "-25.7%",
+        "-36.0%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "-37.8%",
+        "-29.7%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -15.5% / ROA -10.1%",
+        "ROE -12.2% / ROA -8.5%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
         "-3.2%",
         "> 0%"
+      ],
+      [
+        "P/E",
+        "661.3x",
+        "\u2264 100x"
       ]
     ],
     "note": "Ambiq Micro Inc. \u2014 ultra-low-power ARM Cortex-M MCU specialist; Apollo MCU series is the lowest-power ARM microcontroller on the market \u2014 battery life is the binding constraint in wearables/hearables/IoT, Ambiq wins on that axis; design wins include Samsung Galaxy Watch + hearing aid OEMs + always-on AI edge inferencing (keyword spotting, gesture recognition at \u00b5W power budgets); IPO Jul 2025, small float 21.7M shares (thin \u2014 explains $22\u2192$92\u2192$59 volatility); GrossM 43.6% TTM \u2192 45.0% MRQ (trending up), OM -37.8% TTM \u2192 -20.9% MRQ (biggest signal: operating leverage visible, nearly halved loss margin in one quarter), RevG TTM +31.9%; ROE -15.5%, FCF negative \u2014 investment phase; gate: OM inflecting toward 0% as Samsung/hearable design wins scale royalty stack over fixed R&D + ROE turning positive; added WATCHLIST 2026-08-23",
@@ -2120,13 +2213,8 @@
   "URGN": {
     "fails": [
       [
-        "Debt/EV",
-        "missing",
-        "\u2264 0.20"
-      ],
-      [
         "Op Margin",
-        "9.4%",
+        "-12.4%",
         "\u2265 10%"
       ],
       [
@@ -2136,13 +2224,13 @@
       ],
       [
         "ROE/ROA",
-        "ROE None% / ROA None%",
+        "ROE None% / ROA -8.5%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "FCF Yield",
-        "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
+        "-7.2%",
+        "> 0%"
       ]
     ],
     "note": "UroGen Pharma \u2014 specialty urology pharma; Jelmyto (mitomycin gel, FDA-cleared for low-grade upper tract urothelial carcinoma \u2014 segment with no alternative drug, historically required nephroureterectomy; Jelmyto enables kidney preservation) + UGN-301 (intravesical for NMIBC, second indication); GrossM 90.8% (drug economics solid), RevG 100.3% (commercial launch ramp \u2014 absolute revenue doubling, not a base effect); OM -51.7% (MRQ improving to -19.8%), losses from sales force build + physician education in commercial launch phase; D/Capital 304% = negative book equity from accumulated losses (standard pharma, not leverage risk); gate: OM inflecting toward 0% as Jelmyto revenue covers fixed sales force cost + UGN-301 approval expanding second indication revenue; added WATCHLIST 2026-08-23",
@@ -2152,7 +2240,7 @@
     "fails": [
       [
         "Op Margin",
-        "8.5%",
+        "7.7%",
         "\u2265 10%"
       ]
     ],
@@ -2163,12 +2251,12 @@
     "fails": [
       [
         "Op Margin",
-        "0.6%",
+        "8.3%",
         "\u2265 10%"
       ],
       [
         "ROE/ROA",
-        "ROE 7.2% / ROA 2.4%",
+        "ROE 9.4% / ROA 3.5%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -2179,7 +2267,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.286",
+        "0.262",
         "\u2264 0.20"
       ]
     ],
@@ -2189,9 +2277,14 @@
   "BROS": {
     "fails": [
       [
-        "Net Margin",
-        "4.9%",
-        "\u2265 5%"
+        "Debt/EV",
+        "0.224",
+        "\u2264 0.20"
+      ],
+      [
+        "Op Margin",
+        "9.8%",
+        "\u2265 10%"
       ]
     ],
     "note": "Dutch Bros \u2014 drive-thru coffee chain, aggressive unit growth (company-operated + franchise mix); GrossM 25.1% structural (QSR/beverage COGS, same lens as TXRH/WING) + NM 4.9% (hairline below 5% gate) + FCF yield 0.02% (heavy store-buildout capex, growth-phase not distress) all blocking; OM 12.8% \u2713, ROE 14.6% \u2713, D/EV 16.0% \u2713, RevG 32.5% \u2713 (strong); grade B; gate: FCF turning positive as unit growth matures + NM crossing 5%; added WATCHLIST 2026-09-06",
@@ -2201,7 +2294,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.422",
+        "0.412",
         "\u2264 0.20"
       ]
     ],
@@ -2212,7 +2305,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.206",
+        "0.219",
         "\u2264 0.20"
       ]
     ],
@@ -2223,7 +2316,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.269",
+        "0.291",
         "\u2264 0.20"
       ]
     ],
@@ -2266,7 +2359,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.288",
+        "0.276",
         "\u2264 0.20"
       ],
       [
@@ -2276,7 +2369,7 @@
       ],
       [
         "ROE/ROA",
-        "ROE -0.3% / ROA 3.8%",
+        "ROE -0.3% / ROA 3.9%",
         "\u2265 10% / \u2265 15%"
       ],
       [
@@ -2288,22 +2381,11 @@
     "note": "BioMarin Pharmaceutical \u2014 rare disease enzyme-replacement-therapy specialist; Voxzogo (achondroplasia, orphan drug moat) + hemophilia + PKU pipeline; GrossM 51.0% \u2713, OM 21.2% \u2713, RevG 19.9% \u2713 \u2014 3 blockers, all worse than this entry previously recorded: D/EV 0.262 (was 0.23, now above the 0.20 gate), NM 2.1% (was 8.3%, now well below the 5% gate), ROE 1.2% / ROA 3.3% (was ROE 4.5%, now well below both the 10%/15% thresholds) \u2014 real margin/returns deterioration since the original UNIVERSE add, not goodwill noise this time; grade B; moved from UNIVERSE 2026-09-11 \u2014 was sitting there on a stale comment claiming grade A with only 2 soft blockers; live re-check via Schwab + screener.py's own gates confirmed the business has actually gotten worse, not better, and nothing had caught it (this framework's daily auto-promotion appears one-directional \u2014 promotes WATCHLIST\u2192UNIVERSE, does not appear to demote UNIVERSE\u2192WATCHLIST when numbers deteriorate); gate back to UNIVERSE: D/EV \u2264 0.20 + NM \u2265 5% + ROE/ROA recovering as margins normalize",
     "grade": "B"
   },
-  "FIVE": {
-    "fails": [
-      [
-        "Op Margin",
-        "8.9%",
-        "\u2265 10%"
-      ]
-    ],
-    "note": "Five Below \u2014 value retailer, $1-5 (now up to $10+) price-point discretionary items targeting teens/tweens; GrossM 37.6% \u2713, NM 11.7% \u2713, ROE 28.3% \u2713, D/EV 0.144 \u2713, FCF 2.8% \u2713, RevG 22.9% \u2713 \u2014 6/7 gates; OM 8.9% sole blocker, hairline miss (1.1% below the 10% gate); grade B; $13.3B market cap; fwdPE 21.8x; gate to UNIVERSE: OM crossing 10% as store-base scale and pricing-tier expansion (moving past strict $1-5) absorb fixed costs; added WATCHLIST 2026-09-11",
-    "grade": "B"
-  },
   "PLNT": {
     "fails": [
       [
         "Debt/EV",
-        "0.435",
+        "0.438",
         "\u2264 0.20"
       ],
       [
@@ -2319,7 +2401,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.208",
+        "0.228",
         "\u2264 0.20"
       ],
       [
@@ -2335,54 +2417,32 @@
     "fails": [
       [
         "Op Margin",
-        "0.5%",
+        "-1.8%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "-4.8%",
+        "-3.8%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -9.0% / ROA -0.6%",
+        "ROE -6.8% / ROA -0.7%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
     "note": "Take-Two Interactive \u2014 video game publisher (Rockstar Games: GTA, Red Dead Redemption; 2K: NBA 2K, Borderlands; Zynga: mobile); GrossM 57.1% \u2713, D/EV 0.071 \u2713, FCF yield 3.1% \u2713 (positive despite GAAP losses) \u2014 3/7 gates; OM 0.5%, NM -4.8%, ROE -9.0%/ROA -0.6% all blocking \u2014 Zynga-driven amortization/impairment charges + heavy pre-launch marketing spend, not core-franchise weakness; the real tell is fy0/fy1 forward growth estimates of +213.7%/+187.0% \u2014 almost certainly GTA 6 anticipation (2026 launch window) baked into consensus, not noise; fwdPE 21.1x isn't expensive against that catalyst if it lands on schedule; grade B; $40.6B market cap; gate to UNIVERSE: OM/NM turning positive as GTA 6 revenue recognition begins; added WATCHLIST 2026-09-11",
     "grade": "B"
   },
-  "ARM": {
-    "fails": [
-      [
-        "Op Margin",
-        "7.6%",
-        "\u2265 10%"
-      ]
-    ],
-    "note": "Arm Holdings \u2014 licenses chip architecture (near-universal in mobile CPUs, expanding into AI/datacenter server designs); GrossM 97.5% \u2713 (licensing economics, near-zero marginal cost), NM 20.2% \u2713, ROE 13.4% \u2713, D/EV 0.002 \u2713 (essentially debt-free), RevG 22.4% \u2713 \u2014 6/7 gates; OM 7.6% sole blocker, hairline miss (2.4% below the 10% gate) \u2014 heavy R&D/SBC investment ahead of the datacenter-CPU expansion, not weak underlying economics; grade A; $271.5B market cap; fwdPE 83x, priced for that expansion; moved from UNIVERSE 2026-09-11 \u2014 was sitting there as a bare \"auto-promoted 2026-07-07\" stub with no real write-up and a stale A+ grade; live re-check shows real (if mild, single-notch) drift to grade A with one numeric blocker, which by this framework's own rule belongs in WATCHLIST, not UNIVERSE; gate back to UNIVERSE: OM crossing 10% as R&D/SBC normalizes relative to licensing revenue scale",
-    "grade": "A"
-  },
   "TTMI": {
     "fails": [
       [
         "Debt/EV",
-        "0.208",
+        "0.252",
         "\u2264 0.20"
       ]
     ],
     "note": "TTM Technologies \u2014 printed circuit board (PCB) manufacturer with meaningful aerospace/defense exposure (RF/microwave PCBs for radar/EW systems) alongside datacenter/AI-infrastructure, automotive, and medical end-markets; GrossM 21.2% (thin/structural to PCB manufacturing, capital-intensive commodity-adjacent business \u2014 same lens as steel/mining elsewhere in this framework), OM 10.9% \u2713 (barely clears), NM 7.0% \u2713, ROE 13.3% \u2713, D/EV 0.079 \u2713 (very low) \u2014 6/7 gates; FCF yield -0.1% sole blocker, barely negative \u2014 reflects heavy capex for capacity expansion during a PCB upcycle, not distress; RevG 37.4% strong; grade B; $13.3B market cap; fwdPE 18.3x; gate to UNIVERSE: FCF turning positive as expansion capex normalizes; added WATCHLIST 2026-09-12",
-    "grade": "B"
-  },
-  "DDS": {
-    "fails": [
-      [
-        "Op Margin",
-        "5.7%",
-        "\u2265 10%"
-      ]
-    ],
-    "note": "Dillard's \u2014 regional/mid-tier department store retailer (Southeast/Midwest concentration), long known for exceptionally disciplined buyback-driven capital allocation and inventory management vs. peers (Macy's/Kohl's-class names); D/EV 0.049 \u2713 (near debt-free), NM 10.3% \u2713, ROE 33.8% \u2713 (large buyback-reduced share count, same lens as SBUX/PLNT \u2014 real earnings power confirmed by ROA 12.0% independently solid too, not a pure leverage artifact), FCF 3.9% \u2713 \u2014 6/7 gates; OM 8.1% sole blocker, hairline miss (1.9% below the 10% gate) \u2014 thin by nature of department-store retail economics (same structural read as other legacy retailers), not deteriorating; RevG -0.4% roughly flat \u2014 mature, no-growth business, a real characteristic worth naming plainly, not organic decline; grade B; $10.2B market cap; fwdPE 18.9x; one of the named \"retail\" anchor sectors in the AI-disruption-resistance lens; gate to UNIVERSE: OM crossing 10%; added WATCHLIST 2026-09-12",
     "grade": "B"
   },
   "NTNX": {
@@ -2407,26 +2467,21 @@
         "ROE/ROA",
         "ROE -245.8% / ROA 9.2%",
         "\u2265 10% / \u2265 15%"
-      ],
-      [
-        "FCF Yield",
-        "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
       ]
     ],
     "note": "Lumentum \u2014 photonics/optical components (datacenter transceivers + 3D sensing + telecom); AI datacenter interconnect tailwind, RevG 109.3% (real accelerating growth) and OM 28.0% and D/EV 0.02 \u2014 the operating business is genuinely strong and accelerating, CONFIRMED with real dollar figures 2026-09-16 (not just a ratio-level hedge anymore): quarterly operating income growing every quarter \u2014 $15.0M \u2192 $63.9M \u2192 $175.6M \u2192 $281.7M (Sep'25 through Jun'26) \u2014 against a real one-time GAAP net loss of -$7,161.7M in the June 2026 quarter alone (almost certainly a large goodwill/intangible impairment at that scale); NM/ROE (-230.1%/-240.0% TTM, even worse on MRQ at -711.7%/\u2014 since the charge landed specifically in the most recent quarter, not spread across the trailing window) are the GAAP consequence of that one charge, not organic deterioration \u2014 actual reported/adjusted EPS (what the company and analysts track, excluding this kind of one-time item) has beaten estimates every single quarter for at least 5 straight quarters with no interruption; moved from UNIVERSE 2026-09-12 \u2014 was sitting there on a stale comment (\"A+\", no mention of the NM/ROE swing) that no longer matched live data, same pattern as the BMRN correction on 2026-09-11; grade A (mechanical NM/ROE gates fail on the GAAP charge, but the underlying business case is now confirmed strong, not just hedged); gate back to UNIVERSE: NM/ROE recovering as the June'26 quarter ages out of the trailing 12-month window over the next 2-3 quarters \u2014 this should resolve on its own as a mechanical rolloff, not require the business itself to change",
-    "grade": "A"
+    "grade": "B"
   },
   "INVA": {
     "fails": [
       [
         "Debt/EV",
-        "0.257",
+        "0.315",
         "\u2264 0.20"
       ]
     ],
     "note": "[LOCKED] Innoviva \u2014 royalty pharma; owns GSK royalty streams on RELVAR/BREO ELLIPTA + ANORO ELLIPTA (respiratory combination therapies), plus its own infectious-disease portfolio; ARTIFACT WARNING, worse than NTNX's case \u2014 raw Schwab payload shows operatingMarginTTM/netProfitMarginTTM at +81.2% but operatingMarginMRQ/netProfitMarginMRQ at -69.8% \u2014 not just a scaling glitch, a genuine swing from a large one-time gain in an earlier quarter (dominating the TTM average) to an actual operating LOSS in the most recent quarter alone; epsChangePercentTTM +811.8% and pegRatio ~0.008 both confirm the same TTM distortion; unlike NTNX, no clean explanation available (no known one-time tax item identified) \u2014 real open question whether the underlying GSK royalty stream itself is decelerating (patent-cliff risk on respiratory royalties is a known real characteristic of this business model, not hypothetical) or this is purely a one-time-charge timing artifact; mechanical filter still shows Debt/EV 0.266 as the nominal blocker (hairline-ish over the 0.20 gate) but that's beside the point given the NM/OM contamination above; grade (raw) A+, not trusted; do not treat any grade/number here as reliable until a clean quarter (or two) shows OM/NM converging between TTM and MRQ; [LOCKED] added 2026-09-12 so auto_promote_tickers() respects this \u2014 do not let this promote on the raw mechanical read; watch next earnings print specifically for whether MRQ OM/NM normalizes (one-time item resolving) or stays negative/decelerating (real royalty-stream softening) \u2014 added WATCHLIST 2026-09-12",
-    "grade": "A+"
+    "grade": "A"
   },
   "ZM": {
     "fails": [
@@ -2443,13 +2498,8 @@
     "fails": [
       [
         "Debt/EV",
-        "0.337",
+        "0.405",
         "\u2264 0.20"
-      ],
-      [
-        "Net Margin",
-        "4.7%",
-        "\u2265 5%"
       ]
     ],
     "note": "Ingevity Corporation \u2014 three segments: Performance Materials (activated carbon for automotive emissions control), Performance Chemicals (pavement/asphalt technologies, industrial specialty chemicals, oilfield chemicals), Advanced Polymer Technologies (engineered elastomeric products); D/EV 0.355 real blocker (0.155 above the 0.20 gate, not a hairline \u2014 genuine leverage, not a rounding-distance miss) + NM 4.7% hairline blocker (0.3pts below the 5% gate) \u2014 2/7 gates; grade A; sanity-checked for the NTNX/INVA/ZM-style artifact pattern first: NOT present \u2014 Schwab's raw operatingMarginMRQ (12.7%) is genuinely stronger than operatingMarginTTM (2.2%), consistent with a real within-year recovery (weak earlier quarters dragging the TTM average down, not a one-time gain distorting it), same read for netProfitMarginMRQ (11.2%) vs TTM (4.65%); epsChangePercentTTM a modest +24.2%, nothing like NTNX's 694%/INVA's 812%; one real, separate data-quality caveat worth flagging honestly rather than resolving by guessing \u2014 Schwab's own OpM (TTM 2.2%/MRQ 12.7%) doesn't match yfinance's OpM (29.9%, the figure this framework's gate check actually uses) at all; don't fully trust the OM figure driving this placement until that cross-vendor gap is understood, though it doesn't change the D/EV or NM blockers either way; trailing PE 95.5x looks expensive but fwdPE 11.3x is cheap \u2014 consistent with the recovering-margin trajectory already seen in the TTM-vs-MRQ gap, not a red flag; RevG -5.2% (real, worth naming plainly \u2014 a genuine top-line decline, not organic growth); $2.3B market cap; gate to UNIVERSE: D/EV \u2264 0.20 + NM crossing 5% as the within-year margin recovery continues; added WATCHLIST 2026-09-15",
@@ -2458,8 +2508,13 @@
   "HLIO": {
     "fails": [
       [
+        "Debt/EV",
+        "0.209",
+        "\u2264 0.20"
+      ],
+      [
         "ROE/ROA",
-        "ROE 7.7% / ROA 4.7%",
+        "ROE 8.5% / ROA 4.8%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -2470,12 +2525,12 @@
     "fails": [
       [
         "Op Margin",
-        "7.5%",
+        "7.3%",
         "\u2265 10%"
       ],
       [
         "ROE/ROA",
-        "ROE 4.7% / ROA 2.0%",
+        "ROE 6.2% / ROA 2.9%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -2486,8 +2541,13 @@
     "fails": [
       [
         "Debt/EV",
-        "0.304",
+        "0.349",
         "\u2264 0.20"
+      ],
+      [
+        "Net Margin",
+        "4.2%",
+        "\u2265 5%"
       ]
     ],
     "note": "Valvoline Inc. \u2014 quick-lube retail service centers (Valvoline Instant Oil Change), franchise + company-owned mix; spun off from the lubricant/chemicals brand itself, which was sold to Saudi Aramco 2023 \u2014 VVV retained only the retail service business; recurring revenue model (oil changes every 3-6 months), real switching-cost-light but habit/convenience-driven repeat business; D/EV 0.373 sole blocker, real not hairline (0.173 above the 0.20 gate) \u2014 the retail-service-center buildout carries real lease/franchise-financing leverage; GrossM 38.3% \u2713, OM 21.0% \u2713, NM 5.2% \u2713, ROE 28.4% \u2713, FCF 2.1% \u2713 \u2014 6/7 gates; grade A; $3.4B market cap; technical: -33.4% off 52w high, weekly RSI 29 (deeply oversold), weekly slope -9.2% (still falling hard), CMF -0.045 mild negative, 87w structure -23.8% below LT (a real discount zone by that measure, though still actively falling); gate to UNIVERSE: D/EV trending toward 0.20 as lease/franchise obligations amortize; added WATCHLIST 2026-09-21",
@@ -2497,19 +2557,29 @@
     "fails": [
       [
         "Debt/EV",
-        "0.247",
+        "0.29",
         "\u2264 0.20"
+      ],
+      [
+        "FCF Yield",
+        "-4.8%",
+        "> 0%"
       ]
     ],
     "note": "Gulfport Energy Corporation \u2014 natural gas E&P, Appalachian Utica Shale + Oklahoma SCOOP; commodity-price-cyclical, not a growth story right now \u2014 RevG -16.2% reflects the natgas price decline, not company-specific weakness; D/EV 0.246 sole blocker, hairline-ish (0.046 above the 0.20 gate); GrossM 68.1% \u2713, OM 49.5% \u2713, NM 36.5% \u2713, ROE 27.4% \u2713, FCF 3.6% \u2713 \u2014 6/7 gates; grade A+; $2.8B market cap; PE 6.1x genuinely cheap on a pure cash-flow basis; technical: -28.2% off 52w high, weekly RSI 41, weekly slope +2.7% (mildly positive despite sitting below its 10w MA \u2014 a real, if small, tension worth watching), CMF -0.078 mild negative, 87w structure -13.3% below LT; gate to UNIVERSE: D/EV \u2264 0.20; added WATCHLIST 2026-09-21",
-    "grade": "A+"
+    "grade": "A"
   },
   "SARO": {
     "fails": [
       [
         "Debt/EV",
-        "0.239",
+        "0.245",
         "\u2264 0.20"
+      ],
+      [
+        "Op Margin",
+        "9.7%",
+        "\u2265 10%"
       ]
     ],
     "note": "StandardAero, Inc. \u2014 aviation aftermarket MRO (engine/airframe/component maintenance-repair-overhaul) for commercial and business aviation; Carlyle Group-backed, IPO'd 2024 \u2014 real switching-cost moat once a shop is certified on an engine platform, but a young public company with limited independent trading/reporting history, worth naming plainly; D/EV 0.266 sole blocker (0.066 above the 0.20 gate); GrossM 15.0% (thin, structural to MRO labor/parts economics), OM 10.5% \u2713, NM 5.1% \u2713, ROE 12.3% \u2713, FCF 5.0% \u2713 \u2014 6/7 gates; grade B; $7.4B market cap; technical: -32.4% off 52w high, weekly RSI 35 (leaning oversold), weekly slope -6.3% (still declining), CMF -0.058 mild negative, 87w structure -19.3% below LT; gate to UNIVERSE: D/EV \u2264 0.20; added WATCHLIST 2026-09-21",
@@ -2530,13 +2600,8 @@
     "fails": [
       [
         "Op Margin",
-        "9.6%",
+        "9.7%",
         "\u2265 10%"
-      ],
-      [
-        "FCF Yield",
-        "-0.1%",
-        "> 0%"
       ]
     ],
     "note": "Elbit Systems Ltd. \u2014 Israeli defense electronics (ISR/EO systems, precision guided munitions, avionics, land/air/naval defense electronics); real tailwind from global defense-spending increases, not a hypothetical; sanity-checked for the NTNX/INVA/ZM-style artifact pattern first: NOT present \u2014 operatingMargin/netProfitMargin are close but NOT byte-identical (7.4491%/7.4417% TTM, 7.5872%/7.5919% MRQ), TTM-vs-MRQ consistent with a mild real improvement, epsChangePercentTTM a strong genuine +58.6%; D/EV 0.024 \u2713 (near debt-free), ROE 15.2% \u2713 clears independently of the low ROA (3.9%) \u2014 2 hairline blockers only: Op Margin 9.6% (0.4pts below the 10% gate) + FCF Yield -0.1% (essentially breakeven, not meaningfully negative) \u2014 5/7 gates; grade B; $35.2B market cap; RevG 15.9%, fy1 forward growth +12.9% (real, defense-spending-driven, not a one-time spike); technical: currently in a real pullback, not a strength signal \u2014 -1.8% below 10w MA, weekly RSI 49 neutral, weekly slope -1.1% mildly negative, CMF -0.149 real distribution (not mild), -19.6% off 52w high, 87w structure +27.4% \"moderate\"; gate to UNIVERSE: Op Margin crossing 10% + FCF Yield turning positive; added WATCHLIST 2026-09-22",
@@ -2546,7 +2611,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.293",
+        "0.322",
         "\u2264 0.20"
       ],
       [
@@ -2556,7 +2621,7 @@
       ],
       [
         "ROE/ROA",
-        "ROE 3.4% / ROA 3.4%",
+        "ROE 3.4% / ROA 3.2%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -2566,8 +2631,13 @@
   "NOVT": {
     "fails": [
       [
+        "Net Margin",
+        "4.9%",
+        "\u2265 5%"
+      ],
+      [
         "ROE/ROA",
-        "ROE 5.1% / ROA 4.1%",
+        "ROE 4.4% / ROA 3.4%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -2576,6 +2646,11 @@
   },
   "ALGM": {
     "fails": [
+      [
+        "Op Margin",
+        "9.5%",
+        "\u2265 10%"
+      ],
       [
         "Net Margin",
         "3.1%",
@@ -2594,17 +2669,17 @@
     "fails": [
       [
         "Debt/EV",
-        "0.517",
+        "0.646",
         "\u2264 0.20"
       ],
       [
         "Net Margin",
-        "-10.4%",
+        "-3.1%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE 6.2% / ROA 4.5%",
+        "ROE 5.1% / ROA 4.9%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -2615,7 +2690,7 @@
     "fails": [
       [
         "Op Margin",
-        "4.0%",
+        "6.2%",
         "\u2265 10%"
       ]
     ],
@@ -2626,7 +2701,7 @@
     "fails": [
       [
         "Op Margin",
-        "-3.3%",
+        "-37.3%",
         "\u2265 10%"
       ],
       [
@@ -2641,7 +2716,7 @@
       ],
       [
         "FCF Yield",
-        "-2.0%",
+        "-1.9%",
         "> 0%"
       ]
     ],
@@ -2662,18 +2737,18 @@
       ]
     ],
     "note": "Littelfuse \u2014 circuit-protection (fuses) + power semiconductors + sensors for electronics/auto/industrial; TTM loss is real and explained, not a mystery artifact \u2014 Q4 2025 carried a $301M non-cash goodwill impairment (Semiconductor Products business), producing a full-year 2025 GAAP loss (-$2.89 EPS); confirmed via SEC filings the company genuinely returned to profitability in H1 2026 ($164.6M net income for the six months ended June 27, 2026) \u2014 matches the live data exactly: OM/NM TTM -0.3% (impairment-dragged) vs MRQ +12.1% (real recovery, independently confirmed, not just a Schwab-margin reading); LOTS of real blockers on the trailing-basis mechanical gates: OM -0.3% \u2717 (10% gate), NM -0.3% \u2717 (5% gate), ROE -0.3% \u2717 and ROA 6.7% \u2717 (both fail, ROA below the 15% fallback floor too) \u2014 all casualties of the one-time charge aging through the TTM window, not ongoing deterioration; CLEAN: D/Capital 17.96% \u2713 (well inside the 20% gate), current ratio 2.76, FCF yield 3.36% \u2713 (real, positive); RevG TTM +15.4%, YoY +8.9% \u2014 both positive, consistent; cross-vendor note: yfinance's own operatingMargins reads +18.8%, notably different from Schwab's -0.3% TTM \u2014 same kind of unresolved gap already flagged for WOR/NGVT/CCEP; grade context: the \"clears in 1-2 quarters\" read is concrete, not just hopeful \u2014 Q4 2025 (the impairment quarter) rolls out of the trailing-twelve-month window within the next couple of reporting cycles, at which point OM/NM/ROE clear mechanically even without further operational improvement, purely from the one-time charge aging out of the average; $10.9B market cap, Beta 1.47; technical: -0.4% below 10w MA (essentially at it), weekly RSI 54 neutral, weekly slope +1.5% mildly positive, CMF +0.008 essentially neutral, -10.9% off 52w high, 87w structure +40.4% \"moderate\" \u2014 healthy, not extended; earnings Oct 28 (29d); gate to UNIVERSE: OM/NM/ROE/ROA clearing as Q4 2025 rolls out of the TTM window (mechanical) + real continued profitability confirming the H1 2026 recovery holds (not mechanical); added WATCHLIST 2026-09-29",
-    "grade": "A"
+    "grade": "B"
   },
   "BDC": {
     "fails": [
       [
         "Debt/EV",
-        "0.461",
+        "0.496",
         "\u2264 0.20"
       ],
       [
         "Op Margin",
-        "1.2%",
+        "8.6%",
         "\u2265 10%"
       ]
     ],
@@ -2689,13 +2764,13 @@
       ]
     ],
     "note": "Qnity Electronics, Inc. \u2014 semiconductor materials/consumables for chip fabrication, AI/data-center supercycle exposure; REAL SPINOFF, confirmed via search, not assumed \u2014 separated from DuPont de Nemours Nov 1, 2025 (1 DuPont share -> 2 Qnity shares), joined S&P 500, $24.7-34.2B market cap depending on source/date; same \"too new to fully trust\" category as HONA elsewhere in this framework, though more mature (~11.5 months post-spin vs HONA\\'s ~2); FAILS the mechanical quality filter on ROE 6.7% (below the 10% gate) \u2014 likely a transitional/spinoff-capitalization artifact, not confirmed either way; debt_to_ev 0.155 \u2713, OM 22.3% \u2713, NM 11.2% \u2713 all clear; PE 42.6x trailing vs fwd 21.5x \u2014 a large gap consistent with earnings still normalizing post-separation, not yet a stable read; RevG +22.1% TTM strong, real AI-driven growth; CONCRETE, mechanical reason this is still too new: this framework\\'s own get_extension_data() returns None for Q \u2014 insufficient weekly history (needs 55+ weekly bars, Q only has ~50 since the spin) to even compute a weekly zone/extension read yet; daily technical is genuinely weak right now regardless: below all 3 daily MAs, RSI 36.9 (soft), -6-7% across 10/20/50d; gate to UNIVERSE: enough weekly history to confirm a real extension/zone read + ROE clarifying as standalone financials settle, revisit after Q has a full year of independent reporting; added WATCHLIST 2026-10-15",
-    "grade": "A"
+    "grade": "B"
   },
   "PEP": {
     "fails": [
       [
         "Debt/EV",
-        "0.221",
+        "0.223",
         "\u2264 0.20"
       ]
     ],
@@ -2706,7 +2781,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.211",
+        "0.213",
         "\u2264 0.20"
       ]
     ],
@@ -2717,7 +2792,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.294",
+        "0.299",
         "\u2264 0.20"
       ]
     ],
@@ -2728,18 +2803,18 @@
     "fails": [
       [
         "Debt/EV",
-        "0.507",
+        "0.53",
         "\u2264 0.20"
       ]
     ],
     "note": "SM Energy Company \u2014 Permian/Midland Basin + South Texas E&P; found via the same cross-pool check as CVX/XOM/NVS/CNQ/MGY 2026-10-18, the one of the six that doesn\\'t clear screener.py\\'s own filter cleanly; real (not hairline) blocker \u2014 debt_to_ev 0.459, 0.259 above the 0.20 gate, real leverage, likely acquisition-related given the scale of growth below; otherwise A+ on every other measure \u2014 OM 60.3% \u2713 (highest in the batch), NM 20.2% \u2713, ROE 16.1% \u2713; PE 7.0x \u2014 very cheap, market pricing in the leverage concern; RevG +176.1% TTM \u2014 a real, large acquisition-driven jump (worth confirming the source before fully trusting the growth figure as organic); technical is extended, same Energy-sector pattern as CVX/XOM/CNQ: 4/4 weekly MA aligned, +8.49% above 10w MA, weekly RSI 64.1, 87w structure +50.6% \"stretched\" \u2014 the most extended name in the whole cross-pool batch, on top of being the one with a real blocker; gate to UNIVERSE: debt_to_ev crossing below 0.20 as the acquisition integrates; added WATCHLIST 2026-10-18",
-    "grade": "B"
+    "grade": "A"
   },
   "AMT": {
     "fails": [
       [
         "Debt/EV",
-        "0.323",
+        "0.335",
         "\u2264 0.20"
       ]
     ],
@@ -2750,7 +2825,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.209",
+        "0.214",
         "\u2264 0.20"
       ]
     ],
@@ -2761,7 +2836,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.284",
+        "0.285",
         "\u2264 0.20"
       ]
     ],
@@ -2772,7 +2847,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.318",
+        "0.306",
         "\u2264 0.20"
       ]
     ],
@@ -2783,12 +2858,12 @@
     "fails": [
       [
         "ROE/ROA",
-        "ROE 4.9% / ROA 2.0%",
+        "ROE 4.9% / ROA 2.1%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
     "note": "Diamondback Energy, Inc. \u2014 Permian Basin E&P, completed the ~$26B Endeavor Energy Resources acquisition in 2024; real (not hairline) blocker \u2014 ROE/ROA (3.5%/1.3%) well below the 10%/15% gates, but explainable, not organic weakness: GrossM 72.4% and OM 48.5% are both excellent, the gap down to NM 9.0% points to heavy acquisition-related D&A/interest weighing on reported earnings, same shape as RRX\\'s Altra-acquisition drag elsewhere in this framework; FCF yield 8.9% is the tell that cash generation is genuinely fine despite the depressed NM/ROE; D/EV 0.169 \u2713 clean; PE 38.3x trailing vs fwd PE only 10.5x \u2014 a real gap, market already pricing the earnings recovery as integration completes; RevG +52.5% TTM; technical healthy, not stretched: 4/4 weekly MA aligned, +1.82% above 10w MA, slope flat, weekly RSI 55.0 neutral, 87w structure +23.7% \"moderate\"; gate to UNIVERSE: ROE/ROA recovering as Endeavor integration completes and acquisition-related D&A normalizes; added WATCHLIST 2026-10-21",
-    "grade": "A"
+    "grade": "B"
   },
   "ASND": {
     "fails": [
@@ -2816,65 +2891,55 @@
     "fails": [
       [
         "FCF Yield",
-        "-3.5%",
+        "-3.8%",
         "> 0%"
       ]
     ],
     "note": "FTAI Aviation \u2014 CFM56 engine platform (powers 737/A320, largest narrowbody fleet in the world); buys used engines, refurbishes modules, leases/sells back to airlines at discount to OEM \u2014 toll booth on aviation, not the airline itself; OM 22.5%, NM 18.9%, ROA 11.3%, RevG 65.5%, fwd PE 18.5x; FCF -$320M \u2717 (main blocker \u2014 growth capex consuming cash or structural, unclear); D/EV 0.132 manageable (D/E 809 is buyback-distorted equity, not leverage deterioration); infrastructure segment separation adds complexity; Hindenburg short report (2024) raised accounting concerns \u2014 not fully resolved; down -34% from highs; gate: FCF turning positive + infrastructure separation complete + short report overhang cleared; Buffett/Munger would disapprove (aviation industry) \u2014 but this is the toll booth, not the airline; auto-promoted 2026-07-31 [grade A+, 1/4 MA]; blocking: FCF Yield -3.3%; auto-demoted from UNIVERSE 2026-10-24 [grade A] \u2014 was grade A+, now A",
     "grade": "A"
   },
-  "PKG": {
+  "IBOC": {
     "fails": [
       [
-        "ROE/ROA",
-        "ROE None% / ROA None%",
-        "\u2265 10% / \u2265 15%"
-      ],
-      [
-        "FCF Yield",
-        "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
+        "Debt/EV",
+        "0.202",
+        "\u2264 0.20"
       ]
     ],
-    "note": "Packaging Corporation of America \u2014 containerboard + corrugated packaging manufacturer, no merger integration noise (unlike IP/GPK peers currently digesting acquisitions); OM 13.1% \u2713, NM 7.3% \u2713, ROE 14.9% \u2713, D/EV 17.7% \u2713, FCF 2.0% \u2713, RevG 14.7% \u2713 \u2014 6/7 gates; GrossM 21.4% sole blocker, structural (containerboard/pulp manufacturing raw-material cost structure, same lens as mining/aggregates); grade A; added as part of a sector-coverage audit filling the \"paper\" gap in the AI-disruption-resistance lens; gate: GrossM structural exception confirmed via sustained OM/ROE strength; added UNIVERSE 2026-09-05; blocking: ROE/ROA ROE None% / ROA None%, FCF Yield missing (no data relief); auto-demoted from UNIVERSE 2026-10-24 [grade B] \u2014 was grade A, now B",
+    "note": "International Bancshares Corporation \u2014 Texas regional bank on the US-Mexico border corridor; border franchise = real moat in cross-border commerce, trade finance, remittances; found via the same dividend-list sweep 2026-11-05; same D/EV-doesn't-map-onto-a-bank caveat as CATY/STT above \u2014 the number (0.160) happens to clear but shouldn't be read as a genuinely low-leverage signal the way it would for a non-financial; OM 60.5% \u2713, NM 49.3% \u2713, ROE 12.9% \u2713 \u2014 passes; grade A; PE 10.3x cheap; added UNIVERSE 2026-11-05; blocking: Debt/EV 0.202, FCF Yield missing (no data relief); auto-demoted from UNIVERSE 2026-11-23 [grade B] \u2014 was grade A, now B",
     "grade": "B"
   },
-  "NVR": {
+  "MGY": {
     "fails": [
       [
-        "FCF Yield",
-        "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
+        "Debt/EV",
+        "0.242",
+        "\u2264 0.20"
       ]
     ],
-    "note": "NVR, Inc. \u2014 homebuilder with the capital-light land-option model (uses options to control lots instead of buying/developing land outright like DHI/LEN/TOL), real structural reason it's the quality standout of this group, not a coincidence; backfilled 2026-11-04 after a full-UNIVERSE quality audit found it sitting undocumented in the bare one-liner above; D/EV 0.068 \u2713, OM 14.1% \u2713, NM 11.1% \u2713, ROE 28.3% \u2713, ROA 15.1% \u2713 \u2014 genuinely strong across the board, only FCF yield shows as missing in yfinance (checked via Schwab: pcfRatio 16.78x, a perfectly healthy multiple \u2014 real cash generation, just a yfinance data gap, not an actual weakness); grade A; RevG -8.2% reflects the real housing-market slowdown, same macro backdrop as LEN below, but NVR's margins haven't cracked the way LEN's have; added UNIVERSE (date unknown, backfilled 2026-11-04); blocking: FCF Yield missing (no data relief); auto-demoted from UNIVERSE 2026-11-05 [grade B] \u2014 was grade A, now B",
-    "grade": "B"
+    "note": "Magnolia Oil & Gas Corporation \u2014 Eagle Ford shale E&P, same cross-pool discovery path 2026-10-18; PASSES cleanly, no blockers \u2014 debt_to_ev 0.067 \u2713 (very low), OM 50.7% \u2713, NM 28.8% \u2713, ROE 20.9% \u2713; grade A+; PE 11.1x \u2014 cheap; RevG +50.1% TTM; technical is a real pullback, not an extension \u2014 the inverse of CVX/XOM/CNQ in this same batch: 1/4 weekly MA aligned, -1.74% below 10w MA, slope only +0.17% (barely positive), weekly RSI 47.6 neutral, 87w structure only +3.74% \"at base\" \u2014 genuinely not stretched despite sharing the sector; added UNIVERSE 2026-10-18; blocking: Debt/EV 0.242; auto-demoted from UNIVERSE 2026-11-23 [grade A] \u2014 was grade A+, now A",
+    "grade": "A"
   },
-  "DUOL": {
+  "GEV": {
     "fails": [
       [
         "Op Margin",
-        "8.5%",
+        "8.2%",
         "\u2265 10%"
       ]
     ],
-    "note": "Duolingo \u2014 gamified language learning platform, strong engagement moat today; AI is both opportunity (AI tutors, conversation practice) and long-term structural threat (LLMs good enough at real-time translation/conversation coaching reduce core value prop); not imminent but moat question growing; gate: AI integration demonstrably deepens retention and expands addressable market rather than being competed around; auto-promoted 2026-07-13 [grade A+, 2/4 MA]; blocking: Op Margin 8.5%; auto-demoted from UNIVERSE 2026-11-06 [grade A] \u2014 was grade A+, now A",
+    "note": "GE Vernova \u2014 picks-and-shovels for entire energy transition; supplies wind turbines, gas turbines, grid (transformers/switchgear/HVDC) \u2014 every renewable project + datacenter power need touches GEV; OM 5.5% only blocker (offshore wind losses dragging profitable gas+grid mix; inflects as wind rolls off); D/EV 0.012, ROE 75.7%, FCF +3.0%, fwd P/E 46.8x; grade A+; at 52w highs +113% from low, 42% above 40w MA \u2014 wait for 20-25% correction (~$870-920); auto-promoted 2026-11-06 [grade A, 1/4 MA]; blocking: Op Margin 8.2%; auto-demoted from UNIVERSE 2026-11-23 [grade A] \u2014 was grade A+, now A",
     "grade": "A"
   },
-  "CVX": {
+  "LRN": {
     "fails": [
       [
-        "ROE/ROA",
-        "ROE None% / ROA None%",
-        "\u2265 10% / \u2265 15%"
-      ],
-      [
-        "FCF Yield",
-        "missing (no data relief)",
-        "> 0% or rev>50%+margin>10%"
+        "Debt/EV",
+        "0.212",
+        "\u2264 0.20"
       ]
     ],
-    "note": "Chevron Corporation \u2014 integrated oil major (upstream E&P + downstream refining); found via a cross-pool check 2026-10-18 \u2014 surfaced first in dividend_plays_for_longterm.py's separate dividend UNIVERSE, then independently verified it also clears screener.py's own quality filter cleanly, not just the dividend-specific grading; PASSES, no blockers \u2014 debt_to_ev 0.082 \u2713 (very low for an integrated major), OM 21.9% \u2713, NM 9.8%, ROE 12.2% \u2713; grade A; PE 20.6x; RevG +53.5% TTM \u2014 real, driven by the Hess Corporation acquisition closing (adds Guyana offshore production), not organic; REAL CAUTION on entry: 4/4 weekly MA aligned but extended \u2014 +7.87% above 10w MA, weekly RSI 68.3 (near overbought), 87w structure +36.4% \"stretched\", consistent with the broader Energy-sector extension right now; added UNIVERSE 2026-10-18; blocking: ROE/ROA ROE None% / ROA None%, FCF Yield missing (no data relief); auto-demoted from UNIVERSE 2026-11-06 [grade B] \u2014 was grade A, now B",
+    "note": "Stride Inc. (formerly K12) \u2014 #1 US virtual K-12 public school operator; state per-pupil funding follows the enrolled student \u2192 government contract model with sticky recurring revenue; regulatory moat: launching a virtual school requires state approval, district contracts, accreditation \u2014 not replicable quickly; Career Learning programs (Destinations Career Academy) expanding into workforce/vocational education; GrossM 38.4%, OM 20.8%, NM 12.2%, ROE 20.1%, D/EV 0.176, FCF 7.0%, RevG 2.7% (post-COVID enrollment normalization, not structural decline), fwdPE 8.9x \u2014 very cheap; -51% from 52w high ($171 \u2192 $84) \u2014 post-COVID enrollment reset + state legislative uncertainty in some markets (states occasionally revisit virtual school funding caps); grade A; risk: state-by-state regulatory changes could cap enrollment or reduce per-pupil rates \u2014 watch for state legislation each year; added 2026-08-05; blocking: Debt/EV 0.201; auto-demoted from UNIVERSE 2026-11-04 [grade B] \u2014 was grade A, now B; auto-promoted 2026-11-06 [grade B, 0/4 MA]; blocking: Debt/EV 0.212; auto-demoted from UNIVERSE 2026-11-23 [grade B] \u2014 was grade A, now B",
     "grade": "B"
   }
 }
