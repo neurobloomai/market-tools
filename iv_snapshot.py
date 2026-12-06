@@ -58,6 +58,14 @@ SPREAD_UNIVERSE = [
     # the live tool's intraday-augmented view implied. Adding them here is what
     # actually starts the clock; the TIERS entries alone never did anything.
     'ARM', 'COIN', 'BE', 'AAOI', 'CRDO', 'ALAB', 'MRVL', 'SEZL', 'DAVE',
+    # SAME BUG, AGAIN -- found 2026-12-06: MS/C (added to TIERS 2026-11-28) and
+    # ADBE/INTU/NOW (added to TIERS 2026-12-06) were only ever added to TIERS,
+    # never here, so main() below never fetched or persisted a single day of
+    # history for any of them -- confirmed by the live tool still showing "1 day
+    # stored" after more than a week for MS/C. TIERS membership alone does
+    # nothing for history accumulation, only SPREAD_UNIVERSE membership does --
+    # same lesson as the high-beta basket above, not re-learned fast enough.
+    'MS', 'C', 'ADBE', 'INTU', 'NOW',
 ]
 
 TIERS = {
