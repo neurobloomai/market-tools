@@ -80,6 +80,15 @@ TIERS = {
     # maxes at 12 across the whole chain, several strikes at zero, spreads as wide as
     # 32% -- thinner than even LITE, which was excluded from this same list the same day.
     'MS': 3, 'C': 3,
+    # Added 2026-12-06 -- ADBE/INTU/NOW checked against the same bar as MS/C/GS
+    # above (GS's weakest reading, 74 OI, is the accepted floor; LITE/BLK topped
+    # out at 24/12 OI and were excluded the same day MS/C were added). All three
+    # clear it comfortably: ADBE ATM-area OI 19-390 across nearby strikes, INTU
+    # real deep pockets (415 OI/724 vol at 270, 326 OI at 280) even though its
+    # exact ATM strike is thinner, NOW consistent moderate OI (38-278) with real
+    # volume everywhere, no thin/zero-OI strikes nearby. None as deep as MS's
+    # exceptional 2805 OI, but all comfortably above the floor.
+    'ADBE': 3, 'INTU': 3, 'NOW': 3,
 }
 
 
