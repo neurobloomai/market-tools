@@ -43,7 +43,10 @@ def _use_schwab():
 DATA_FILE = Path(__file__).parent / 'iv_data.json'
 
 SPREAD_UNIVERSE = [
-    'SPY', 'QQQ',
+    'SPY', 'QQQ', 'IWM',  # IWM added 2026-12-06 -- same tier-1 index-ETF liquidity as
+                          # SPY/QQQ, not an individual stock. ATM OI 1178/vol 1810,
+                          # surrounding strikes 186-2036, volume reaching 19,256 at
+                          # the 278 strike, tight spreads throughout (~1.7-2.6%).
     'NVDA', 'AAPL', 'MSFT', 'META', 'AMZN', 'GOOGL', 'TSLA',
     'MU', 'AMD', 'JPM', 'GS', 'NFLX',
     'PLTR',                     # added 2026-10-07 -- proven liquid in practice (two real
@@ -75,7 +78,7 @@ SPREAD_UNIVERSE = [
 ]
 
 TIERS = {
-    'SPY': 1, 'QQQ': 1,
+    'SPY': 1, 'QQQ': 1, 'IWM': 1,
     'NVDA': 2, 'AAPL': 2, 'MSFT': 2, 'META': 2,
     'AMZN': 2, 'GOOGL': 2, 'TSLA': 2,
     'MU': 3, 'AMD': 3, 'JPM': 3, 'GS': 3, 'NFLX': 3,
