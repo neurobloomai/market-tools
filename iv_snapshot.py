@@ -75,6 +75,11 @@ SPREAD_UNIVERSE = [
              # 333-3950, volume reaching 18k-24k contracts at nearby strikes --
              # one of the most liquid names checked this whole session. Added
              # here AND in TIERS together this time, not TIERS alone.
+    'DIS',  # Added 2026-12-06 -- checked against FIG same day, FIG NOT added
+            # (strikes just below the money essentially empty -- immature
+            # liquidity typical of a very recent IPO). DIS ATM OI 1047/vol 155,
+            # surrounding strikes 85-916, no zero-OI strikes nearby -- genuinely
+            # solid, comparable to GS/C/INTU.
 ]
 
 TIERS = {
@@ -107,6 +112,7 @@ TIERS = {
     # exceptional 2805 OI, but all comfortably above the floor.
     'ADBE': 3, 'INTU': 3, 'NOW': 3,
     'INTC': 3,
+    'DIS': 3,
 }
 
 
