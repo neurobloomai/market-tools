@@ -80,6 +80,11 @@ SPREAD_UNIVERSE = [
             # liquidity typical of a very recent IPO). DIS ATM OI 1047/vol 155,
             # surrounding strikes 85-916, no zero-OI strikes nearby -- genuinely
             # solid, comparable to GS/C/INTU.
+    'SNDK',  # Added 2026-12-06 -- exceptional liquidity, comparable to INTC.
+             # ATM-area OI 203-1243, strike 100 alone has OI 5397/vol 12,485,
+             # spread at that strike essentially zero ($8.40/$8.40). Also
+             # already the standout FCF-yield name (+12.5%) in the earlier
+             # MU/STX/SNDK/MRVL/AMD comparison this session.
 ]
 
 TIERS = {
@@ -113,6 +118,7 @@ TIERS = {
     'ADBE': 3, 'INTU': 3, 'NOW': 3,
     'INTC': 3,
     'DIS': 3,
+    'SNDK': 3,
 }
 
 
