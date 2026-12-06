@@ -66,6 +66,12 @@ SPREAD_UNIVERSE = [
     # nothing for history accumulation, only SPREAD_UNIVERSE membership does --
     # same lesson as the high-beta basket above, not re-learned fast enough.
     'MS', 'C', 'ADBE', 'INTU', 'NOW',
+    'INTC',  # Added 2026-12-06 -- checked against QCOM same day, QCOM NOT added
+             # (two adjacent strikes at 0 OI near the money, a real weakness).
+             # INTC is dramatically liquid -- ATM OI 1048, surrounding strikes
+             # 333-3950, volume reaching 18k-24k contracts at nearby strikes --
+             # one of the most liquid names checked this whole session. Added
+             # here AND in TIERS together this time, not TIERS alone.
 ]
 
 TIERS = {
@@ -97,6 +103,7 @@ TIERS = {
     # volume everywhere, no thin/zero-OI strikes nearby. None as deep as MS's
     # exceptional 2805 OI, but all comfortably above the floor.
     'ADBE': 3, 'INTU': 3, 'NOW': 3,
+    'INTC': 3,
 }
 
 
