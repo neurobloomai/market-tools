@@ -19,11 +19,27 @@
     "fails": [
       [
         "ROE/ROA",
-        "ROE 8.0% / ROA 4.8%",
+        "ROE 9.1% / ROA 5.2%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
     "note": "Walt Disney Company \u2014 diversified media/entertainment: Parks & Experiences, Studios (Marvel/Pixar/Lucasfilm/Fox IP), Direct-to-Consumer (Disney+/Hulu/ESPN+), Linear Networks (ESPN/ABC); discretionary override, mechanically fails the quality filter on ROE/ROA, not a hairline miss: ROE 8.0% (gate \u226510%), ROA 4.8% (gate \u226515%), both real misses rather than rounding distance. Everything else clears cleanly: D/EV 0.188 (just under the 0.20 gate), OM 19.3%, NM 8.7%, GrossM 37.6%, FCF yield +2.4% positive, fwdPE 15.9x reasonable, short interest negligible (1.2%/2.4d). Cause is structural, not a one-time artifact (contrast with the GILD/NTNX/INVA/ZM margin-artifact pattern above) \u2014 decades of goodwill from the Pixar/Marvel/Lucasfilm/Fox megadeals permanently inflates the balance sheet denominator, and Parks is capital-intensive, both durably depressing ROE/ROA independent of how the underlying business is actually performing; price $118.95, +15.0% vs 200d MA, moderately extended but not stretched. Added on discretionary override despite the real (not hairline) filter fail \u2014 logged as an override against the mechanical signal, not a redefinition of the gate; gate to UNIVERSE: ROE/ROA improving as the legacy-acquisition goodwill amortizes further and/or buybacks shrink the equity base, or a reassessment that the structural ROE/ROA ceiling here is permanent enough to just keep this WATCHLIST-only; added 2026-11-23",
+    "grade": "B"
+  },
+  "VOYA": {
+    "fails": [
+      [
+        "Debt/EV",
+        "0.335",
+        "\u2264 0.20"
+      ],
+      [
+        "ROE/ROA",
+        "ROE 9.5% / ROA 0.3%",
+        "\u2265 10% / \u2265 15%"
+      ]
+    ],
+    "note": "Voya Financial \u2014 retirement services (401k recordkeeping), investment management, employee benefits; spun off from ING U.S. in 2013; fails 2 gates: D/EV 0.335 (real miss, 67.5% over the \u22640.20 gate) + ROE 9.5%/ROA 0.3% (both just under their gates, hairline-adjacent); REAL STRENGTH: FCF yield +15.3%, among the strongest cash-generation readings checked this session; RevG TTM -4.8% (declining) but fy1 forward estimate jumps to +24.8%, a real expected reacceleration, not yet confirmed; fwdPE only 8.7x (trailing 15.6x) -- cheap if that growth shows up; price +10.7% vs 200d MA, mild extension; context worth naming but NOT independently verified live: Voya has reportedly been actively divesting/reinsuring its legacy variable annuity and universal life blocks over several years (deals with firms like Resolution Life), specifically to reduce the kind of liability-guarantee risk that kept Jackson Financial (JXN) off this list entirely -- if accurate, VOYA carries meaningfully less of that structural risk than JXN did, but treat as background context, not confirmed fact; grade B; short interest negligible; gate to UNIVERSE: D/EV below 0.20 + ROE crossing 10% + the fy1 growth estimate actually showing up in reported numbers; added WATCHLIST 2026-12-06",
     "grade": "B"
   },
   "TCMD": {
@@ -35,7 +51,7 @@
       ]
     ],
     "note": "Tactile Systems Technology \u2014 medical device company; Flexitouch/ACTitouch at-home pneumatic compression devices for lymphedema + chronic venous insufficiency; near-miss on a single hairline gate, not a broad fail: D/EV 0.032 (near-zero debt), NM 6.7%, ROE 11.0%, FCF yield +4.3% all clear cleanly; OM 9.4% is the SOLE blocker, just 0.6 points under the 10% gate; RevG TTM +7.1% vs fy0 +41.2% is an odd, unresolved divergence worth naming rather than ignoring (possibly a low-base-effect or methodology quirk, not independently confirmed here), fy1 fwd +25.1% still real growth either way; fwdPE 17.9x; micro-cap ($0.6B), short interest notably elevated (12.7% float, 10.1 days to cover) \u2014 worth knowing as a real signal some of the market disagrees, not dismissed given this is a near-miss rather than a clean pass; price $26.25, +2.3% vs 200d MA, not stretched; gate to UNIVERSE: OM crossing 10% (margin expansion as the at-home-device model scales) + the RevG discrepancy resolving one way or the other; added 2026-11-18",
-    "grade": "B"
+    "grade": "A"
   },
   "INSM": {
     "fails": [
@@ -56,12 +72,12 @@
       ],
       [
         "FCF Yield",
-        "-1.5%",
+        "-1.2%",
         "> 0%"
       ],
       [
         "P/E",
-        "220.2x",
+        "252.1x",
         "\u2264 100x"
       ]
     ],
@@ -87,11 +103,6 @@
   "MELI": {
     "fails": [
       [
-        "Debt/EV",
-        "0.209",
-        "\u2264 0.20"
-      ],
-      [
         "Op Margin",
         "7.4%",
         "\u2265 10%"
@@ -103,7 +114,7 @@
       ],
       [
         "FCF Yield",
-        "-3.7%",
+        "-3.3%",
         "> 0%"
       ]
     ],
@@ -135,7 +146,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.338",
+        "0.337",
         "\u2264 0.20"
       ],
       [
@@ -161,7 +172,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.257",
+        "0.273",
         "\u2264 0.20"
       ]
     ],
@@ -226,7 +237,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.215",
+        "0.205",
         "\u2264 0.20"
       ]
     ],
@@ -237,22 +248,22 @@
     "fails": [
       [
         "Op Margin",
-        "-2.5%",
+        "-1.3%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "0.8%",
+        "1.7%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE 1.5% / ROA -0.8%",
+        "ROE 2.3% / ROA -0.4%",
         "\u2265 10% / \u2265 15%"
       ],
       [
         "P/E",
-        "142.3x",
+        "131.2x",
         "\u2264 100x"
       ]
     ],
@@ -263,17 +274,17 @@
     "fails": [
       [
         "Op Margin",
-        "-3.5%",
+        "-3.1%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "-1.9%",
+        "-2.2%",
         "\u2265 5%"
       ],
       [
         "ROE/ROA",
-        "ROE -2.9% / ROA -1.0%",
+        "ROE -3.3% / ROA -0.9%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -364,7 +375,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.278",
+        "0.269",
         "\u2264 0.20"
       ]
     ],
@@ -375,7 +386,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.313",
+        "0.307",
         "\u2264 0.20"
       ]
     ],
@@ -397,7 +408,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.242",
+        "0.236",
         "\u2264 0.20"
       ]
     ],
@@ -413,6 +424,28 @@
       ]
     ],
     "note": "Monday.com \u2014 work OS (project mgmt + CRM + dev + marketing) built on a flexible canvas; Israel-based; GrossM 89.2%, FCF 25.2%, RevG 24.5% \u2014 the three honest signals; OM -0.1% (essentially breakeven, hairline below gate) + ROE 9.5% (hairline below 10% gate) both blocking; D/EV 0.064 (near-zero debt); fwdPE 16.9x; differentiated from MSFT Project/Asana/Smartsheet by flexibility (no-code automation, cross-team use cases) + Shopify/Salesforce integrations; gate: OM crossing 10% as S&M leverage builds + ROE crossing 10%; 2 hairline blockers \u2014 could clear in 1-2 quarters; added WATCHLIST 2026-08-07",
+    "grade": "B"
+  },
+  "KTB": {
+    "fails": [
+      [
+        "Debt/EV",
+        "0.222",
+        "\u2264 0.20"
+      ]
+    ],
+    "note": "Kontoor Brands \u2014 Wrangler + Lee denim, plus Helly Hansen outdoor apparel (2024 acquisition); denim peer to LEVI below; single, genuinely hairline miss: D/EV 0.22, just 0.02 over the \u22640.20 gate (10% over); everything else clean -- OM 14.5%, NM 5.8%, ROE 41.6% (ROA 11.0%, some gap consistent with buybacks, worth the usual caution not a red flag), FCF yield +9.1% strong; RevG soft (TTM +2.8%, fy0 was -3.3%) but fy1 forward estimate jumps to +22.9% -- a real expected acceleration, not yet confirmed; PE 29.1x trailing, fwd only 12.5x; price +11.8% vs 200d MA, mild extension; REAL CAVEAT worth naming plainly: short interest notably elevated (18.6% of float, 12.6 days to cover) -- a genuine signal some of the market disagrees with the growth-acceleration story, not dismissed just because the fundamentals look clean; grade B; gate to UNIVERSE: D/EV below 0.20 + the fy1 growth estimate actually showing up in reported numbers; added WATCHLIST 2026-12-01",
+    "grade": "B"
+  },
+  "LEVI": {
+    "fails": [
+      [
+        "Debt/EV",
+        "0.218",
+        "\u2264 0.20"
+      ]
+    ],
+    "note": "Levi Strauss \u2014 moved here from dividend_plays_for_longterm.py (was tracked there with its own ~2.85% yield/5-5 dividend-gate writeup; removed from there, not duplicated, now tracked once, here); 150+ yr denim brand (Levi\\'s + Dockers + Beyond Yoga), direct-to-consumer shift improving margins; single, genuinely hairline miss: D/EV 0.218, just 0.018 over the \u22640.20 gate (9% over); everything else clean -- OM 10.4%, NM 8.8%, ROE 26.2%, FCF yield +3.8%, PE only 15.2x (fwd 13.8x); RevG modest (TTM +4.3%, fy1 fwd +6.8%); price +6.2% vs 200d MA, mild extension not a discount; grade B; short interest moderate (9.1%/2.5d); gate to UNIVERSE: D/EV below 0.20 -- the closest-to-clearing gap of anything on this list; added WATCHLIST 2026-11-30",
     "grade": "B"
   },
   "SFM": {
@@ -466,7 +499,7 @@
       ],
       [
         "FCF Yield",
-        "-43.8%",
+        "-35.3%",
         "> 0%"
       ]
     ],
@@ -534,14 +567,14 @@
   "DELL": {
     "fails": [
       [
-        "Op Margin",
-        "9.9%",
-        "\u2265 10%"
+        "ROE/ROA",
+        "ROE None% / ROA 10.8%",
+        "\u2265 10% / \u2265 15%"
       ],
       [
-        "ROE/ROA",
-        "ROE None% / ROA 8.6%",
-        "\u2265 10% / \u2265 15%"
+        "FCF Yield",
+        "-0.2%",
+        "> 0%"
       ]
     ],
     "note": "Dell Technologies \u2014 largest US server + PC + storage vendor; ISG (Infrastructure Solutions Group) AI server business (PowerEdge + Nvidia GPU) driving RevG 87.5%; GrossM 19.2% (hardware assembler structural, same as SMCI but clean accounting) + OM 8.9% (1.1% below gate) + ROE 0% (negative book equity from aggressive buybacks \u2014 artifact, not failure) \u2014 all structural or artifacts; D/EV 0.102, FCF 1.9%; 4/4 MA aligned but +172.5% above 87w MA = extreme structural extension; gate: OM crossing 10% as AI server mix grows + price pulling back to rational entry zone; added WATCHLIST 2026-08-08",
@@ -572,7 +605,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.769",
+        "0.754",
         "\u2264 0.20"
       ],
       [
@@ -593,7 +626,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.303",
+        "0.271",
         "\u2264 0.20"
       ]
     ],
@@ -609,7 +642,7 @@
       ],
       [
         "FCF Yield",
-        "-16.5%",
+        "-16.1%",
         "> 0%"
       ]
     ],
@@ -620,7 +653,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.519",
+        "0.497",
         "\u2264 0.20"
       ],
       [
@@ -651,7 +684,7 @@
       ],
       [
         "P/E",
-        "147.6x",
+        "159.3x",
         "\u2264 100x"
       ]
     ],
@@ -662,7 +695,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.393",
+        "0.357",
         "\u2264 0.20"
       ]
     ],
@@ -673,7 +706,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.48",
+        "0.442",
         "\u2264 0.20"
       ],
       [
@@ -743,7 +776,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.29",
+        "0.272",
         "\u2264 0.20"
       ],
       [
@@ -759,7 +792,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.26",
+        "0.233",
         "\u2264 0.20"
       ]
     ],
@@ -770,7 +803,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.717",
+        "0.345",
         "\u2264 0.20"
       ],
       [
@@ -791,7 +824,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.658",
+        "0.631",
         "\u2264 0.20"
       ],
       [
@@ -832,11 +865,6 @@
   "COO": {
     "fails": [
       [
-        "Debt/EV",
-        "0.202",
-        "\u2264 0.20"
-      ],
-      [
         "ROE/ROA",
         "ROE 6.8% / ROA 2.7%",
         "\u2265 10% / \u2265 15%"
@@ -870,7 +898,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.315",
+        "0.3",
         "\u2264 0.20"
       ]
     ],
@@ -881,7 +909,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.253",
+        "0.239",
         "\u2264 0.20"
       ]
     ],
@@ -934,7 +962,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.417",
+        "0.413",
         "\u2264 0.20"
       ],
       [
@@ -950,12 +978,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.385",
+        "0.381",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-12.1%",
+        "-11.9%",
         "> 0%"
       ]
     ],
@@ -966,7 +994,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.399",
+        "0.391",
         "\u2264 0.20"
       ],
       [
@@ -982,12 +1010,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.373",
+        "0.369",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-5.1%",
+        "-5.0%",
         "> 0%"
       ]
     ],
@@ -998,12 +1026,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.404",
+        "0.398",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-8.2%",
+        "-8.0%",
         "> 0%"
       ]
     ],
@@ -1014,12 +1042,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.469",
+        "0.462",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-16.4%",
+        "-16.0%",
         "> 0%"
       ]
     ],
@@ -1030,7 +1058,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.257",
+        "0.254",
         "\u2264 0.20"
       ]
     ],
@@ -1041,7 +1069,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.434",
+        "0.42",
         "\u2264 0.20"
       ]
     ],
@@ -1068,7 +1096,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.282",
+        "0.259",
         "\u2264 0.20"
       ]
     ],
@@ -1079,7 +1107,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.55",
+        "0.534",
         "\u2264 0.20"
       ],
       [
@@ -1100,7 +1128,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.403",
+        "0.384",
         "\u2264 0.20"
       ],
       [
@@ -1126,7 +1154,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.358",
+        "0.344",
         "\u2264 0.20"
       ]
     ],
@@ -1137,18 +1165,18 @@
     "fails": [
       [
         "Debt/EV",
-        "0.302",
+        "0.295",
         "\u2264 0.20"
       ]
     ],
     "note": "Cheniere Energy \u2014 largest US LNG export terminal operator (Sabine Pass + Corpus Christi); long-term take-or-pay SPAs (20yr contracts) = utility-like contracted cash flows; Europe permanent de-Russian gas = structural LNG demand floor; FCF $1.7B + ROE 28.9% show real economics; D/E 3.2 structural terminal infrastructure debt (same read as telecom capex, not deteriorating); GAAP OM distorted by commodity MTM hedging accounting \u2014 FCF is the signal, not OM; B (3/7); MA 3/4, slope negative \u2014 below MA20w $249, entry on weekly alignment recovery",
-    "grade": "A"
+    "grade": "B"
   },
   "LDOS": {
     "fails": [
       [
         "Debt/EV",
-        "0.314",
+        "0.298",
         "\u2264 0.20"
       ]
     ],
@@ -1164,7 +1192,7 @@
       ],
       [
         "FCF Yield",
-        "-1.6%",
+        "-1.5%",
         "> 0%"
       ]
     ],
@@ -1190,7 +1218,7 @@
       ],
       [
         "FCF Yield",
-        "-2.2%",
+        "-2.0%",
         "> 0%"
       ]
     ],
@@ -1201,7 +1229,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.557",
+        "0.54",
         "\u2264 0.20"
       ],
       [
@@ -1221,7 +1249,7 @@
       ],
       [
         "FCF Yield",
-        "-9.1%",
+        "-8.5%",
         "> 0%"
       ]
     ],
@@ -1243,7 +1271,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.454",
+        "0.432",
         "\u2264 0.20"
       ]
     ],
@@ -1254,7 +1282,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.311",
+        "0.298",
         "\u2264 0.20"
       ]
     ],
@@ -1265,18 +1293,13 @@
     "fails": [
       [
         "Op Margin",
-        "0.5%",
+        "4.1%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "0.3%",
+        "1.0%",
         "\u2265 5%"
-      ],
-      [
-        "ROE/ROA",
-        "ROE 4.4% / ROA 0.3%",
-        "\u2265 10% / \u2265 15%"
       ]
     ],
     "note": "Symbotic \u2014 warehouse AI robotics, Walmart-backed; revenue scaling, margins early",
@@ -1297,7 +1320,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.294",
+        "0.285",
         "\u2264 0.20"
       ]
     ],
@@ -1367,7 +1390,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.371",
+        "0.36",
         "\u2264 0.20"
       ],
       [
@@ -1425,7 +1448,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.214",
+        "0.203",
         "\u2264 0.20"
       ],
       [
@@ -1451,7 +1474,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.295",
+        "0.268",
         "\u2264 0.20"
       ]
     ],
@@ -1462,7 +1485,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.456",
+        "0.432",
         "\u2264 0.20"
       ]
     ],
@@ -1526,17 +1549,17 @@
     "fails": [
       [
         "Debt/EV",
-        "0.343",
+        "0.372",
         "\u2264 0.20"
       ],
       [
         "Op Margin",
-        "8.1%",
+        "7.6%",
         "\u2265 10%"
       ],
       [
         "Net Margin",
-        "4.8%",
+        "4.3%",
         "\u2265 5%"
       ]
     ],
@@ -1547,7 +1570,7 @@
     "fails": [
       [
         "Op Margin",
-        "6.5%",
+        "7.0%",
         "\u2265 10%"
       ],
       [
@@ -1557,13 +1580,8 @@
       ],
       [
         "ROE/ROA",
-        "ROE 1.2% / ROA 0.9%",
+        "ROE 1.2% / ROA 1.0%",
         "\u2265 10% / \u2265 15%"
-      ],
-      [
-        "FCF Yield",
-        "-0.1%",
-        "> 0%"
       ]
     ],
     "note": "SiTime \u2014 MEMS-based silicon timing near-monopoly (~70% share) displacing quartz crystal oscillators across 5G base stations, AI datacenter synchronization, automotive ADAS, industrial IoT; fabless, TSMC-manufactured; moat = MEMS expertise + software-programmable frequency (quartz is fixed, silicon is tunable) + qualification switching costs in telecom/auto; GrossM 58.7%, OM 10.6% (just clearing gate for first time post-trough), NM 3.0% + ROE 1.3% blocking \u2014 cyclical recovery from brutal 2022-23 inventory correction, earnings lagging revenue; RevG 126.5% = recovery base effect + real demand, not steady-state; D/EV 0.063; 4/4 MA but +116.2% above 87w MA = extreme structural extension (price $725, 87w MA $335) \u2014 market pricing years of monopoly earnings ahead of actual earnings; 10w slope -5.9% turning down; gate to UNIVERSE: NM \u2265 5% + ROE \u2265 10% as revenue scale absorbs fixed R&D/opex \u2014 likely 2-3 quarters if RevG sustains at 40-50%",
@@ -1584,13 +1602,8 @@
     "fails": [
       [
         "Debt/EV",
-        "0.297",
+        "0.269",
         "\u2264 0.20"
-      ],
-      [
-        "Op Margin",
-        "8.1%",
-        "\u2265 10%"
       ]
     ],
     "note": "Hewlett Packard Enterprise \u2014 enterprise servers/networking/storage; AI server demand driving RevG +33.7%, but that growth doesn't buy quality (post-2026-10-24 fix) \u2014 gate is purely capital efficiency: OM 12.6% \u2713, NM 6.7% \u2713, ROE 10.9% \u2713, FCF yield 6.3% \u2713; single blocker is D/EV 0.227, a hairline miss vs the 0.20 gate (one tick over, not a leverage concern); fwdPE 29.2x; gate: D/EV crossing below 0.20 as FCF-funded deleveraging continues; added WATCHLIST 2026-10-24",
@@ -1610,13 +1623,13 @@
       ]
     ],
     "note": "Okta, Inc. \u2014 identity/access management SaaS (workforce + customer identity, Auth0 acquisition 2021); single blocker, real: ROE 4.3% / ROA 1.6%, both well below the 10%/15% gates; checked for an artifact given the huge epsChangePercentTTM (+2333%) and the ROE/ROA-vs-margin gap \u2014 not an impossible-number artifact like NTNX/AFRM: TTM net margin 9.6% is a real, modest figure and MRQ is actually HIGHER (14.4%), a genuine improving trend, and the extreme EPS% swing is explained by Okta coming off a near-zero prior-year earnings base, not a one-time item; the low ROE/ROA reads as the same serial-acquirer-goodwill pattern already documented for TDY/AME/MKSI \u2014 the ~$6.5B mostly-stock Auth0 deal inflated both equity and total assets, diluting the ratios even as the underlying business genuinely improves; D/EV 0.002 \u2713 (essentially debt-free), GrossM 78.1% \u2713 (strong SaaS margin), OM 13.3% \u2713, NM 9.6% \u2713, FCF yield 2.9% \u2713 \u2014 everything else clears comfortably; grade not applicable via the mechanical filter (fails on ROE/ROA alone); fwdPE 47.6x rich; RevG 10.6%; gate: ROE/ROA continuing to recover as the MRQ margin improvement (9.6%\u219214.4%) persists and the Auth0 goodwill drag ages; added WATCHLIST 2026-10-30",
-    "grade": "A"
+    "grade": "B"
   },
   "ITRI": {
     "fails": [
       [
         "Debt/EV",
-        "0.32",
+        "0.304",
         "\u2264 0.20"
       ]
     ],
@@ -1627,12 +1640,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.329",
+        "0.305",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-5.7%",
+        "-5.2%",
         "> 0%"
       ]
     ],
@@ -1643,7 +1656,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.522",
+        "0.483",
         "\u2264 0.20"
       ]
     ],
@@ -1654,12 +1667,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.222",
+        "0.223",
         "\u2264 0.20"
       ],
       [
         "ROE/ROA",
-        "ROE 5.7% / ROA 3.6%",
+        "ROE 5.7% / ROA 3.8%",
         "\u2265 10% / \u2265 15%"
       ]
     ],
@@ -1692,12 +1705,12 @@
     "fails": [
       [
         "Debt/EV",
-        "1.05",
+        "1.02",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-287.7%",
+        "-241.2%",
         "> 0%"
       ]
     ],
@@ -1767,7 +1780,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.275",
+        "0.261",
         "\u2264 0.20"
       ],
       [
@@ -1798,7 +1811,7 @@
       ],
       [
         "FCF Yield",
-        "-4.6%",
+        "-3.8%",
         "> 0%"
       ]
     ],
@@ -1809,7 +1822,7 @@
     "fails": [
       [
         "FCF Yield",
-        "-2.4%",
+        "-2.2%",
         "> 0%"
       ]
     ],
@@ -1835,7 +1848,7 @@
       ],
       [
         "FCF Yield",
-        "-0.6%",
+        "-0.5%",
         "> 0%"
       ]
     ],
@@ -1893,7 +1906,7 @@
       ],
       [
         "FCF Yield",
-        "-0.2%",
+        "-0.1%",
         "> 0%"
       ]
     ],
@@ -1904,7 +1917,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.418",
+        "0.404",
         "\u2264 0.20"
       ],
       [
@@ -1920,7 +1933,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.235",
+        "0.228",
         "\u2264 0.20"
       ],
       [
@@ -1946,7 +1959,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.468",
+        "0.447",
         "\u2264 0.20"
       ],
       [
@@ -1962,7 +1975,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.207",
+        "0.202",
         "\u2264 0.20"
       ],
       [
@@ -2000,22 +2013,11 @@
     "note": "Cerebras Systems \u2014 Wafer-Scale Engine (WSE-3): entire silicon wafer as single chip, 900K AI cores, 44GB on-chip SRAM; auto-promoted from FUTURE_RADAR 2026-07-29 [grade B, blocking: Op Margin -7.8%, P/E 183.3x]",
     "grade": "B"
   },
-  "GCT": {
-    "fails": [
-      [
-        "Debt/EV",
-        "0.225",
-        "\u2264 0.20"
-      ]
-    ],
-    "note": "GigaCloud Technology \u2014 B2B marketplace for large-parcel goods (furniture, appliances, fitness equipment, home d\u00e9cor); connects Chinese manufacturers to overseas resellers/retailers; marketplace model with logistics integration (handles warehousing + last-mile for oversized goods) = not pure software; GrossM 23.4% (structural \u2014 physical logistics drag, not a SaaS platform), OM 11.8%, NM 10.8%, ROE 32.1% (exceptional), D/EV 0.262, FCF 4.2%, RevG 32.2%; 5/7 gates, grade \u2014; blockers: GrossM 23.4% (structural, marketplace with logistics overhead vs 40% gate) + D/EV 0.262 (above 0.20 \u2014 debt vs EV); caution: currently +44.8% above 10w MA \u2014 very extended, not an entry, monitor for base; gate to UNIVERSE: GrossM approaching 30%+ as take-rate improves + D/EV \u2264 0.20 via FCF deleveraging; added 2026-08-06",
-    "grade": "B"
-  },
   "SMCI": {
     "fails": [
       [
         "Debt/EV",
-        "0.442",
+        "0.414",
         "\u2264 0.20"
       ],
       [
@@ -2025,7 +2027,7 @@
       ],
       [
         "FCF Yield",
-        "-57.4%",
+        "-52.3%",
         "> 0%"
       ]
     ],
@@ -2036,7 +2038,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.491",
+        "0.456",
         "\u2264 0.20"
       ],
       [
@@ -2067,7 +2069,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.408",
+        "0.389",
         "\u2264 0.20"
       ],
       [
@@ -2088,7 +2090,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.346",
+        "0.332",
         "\u2264 0.20"
       ]
     ],
@@ -2130,12 +2132,12 @@
       ],
       [
         "FCF Yield",
-        "-4.6%",
+        "-3.9%",
         "> 0%"
       ],
       [
         "P/E",
-        "250.5x",
+        "297.1x",
         "\u2264 100x"
       ]
     ],
@@ -2161,7 +2163,7 @@
       ],
       [
         "P/E",
-        "134.3x",
+        "145.9x",
         "\u2264 100x"
       ]
     ],
@@ -2172,7 +2174,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.555",
+        "0.547",
         "\u2264 0.20"
       ]
     ],
@@ -2203,7 +2205,7 @@
       ],
       [
         "P/E",
-        "661.3x",
+        "664.3x",
         "\u2264 100x"
       ]
     ],
@@ -2229,7 +2231,7 @@
       ],
       [
         "FCF Yield",
-        "-7.2%",
+        "-6.7%",
         "> 0%"
       ]
     ],
@@ -2267,7 +2269,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.262",
+        "0.248",
         "\u2264 0.20"
       ]
     ],
@@ -2278,7 +2280,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.224",
+        "0.206",
         "\u2264 0.20"
       ],
       [
@@ -2294,7 +2296,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.412",
+        "0.405",
         "\u2264 0.20"
       ]
     ],
@@ -2305,7 +2307,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.219",
+        "0.206",
         "\u2264 0.20"
       ]
     ],
@@ -2316,7 +2318,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.291",
+        "0.264",
         "\u2264 0.20"
       ]
     ],
@@ -2359,7 +2361,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.276",
+        "0.252",
         "\u2264 0.20"
       ],
       [
@@ -2385,7 +2387,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.438",
+        "0.44",
         "\u2264 0.20"
       ],
       [
@@ -2401,7 +2403,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.228",
+        "0.217",
         "\u2264 0.20"
       ],
       [
@@ -2438,7 +2440,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.252",
+        "0.237",
         "\u2264 0.20"
       ]
     ],
@@ -2476,7 +2478,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.315",
+        "0.306",
         "\u2264 0.20"
       ]
     ],
@@ -2498,20 +2500,15 @@
     "fails": [
       [
         "Debt/EV",
-        "0.405",
+        "0.384",
         "\u2264 0.20"
       ]
     ],
     "note": "Ingevity Corporation \u2014 three segments: Performance Materials (activated carbon for automotive emissions control), Performance Chemicals (pavement/asphalt technologies, industrial specialty chemicals, oilfield chemicals), Advanced Polymer Technologies (engineered elastomeric products); D/EV 0.355 real blocker (0.155 above the 0.20 gate, not a hairline \u2014 genuine leverage, not a rounding-distance miss) + NM 4.7% hairline blocker (0.3pts below the 5% gate) \u2014 2/7 gates; grade A; sanity-checked for the NTNX/INVA/ZM-style artifact pattern first: NOT present \u2014 Schwab's raw operatingMarginMRQ (12.7%) is genuinely stronger than operatingMarginTTM (2.2%), consistent with a real within-year recovery (weak earlier quarters dragging the TTM average down, not a one-time gain distorting it), same read for netProfitMarginMRQ (11.2%) vs TTM (4.65%); epsChangePercentTTM a modest +24.2%, nothing like NTNX's 694%/INVA's 812%; one real, separate data-quality caveat worth flagging honestly rather than resolving by guessing \u2014 Schwab's own OpM (TTM 2.2%/MRQ 12.7%) doesn't match yfinance's OpM (29.9%, the figure this framework's gate check actually uses) at all; don't fully trust the OM figure driving this placement until that cross-vendor gap is understood, though it doesn't change the D/EV or NM blockers either way; trailing PE 95.5x looks expensive but fwdPE 11.3x is cheap \u2014 consistent with the recovering-margin trajectory already seen in the TTM-vs-MRQ gap, not a red flag; RevG -5.2% (real, worth naming plainly \u2014 a genuine top-line decline, not organic growth); $2.3B market cap; gate to UNIVERSE: D/EV \u2264 0.20 + NM crossing 5% as the within-year margin recovery continues; added WATCHLIST 2026-09-15",
-    "grade": "A"
+    "grade": "B"
   },
   "HLIO": {
     "fails": [
-      [
-        "Debt/EV",
-        "0.209",
-        "\u2264 0.20"
-      ],
       [
         "ROE/ROA",
         "ROE 8.5% / ROA 4.8%",
@@ -2541,7 +2538,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.349",
+        "0.334",
         "\u2264 0.20"
       ],
       [
@@ -2557,12 +2554,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.29",
+        "0.282",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-4.8%",
+        "-4.6%",
         "> 0%"
       ]
     ],
@@ -2573,7 +2570,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.245",
+        "0.235",
         "\u2264 0.20"
       ],
       [
@@ -2611,7 +2608,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.322",
+        "0.309",
         "\u2264 0.20"
       ],
       [
@@ -2669,7 +2666,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.646",
+        "0.604",
         "\u2264 0.20"
       ],
       [
@@ -2716,7 +2713,7 @@
       ],
       [
         "FCF Yield",
-        "-1.9%",
+        "-1.6%",
         "> 0%"
       ]
     ],
@@ -2743,7 +2740,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.496",
+        "0.466",
         "\u2264 0.20"
       ],
       [
@@ -2770,7 +2767,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.223",
+        "0.218",
         "\u2264 0.20"
       ]
     ],
@@ -2781,7 +2778,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.213",
+        "0.21",
         "\u2264 0.20"
       ]
     ],
@@ -2792,7 +2789,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.299",
+        "0.3",
         "\u2264 0.20"
       ]
     ],
@@ -2803,7 +2800,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.53",
+        "0.524",
         "\u2264 0.20"
       ]
     ],
@@ -2814,7 +2811,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.335",
+        "0.334",
         "\u2264 0.20"
       ]
     ],
@@ -2825,7 +2822,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.214",
+        "0.205",
         "\u2264 0.20"
       ]
     ],
@@ -2836,7 +2833,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.285",
+        "0.276",
         "\u2264 0.20"
       ]
     ],
@@ -2847,7 +2844,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.306",
+        "0.294",
         "\u2264 0.20"
       ]
     ],
@@ -2891,7 +2888,7 @@
     "fails": [
       [
         "FCF Yield",
-        "-3.8%",
+        "-3.5%",
         "> 0%"
       ]
     ],
@@ -2902,7 +2899,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.202",
+        "0.201",
         "\u2264 0.20"
       ]
     ],
@@ -2913,7 +2910,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.242",
+        "0.239",
         "\u2264 0.20"
       ]
     ],
@@ -2930,16 +2927,5 @@
     ],
     "note": "GE Vernova \u2014 picks-and-shovels for entire energy transition; supplies wind turbines, gas turbines, grid (transformers/switchgear/HVDC) \u2014 every renewable project + datacenter power need touches GEV; OM 5.5% only blocker (offshore wind losses dragging profitable gas+grid mix; inflects as wind rolls off); D/EV 0.012, ROE 75.7%, FCF +3.0%, fwd P/E 46.8x; grade A+; at 52w highs +113% from low, 42% above 40w MA \u2014 wait for 20-25% correction (~$870-920); auto-promoted 2026-11-06 [grade A, 1/4 MA]; blocking: Op Margin 8.2%; auto-demoted from UNIVERSE 2026-11-23 [grade A] \u2014 was grade A+, now A",
     "grade": "A"
-  },
-  "LRN": {
-    "fails": [
-      [
-        "Debt/EV",
-        "0.212",
-        "\u2264 0.20"
-      ]
-    ],
-    "note": "Stride Inc. (formerly K12) \u2014 #1 US virtual K-12 public school operator; state per-pupil funding follows the enrolled student \u2192 government contract model with sticky recurring revenue; regulatory moat: launching a virtual school requires state approval, district contracts, accreditation \u2014 not replicable quickly; Career Learning programs (Destinations Career Academy) expanding into workforce/vocational education; GrossM 38.4%, OM 20.8%, NM 12.2%, ROE 20.1%, D/EV 0.176, FCF 7.0%, RevG 2.7% (post-COVID enrollment normalization, not structural decline), fwdPE 8.9x \u2014 very cheap; -51% from 52w high ($171 \u2192 $84) \u2014 post-COVID enrollment reset + state legislative uncertainty in some markets (states occasionally revisit virtual school funding caps); grade A; risk: state-by-state regulatory changes could cap enrollment or reduce per-pupil rates \u2014 watch for state legislation each year; added 2026-08-05; blocking: Debt/EV 0.201; auto-demoted from UNIVERSE 2026-11-04 [grade B] \u2014 was grade A, now B; auto-promoted 2026-11-06 [grade B, 0/4 MA]; blocking: Debt/EV 0.212; auto-demoted from UNIVERSE 2026-11-23 [grade B] \u2014 was grade A, now B",
-    "grade": "B"
   }
 }
