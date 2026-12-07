@@ -22,7 +22,7 @@
     "pe": 11.0
   },
   "BEN": {
-    "div_yield": 3.86,
+    "div_yield": 3.87,
     "payout": 67.0,
     "fcf_yield": -20.9,
     "om": 16.6,
@@ -30,7 +30,7 @@
     "roe": 10.4,
     "roa": 2.8,
     "dev": 0.184,
-    "pe": 17.4
+    "pe": 17.3
   },
   "AFL": {
     "div_yield": 1.97,
@@ -99,14 +99,14 @@
     "pe": 17.6
   },
   "PRU": {
-    "div_yield": 4.59,
+    "div_yield": 4.7,
     "payout": 50.5,
-    "fcf_yield": 17.0,
+    "fcf_yield": 17.5,
     "om": 8.5,
     "nm": 6.3,
     "roe": 11.9,
     "roa": 0.4,
-    "dev": 0.938,
+    "dev": 0.954,
     "pe": 10.9
   },
   "ABT": {
@@ -176,26 +176,26 @@
     "pe": 9.8
   },
   "PFE": {
-    "div_yield": 6.03,
+    "div_yield": 5.96,
     "payout": 0,
-    "fcf_yield": 8.0,
+    "fcf_yield": 7.9,
     "om": 29.1,
     "nm": 6.3,
     "roe": 4.5,
     "roa": 5.6,
-    "dev": 0.299,
-    "pe": 40.7
+    "dev": 0.296,
+    "pe": 41.2
   },
   "CVS": {
-    "div_yield": 3.22,
+    "div_yield": 3.09,
     "payout": 30.9,
-    "fcf_yield": 11.2,
+    "fcf_yield": 10.7,
     "om": 3.1,
     "nm": 2.6,
     "roe": 14.4,
     "roa": 3.1,
-    "dev": 0.453,
-    "pe": 9.6
+    "dev": 0.441,
+    "pe": 10.0
   },
   "PG": {
     "div_yield": 2.69,
@@ -242,14 +242,14 @@
     "pe": 17.3
   },
   "KHC": {
-    "div_yield": 6.04,
+    "div_yield": 6.26,
     "payout": 73.1,
-    "fcf_yield": 10.2,
+    "fcf_yield": 10.6,
     "om": 17.7,
     "nm": -14.0,
     "roe": -9.0,
     "roa": 3.6,
-    "dev": 0.378,
+    "dev": 0.388,
     "pe": null
   },
   "CLX": {
@@ -264,26 +264,26 @@
     "pe": 18.3
   },
   "KR": {
-    "div_yield": 2.25,
+    "div_yield": 2.22,
     "payout": 77.8,
-    "fcf_yield": 6.2,
-    "om": 3.2,
-    "nm": 0.7,
-    "roe": 14.4,
-    "roa": 5.8,
-    "dev": 0.381,
-    "pe": 38.7
+    "fcf_yield": 9.7,
+    "om": 4.9,
+    "nm": 2.0,
+    "roe": 48.9,
+    "roa": 9.2,
+    "dev": 0.385,
+    "pe": 14.3
   },
   "GPC": {
-    "div_yield": 3.43,
+    "div_yield": 3.39,
     "payout": 0,
-    "fcf_yield": 5.4,
+    "fcf_yield": 5.3,
     "om": 5.9,
     "nm": 0.1,
     "roe": 0.7,
     "roa": 4.4,
-    "dev": 0.295,
-    "pe": 476.9
+    "dev": 0.292,
+    "pe": 481.7
   },
   "SYY": {
     "div_yield": 2.64,
@@ -352,15 +352,15 @@
     "pe": 24.2
   },
   "MCD": {
-    "div_yield": 2.73,
+    "div_yield": 2.71,
     "payout": 58.9,
     "fcf_yield": 2.8,
     "om": 46.1,
     "nm": 32.4,
     "roe": 0,
     "roa": 13.2,
-    "dev": 0.216,
-    "pe": 22.4
+    "dev": 0.215,
+    "pe": 22.5
   },
   "TXN": {
     "div_yield": 2.02,
@@ -451,37 +451,37 @@
     "pe": 11.4
   },
   "VZ": {
-    "div_yield": 5.95,
+    "div_yield": 5.84,
     "payout": 71.8,
-    "fcf_yield": 8.1,
+    "fcf_yield": 8.0,
     "om": 23.4,
     "nm": 11.8,
     "roe": 15.8,
     "roa": 5.1,
-    "dev": 0.502,
-    "pe": 12.1
+    "dev": 0.497,
+    "pe": 12.3
   },
   "AWK": {
-    "div_yield": 2.33,
+    "div_yield": 2.28,
     "payout": 59.6,
-    "fcf_yield": -5.3,
+    "fcf_yield": -5.2,
     "om": 37.7,
     "nm": 21.3,
     "roe": 9.9,
     "roa": 3.5,
-    "dev": 0.35,
-    "pe": 26.5
+    "dev": 0.346,
+    "pe": 27.2
   },
   "XYL": {
-    "div_yield": 1.79,
+    "div_yield": 1.71,
     "payout": 37.5,
-    "fcf_yield": 5.5,
+    "fcf_yield": 5.3,
     "om": 15.5,
     "nm": 11.9,
     "roe": 9.8,
     "roa": 5.1,
-    "dev": 0.123,
-    "pe": 21.3
+    "dev": 0.118,
+    "pe": 21.8
   },
   "WEC": {
     "div_yield": 3.28,
@@ -495,58 +495,58 @@
     "pe": 21.1
   },
   "NKE": {
-    "div_yield": 4.39,
+    "div_yield": 4.72,
     "payout": 78.8,
-    "fcf_yield": 3.2,
+    "fcf_yield": 3.4,
     "om": 9.0,
     "nm": 6.7,
     "roe": 21.6,
     "roa": 6.9,
-    "dev": 0.191,
-    "pe": 17.9
+    "dev": 0.205,
+    "pe": 16.7
   },
   "GM": {
     "div_yield": 0,
     "payout": 15.1,
-    "fcf_yield": 39.7,
+    "fcf_yield": 40.1,
     "om": 6.8,
     "nm": 2.1,
     "roe": 6.3,
     "roa": 2.8,
-    "dev": 0.741,
-    "pe": 18.4
+    "dev": 0.743,
+    "pe": 18.5
   },
   "F": {
-    "div_yield": 4.87,
+    "div_yield": 5.01,
     "payout": 64.1,
-    "fcf_yield": -12.6,
+    "fcf_yield": -12.9,
     "om": 0.9,
     "nm": -4.2,
     "roe": -18.4,
     "roa": 0.4,
-    "dev": 0.872,
+    "dev": 0.879,
     "pe": null
   },
   "VFC": {
-    "div_yield": 1.62,
+    "div_yield": 1.85,
     "payout": 39.1,
-    "fcf_yield": 5.7,
+    "fcf_yield": 6.5,
     "om": 5.6,
     "nm": 3.9,
     "roe": 21.1,
     "roa": 3.2,
-    "dev": 0.376,
-    "pe": 24.2
+    "dev": 0.409,
+    "pe": 21.2
   },
   "FMC": {
-    "div_yield": 7.53,
+    "div_yield": 7.8,
     "payout": 0,
-    "fcf_yield": 110.1,
+    "fcf_yield": 114.2,
     "om": -15.7,
     "nm": -151.2,
     "roe": -218.9,
     "roa": -2.8,
-    "dev": 1.011,
+    "dev": 1.016,
     "pe": null
   },
   "NWL": {
@@ -726,15 +726,15 @@
     "pe": 23.0
   },
   "EPR": {
-    "div_yield": 6.15,
+    "div_yield": 6.05,
     "payout": 102.7,
-    "fcf_yield": 7.8,
+    "fcf_yield": 7.7,
     "om": 53.3,
     "nm": 39.0,
     "roe": 12.7,
     "roa": 4.3,
-    "dev": 0.439,
-    "pe": 17.1
+    "dev": 0.435,
+    "pe": 17.3
   },
   "VICI": {
     "div_yield": 7.52,
@@ -748,70 +748,70 @@
     "pe": 11.3
   },
   "MAIN": {
-    "div_yield": 7.64,
+    "div_yield": 7.59,
     "payout": 89.1,
     "fcf_yield": 4.2,
     "om": 87.0,
     "nm": 77.0,
     "roe": 14.5,
     "roa": 5.5,
-    "dev": 0.327,
-    "pe": 11.9
+    "dev": 0.325,
+    "pe": 12.1
   },
   "PNC": {
-    "div_yield": 3.59,
+    "div_yield": 3.76,
     "payout": 37.8,
     "fcf_yield": 0.0,
     "om": 39.0,
     "nm": 31.7,
     "roe": 13.1,
     "roa": 1.3,
-    "dev": 0.502,
-    "pe": 11.9
+    "dev": 0.515,
+    "pe": 11.3
   },
   "SWKS": {
     "div_yield": 2.6,
     "payout": 186.8,
-    "fcf_yield": 1.5,
+    "fcf_yield": 1.6,
     "om": 10.7,
     "nm": 4.3,
     "roe": 3.0,
     "roa": 3.1,
-    "dev": 0.13,
-    "pe": 76.0
+    "dev": 0.138,
+    "pe": 71.7
   },
   "EPD": {
-    "div_yield": 6.17,
+    "div_yield": 6.01,
     "payout": 73.0,
-    "fcf_yield": 2.9,
+    "fcf_yield": 2.8,
     "om": 12.2,
     "nm": 10.2,
     "roe": 21.7,
     "roa": 6.1,
-    "dev": 0.309,
-    "pe": 12.0
+    "dev": 0.299,
+    "pe": 12.3
   },
   "ET": {
-    "div_yield": 7.23,
+    "div_yield": 7.13,
     "payout": 89.1,
     "fcf_yield": 4.6,
     "om": 9.4,
     "nm": 4.4,
     "roe": 15.6,
     "roa": 5.2,
-    "dev": 0.462,
-    "pe": 12.5
+    "dev": 0.459,
+    "pe": 12.7
   },
   "FIS": {
-    "div_yield": 6.24,
+    "div_yield": 6.67,
     "payout": 25.7,
-    "fcf_yield": 15.9,
+    "fcf_yield": 17.0,
     "om": 21.5,
     "nm": 26.8,
     "roe": 23.0,
     "roa": 4.5,
-    "dev": 0.602,
-    "pe": 4.2
+    "dev": 0.618,
+    "pe": 3.9
   },
   "XEL": {
     "div_yield": 2.97,
@@ -836,15 +836,15 @@
     "pe": 18.5
   },
   "CBT": {
-    "div_yield": 2.54,
+    "div_yield": 2.58,
     "payout": 45.9,
     "fcf_yield": 2.9,
     "om": 14.7,
     "nm": 5.7,
     "roe": 14.2,
     "roa": 8.8,
-    "dev": 0.268,
-    "pe": 18.5
+    "dev": 0.271,
+    "pe": 18.2
   },
   "SM": {
     "div_yield": 2.18,
@@ -880,15 +880,15 @@
     "pe": 10.1
   },
   "CFG": {
-    "div_yield": 3.33,
+    "div_yield": 3.51,
     "payout": 37.2,
     "fcf_yield": 0.0,
     "om": 34.1,
     "nm": 27.0,
     "roe": 8.9,
     "roa": 1.0,
-    "dev": 0.545,
-    "pe": 12.5
+    "dev": 0.569,
+    "pe": 12.0
   },
   "STT": {
     "div_yield": 2.17,
@@ -902,48 +902,48 @@
     "pe": 13.9
   },
   "WFC": {
-    "div_yield": 2.43,
+    "div_yield": 2.48,
     "payout": 26.1,
     "fcf_yield": 0.0,
     "om": 32.9,
     "nm": 27.6,
     "roe": 12.9,
     "roa": 1.1,
-    "dev": 1.729,
-    "pe": 11.6
+    "dev": 1.763,
+    "pe": 11.3
   },
   "BAC": {
-    "div_yield": 2.61,
+    "div_yield": 2.74,
     "payout": 27.6,
     "fcf_yield": 0.0,
     "om": 35.3,
     "nm": 28.1,
     "roe": 10.7,
     "roa": 0.9,
-    "dev": 2.513,
-    "pe": 11.6
+    "dev": 2.65,
+    "pe": 11.2
   },
   "C": {
-    "div_yield": 2.32,
+    "div_yield": 2.3,
     "payout": 24.1,
     "fcf_yield": 0.0,
     "om": 32.0,
     "nm": 23.2,
     "roe": 9.4,
     "roa": 0.7,
-    "dev": -12.313,
-    "pe": 11.1
+    "dev": -12.602,
+    "pe": 11.4
   },
   "CQP": {
-    "div_yield": 5.56,
+    "div_yield": 5.42,
     "payout": 57.2,
-    "fcf_yield": 7.9,
+    "fcf_yield": 7.7,
     "om": 34.2,
     "nm": 28.1,
     "roe": 1232.8,
     "roa": 14.4,
-    "dev": 0.362,
-    "pe": 10.5
+    "dev": 0.355,
+    "pe": 10.7
   },
   "NEE": {
     "div_yield": 2.98,
@@ -957,73 +957,73 @@
     "pe": 15.1
   },
   "DUK": {
-    "div_yield": 3.29,
+    "div_yield": 3.28,
     "payout": 62.8,
-    "fcf_yield": -5.9,
+    "fcf_yield": -5.8,
     "om": 27.8,
     "nm": 16.2,
     "roe": 10.1,
     "roa": 2.9,
-    "dev": 0.471,
-    "pe": 19.2
+    "dev": 0.47,
+    "pe": 19.4
   },
   "SO": {
-    "div_yield": 3.2,
+    "div_yield": 3.17,
     "payout": 68.5,
     "fcf_yield": -4.6,
     "om": 27.4,
     "nm": 16.0,
     "roe": 11.9,
     "roa": 3.4,
-    "dev": 0.403,
-    "pe": 21.7
+    "dev": 0.401,
+    "pe": 21.9
   },
   "AEE": {
-    "div_yield": 2.61,
+    "div_yield": 2.64,
     "payout": 51.5,
-    "fcf_yield": -8.0,
+    "fcf_yield": -8.1,
     "om": 28.6,
     "nm": 18.6,
     "roe": 11.8,
     "roa": 3.1,
-    "dev": 0.414,
-    "pe": 20.0
+    "dev": 0.416,
+    "pe": 19.8
   },
   "CNP": {
-    "div_yield": 2.39,
+    "div_yield": 2.29,
     "payout": 52.9,
-    "fcf_yield": -18.7,
+    "fcf_yield": -18.0,
     "om": 24.2,
     "nm": 11.8,
     "roe": 10.1,
     "roa": 3.1,
-    "dev": 0.488,
-    "pe": 23.2
+    "dev": 0.478,
+    "pe": 24.1
   },
   "SRE": {
-    "div_yield": 3.33,
+    "div_yield": 3.21,
     "payout": 56.0,
-    "fcf_yield": -22.1,
+    "fcf_yield": -21.3,
     "om": 26.4,
     "nm": 22.5,
     "roe": 8.7,
     "roa": 2.0,
-    "dev": 0.375,
-    "pe": 16.9
+    "dev": 0.368,
+    "pe": 17.5
   },
   "PPG": {
-    "div_yield": 2.37,
+    "div_yield": 2.36,
     "payout": 40.3,
     "fcf_yield": 4.0,
     "om": 13.3,
     "nm": 9.4,
     "roe": 19.5,
     "roa": 6.2,
-    "dev": 0.223,
-    "pe": 17.5
+    "dev": 0.222,
+    "pe": 17.6
   },
   "ARCC": {
-    "div_yield": 10.05,
+    "div_yield": 10.06,
     "payout": 157.4,
     "fcf_yield": 12.3,
     "om": 76.1,
@@ -1031,10 +1031,10 @@
     "roe": 6.2,
     "roa": 4.8,
     "dev": 0.541,
-    "pe": 15.7
+    "pe": 15.6
   },
   "AB": {
-    "div_yield": 11.0,
+    "div_yield": 11.37,
     "payout": 103.0,
     "fcf_yield": 0.0,
     "om": 0,
@@ -1042,7 +1042,7 @@
     "roe": 26.2,
     "roa": 0,
     "dev": 0,
-    "pe": 9.4
+    "pe": 9.1
   },
   "ERIE": {
     "div_yield": 2.24,
@@ -1056,15 +1056,15 @@
     "pe": 23.7
   },
   "FMS": {
-    "div_yield": 4.17,
+    "div_yield": 4.21,
     "payout": 50.1,
-    "fcf_yield": 13.8,
+    "fcf_yield": 13.9,
     "om": 10.1,
     "nm": 4.2,
     "roe": 7.8,
     "roa": 3.9,
-    "dev": 0.504,
-    "pe": 12.1
+    "dev": 0.507,
+    "pe": 12.0
   },
   "CHD": {
     "div_yield": 1.15,
@@ -1155,26 +1155,26 @@
     "pe": 16.1
   },
   "QSR": {
-    "div_yield": 3.39,
+    "div_yield": 3.22,
     "payout": 56.5,
-    "fcf_yield": 4.5,
+    "fcf_yield": 4.3,
     "om": 27.0,
     "nm": 15.3,
     "roe": 39.1,
     "roa": 6.5,
-    "dev": 0.365,
-    "pe": 16.8
+    "dev": 0.353,
+    "pe": 17.8
   },
   "IFF": {
-    "div_yield": 1.88,
+    "div_yield": 1.87,
     "payout": 62.3,
     "fcf_yield": -10.3,
     "om": 8.1,
     "nm": 1.7,
     "roe": -7.4,
     "roa": 2.2,
-    "dev": 0.245,
-    "pe": 243.5
+    "dev": 0.243,
+    "pe": 244.9
   },
   "RPM": {
     "div_yield": 2.23,
@@ -1199,15 +1199,15 @@
     "pe": 26.4
   },
   "CMCSA": {
-    "div_yield": 5.06,
+    "div_yield": 5.4,
     "payout": 41.8,
-    "fcf_yield": 14.1,
+    "fcf_yield": 15.1,
     "om": 14.7,
     "nm": 9.2,
     "roe": 11.4,
     "roa": 4.3,
-    "dev": 0.506,
-    "pe": 8.2
+    "dev": 0.524,
+    "pe": 7.7
   },
   "RSG": {
     "div_yield": 1.1,
@@ -1221,92 +1221,92 @@
     "pe": 33.8
   },
   "FRT": {
-    "div_yield": 4.05,
+    "div_yield": 4.1,
     "payout": 91.0,
-    "fcf_yield": 4.4,
+    "fcf_yield": 4.5,
     "om": 34.5,
     "nm": 32.6,
     "roe": 12.9,
     "roa": 3.2,
-    "dev": 0.329,
-    "pe": 22.9
+    "dev": 0.331,
+    "pe": 22.6
   },
   "NNN": {
-    "div_yield": 5.9,
+    "div_yield": 6.04,
     "payout": 115.8,
-    "fcf_yield": -16.5,
+    "fcf_yield": -16.9,
     "om": 61.5,
     "nm": 40.9,
     "roe": 8.9,
     "roa": 3.9,
-    "dev": 0.38,
-    "pe": 20.1
+    "dev": 0.385,
+    "pe": 19.6
   },
   "O": {
-    "div_yield": 5.43,
+    "div_yield": 5.46,
     "payout": 0,
     "fcf_yield": 2.8,
     "om": 46.8,
     "nm": 21.8,
     "roe": 3.5,
     "roa": 2.4,
-    "dev": 0.347,
-    "pe": 41.4
+    "dev": 0.348,
+    "pe": 41.3
   },
   "WPC": {
-    "div_yield": 5.67,
+    "div_yield": 5.75,
     "payout": 129.9,
-    "fcf_yield": 6.9,
+    "fcf_yield": 7.0,
     "om": 55.8,
     "nm": 35.1,
     "roe": 7.8,
     "roa": 3.5,
-    "dev": 0.365,
-    "pe": 23.3
+    "dev": 0.368,
+    "pe": 23.2
   },
   "STAG": {
-    "div_yield": 4.11,
+    "div_yield": 4.16,
     "payout": 108.9,
-    "fcf_yield": 6.3,
+    "fcf_yield": 6.4,
     "om": 37.7,
     "nm": 29.9,
     "roe": 7.6,
     "roa": 2.9,
-    "dev": 0.322,
-    "pe": 26.7
+    "dev": 0.324,
+    "pe": 26.4
   },
   "WD": {
-    "div_yield": 6.14,
+    "div_yield": 6.2,
     "payout": 0,
     "fcf_yield": 0.0,
     "om": 2.7,
     "nm": -2.7,
     "roe": -1.7,
     "roa": -0.6,
-    "dev": 0.567,
+    "dev": 0.57,
     "pe": null
   },
   "RHP": {
-    "div_yield": 3.5,
+    "div_yield": 3.4,
     "payout": 116.5,
-    "fcf_yield": 6.2,
+    "fcf_yield": 6.0,
     "om": 19.5,
     "nm": 9.9,
     "roe": 18.6,
     "roa": 4.9,
-    "dev": 0.337,
-    "pe": 33.0
+    "dev": 0.331,
+    "pe": 34.2
   },
   "HASI": {
-    "div_yield": 4.51,
+    "div_yield": 4.39,
     "payout": 155.5,
     "fcf_yield": 0.0,
     "om": -30.9,
     "nm": 131.6,
     "roe": 5.4,
     "roa": 1.6,
-    "dev": 0.573,
-    "pe": 34.6
+    "dev": 0.567,
+    "pe": 35.5
   },
   "PR": {
     "div_yield": 2.42,
@@ -1342,15 +1342,15 @@
     "pe": 11.6
   },
   "IBM": {
-    "div_yield": 2.72,
+    "div_yield": 2.5,
     "payout": 57.5,
-    "fcf_yield": 5.3,
+    "fcf_yield": 4.8,
     "om": 18.4,
     "nm": 16.0,
     "roe": 34.8,
     "roa": 5.3,
-    "dev": 0.231,
-    "pe": 20.8
+    "dev": 0.215,
+    "pe": 23.1
   },
   "NSC": {
     "div_yield": 1.58,
@@ -1364,70 +1364,70 @@
     "pe": 28.7
   },
   "DTM": {
-    "div_yield": 3.02,
+    "div_yield": 2.87,
     "payout": 75.4,
-    "fcf_yield": 2.2,
+    "fcf_yield": 2.1,
     "om": 49.6,
     "nm": 35.4,
     "roe": 9.9,
     "roa": 4.1,
-    "dev": 0.22,
-    "pe": 25.2
+    "dev": 0.211,
+    "pe": 26.7
   },
   "TRP": {
-    "div_yield": 3.89,
+    "div_yield": 3.66,
     "payout": 93.9,
-    "fcf_yield": 0.8,
+    "fcf_yield": 0.7,
     "om": 45.0,
     "nm": 25.1,
     "roe": 12.1,
     "roa": 3.7,
-    "dev": 0.453,
-    "pe": 23.6
+    "dev": 0.441,
+    "pe": 25.1
   },
   "DLR": {
-    "div_yield": 2.92,
+    "div_yield": 2.88,
     "payout": 0,
-    "fcf_yield": 6.1,
+    "fcf_yield": 6.0,
     "om": 18.9,
     "nm": 13.1,
     "roe": 3.3,
     "roa": 1.6,
-    "dev": 0.242,
-    "pe": 70.2
+    "dev": 0.24,
+    "pe": 71.5
   },
   "CCEP": {
-    "div_yield": 2.13,
+    "div_yield": 2.06,
     "payout": 46.6,
-    "fcf_yield": 3.1,
+    "fcf_yield": 3.0,
     "om": 13.6,
     "nm": 9.3,
     "roe": 23.5,
     "roa": 5.6,
-    "dev": 0.193,
-    "pe": 22.8
+    "dev": 0.19,
+    "pe": 23.4
   },
   "KRP": {
-    "div_yield": 12.78,
+    "div_yield": 12.66,
     "payout": 0,
     "fcf_yield": 4.0,
     "om": 38.0,
     "nm": 23.0,
     "roe": 11.2,
     "roa": 6.3,
-    "dev": 0.238,
-    "pe": 18.1
+    "dev": 0.237,
+    "pe": 18.2
   },
   "TIGO": {
-    "div_yield": 3.78,
+    "div_yield": 3.72,
     "payout": 88.9,
-    "fcf_yield": 14.9,
+    "fcf_yield": 14.7,
     "om": 24.0,
     "nm": 7.0,
     "roe": 19.5,
     "roa": 6.7,
-    "dev": 0.49,
-    "pe": 23.6
+    "dev": 0.486,
+    "pe": 23.9
   },
   "NVS": {
     "div_yield": 2.95,
@@ -1485,15 +1485,15 @@
     "pe": 34.2
   },
   "CUBE": {
-    "div_yield": 4.64,
+    "div_yield": 4.71,
     "payout": 139.5,
-    "fcf_yield": 4.7,
+    "fcf_yield": 4.8,
     "om": 41.0,
     "nm": 30.1,
     "roe": 12.8,
     "roa": 4.4,
-    "dev": 0.26,
-    "pe": 29.8
+    "dev": 0.263,
+    "pe": 29.6
   },
   "EXR": {
     "div_yield": 4.01,
@@ -1504,28 +1504,28 @@
     "roe": 7.7,
     "roa": 3.4,
     "dev": 0.291,
-    "pe": 32.8
+    "pe": 32.9
   },
   "BKR": {
-    "div_yield": 1.94,
+    "div_yield": 1.88,
     "payout": 31.6,
-    "fcf_yield": 10.8,
+    "fcf_yield": 10.5,
     "om": 12.2,
     "nm": 10.1,
     "roe": 15.1,
     "roa": 4.5,
-    "dev": 0.302,
-    "pe": 16.3
+    "dev": 0.295,
+    "pe": 16.8
   },
   "EXC": {
-    "div_yield": 3.6,
+    "div_yield": 3.66,
     "payout": 64.8,
-    "fcf_yield": -6.8,
+    "fcf_yield": -6.9,
     "om": 19.8,
     "nm": 10.2,
     "roe": 9.1,
     "roa": 2.7,
-    "dev": 0.532,
-    "pe": 18.2
+    "dev": 0.536,
+    "pe": 18.0
   }
 }
