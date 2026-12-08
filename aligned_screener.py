@@ -50,6 +50,12 @@ SPECIAL_MENTION = {
 # comment, cross-checked against membership here) and found 13 names that
 # had drifted out of sync; added below. Re-run that audit periodically
 # rather than assuming this stays current on its own.
+#
+# Re-audited 2026-12-07 — already drifted again in under 3 months: LNG/APA/
+# EXE/NTR/EXP/GPOR were all explicitly called "cyclical" in their own
+# screener.py comments but missing here. Added below (LNG/APA added UNIVERSE
+# 2026-12-07; EXE added UNIVERSE 2026-12-07; NTR/EXP added WATCHLIST
+# 2026-11-24; GPOR added WATCHLIST 2026-09-21, missed in the prior audit).
 CYCLICALS = {
     # Memory semis — inventory cycle
     'MU', 'WDC', 'STX',
@@ -59,14 +65,18 @@ CYCLICALS = {
     'INTC', 'ON', 'NXPI', 'TXN', 'QCOM', 'ADI', 'MCHP', 'MXL', 'SITM', 'LSCC',
     # Energy — commodity cycle
     'XOM', 'CVX', 'COP', 'OXY', 'SLB', 'HAL', 'MPC', 'PSX', 'VLO', 'CHRD', 'REPX', 'DINO',
+    'LNG', 'APA',  # added 2026-12-07 re-audit — LNG/APA both in screener.py UNIVERSE, missing here since this set drifted out of sync again
     # Natural gas E&P — pure commodity price exposure
     'EQT', 'AR', 'RRC',
+    'EXE', 'GPOR',  # added 2026-12-07 re-audit — same drift as above
     # Materials / metals
     'FCX', 'NUE', 'CLF', 'NEM', 'AEM', 'WPM', 'MOS', 'CF', 'CENX',  # X removed — acquired by Nippon Steel, delisted; CENX added 2026-09-12 — aluminum had no representative
+    'NTR',  # added 2026-12-07 re-audit — potash, same bucket as MOS/CF
     # Met coal — steel production input cycle
     'AMR',
     # Industrials — capex / construction cycle
     'CAT', 'DE', 'CMI', 'EMR', 'NVT',
+    'EXP',  # added 2026-12-07 re-audit — cement/gypsum, construction-cycle demand same as this bucket's theme
     # Solar — policy/rate-sensitive demand cycle, not commodity/capex; two
     # different demand drivers under one label: ENPH is residential
     # (mortgage/HELOC rate sensitivity), NXT is utility-scale (project
