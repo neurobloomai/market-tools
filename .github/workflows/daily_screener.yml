@@ -2,7 +2,18 @@ name: Daily Screener — US (after close)
 
 on:
   schedule:
-    - cron: '30 21 * * 2-6'  # Tue–Sat 9:30pm UTC = 5:30pm ET (Mon covered by weekly_us.yml)
+    - cron: '30 21 * * 1-6'  # Mon–Sat 9:30pm UTC = 5:30pm ET
+      # Fixed 2026-12-08: this used to be '2-6' (Tue-Sat) on the belief that
+      # weekly_us.yml covers Monday's after-close. Checked -- it doesn't:
+      # weekly_us.yml runs Sunday 2:30am UTC, BEFORE Monday's market even
+      # opens (it's a pre-market weekly setup job), and never calls
+      # iv_snapshot.py/aligned_screener.py/market_breadth.py at all. Result:
+      # every single Monday, permanently, this entire pipeline (IV history,
+      # Cycle Watch MA alignment, market breadth, signal cache) silently
+      # skipped a day -- confirmed via iv_data.json: SPY/QQQ (70+ days of
+      # real history) stalled at 2026-12-06 same as newly-added tickers,
+      # ruling out a per-ticker bug. Not a one-off outage, a scheduling gap
+      # that's been there since this cron was written.
   workflow_dispatch:
 
 jobs:
