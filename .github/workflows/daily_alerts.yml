@@ -19,7 +19,16 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install yfinance
+        # Fixed 2026-12-09: missing requests-cache crashed every single scheduled
+        # run with ModuleNotFoundError since 2026-07-27 (the day _yf_cache.py was
+        # wired into screener.py as a hard import) -- daily_alert.py imports
+        # ma_scanner.py imports screener.py imports _yf_cache.py imports
+        # requests_cache. Confirmed via `gh run list`: 98 of the last 99 scheduled
+        # runs failed, last real success was 2026-07-24 -- subscriber alert emails
+        # silently stopped going out for 4.5 months. daily_screener.yml/
+        # monthly_ma_gate.yml/weekly_us.yml all got requests-cache added when that
+        # commit landed; this workflow was missed.
+        run: pip install yfinance requests-cache
 
       - name: Configure git
         run: |
