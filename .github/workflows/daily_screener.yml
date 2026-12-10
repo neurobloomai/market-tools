@@ -42,25 +42,19 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-      - name: US Market breadth
-        run: python market_breadth.py
-
-      - name: Sync after breadth
-        run: |
-          git stash --include-untracked || true
-          git pull --rebase origin main || true
-          git stash pop || true
-
-      - name: US Aligned screener
-        run: python aligned_screener.py
-
-      - name: Sync after aligned screener
-        run: |
-          git stash --include-untracked || true
-          git pull --rebase origin main || true
-          git stash pop || true
-
       - name: IV snapshot
+        # Reordered 2026-12-10 to run FIRST, before market_breadth.py/aligned_screener.py
+        # -- real finding, not a hunch: on 2026-12-05/09/10, 100% of SPREAD_UNIVERSE
+        # tickers (24-25 of 24-25, every single one, not a tail-of-list subset) came
+        # back null for IV/HV/price in the SAME run, while 2026-12-06's clean run (0
+        # nulls) completed in 2m15s vs the failed runs' 9m+ -- a ~4x slowdown. Likely
+        # cause: market_breadth.py/aligned_screener.py (both pull weekly history across
+        # 150+ UNIVERSE+WATCHLIST+CYCLICALS tickers) exhaust/throttle yfinance earlier
+        # in the SAME job, so by the time iv_snapshot.py's turn came every one of its
+        # calls failed uniformly -- not a per-ticker issue (ruled out: IWM, 3rd in the
+        # list, failed identically to the tail-end tickers). Running IV snapshot first,
+        # while the connection is still fresh, sidesteps this rather than trying to
+        # out-retry a job-wide block from inside iv_snapshot.py itself.
         run: python iv_snapshot.py
 
       - name: Commit IV snapshot
@@ -84,6 +78,24 @@ jobs:
           git stash pop || true
 
       - name: Sync after IV snapshot
+        run: |
+          git stash --include-untracked || true
+          git pull --rebase origin main || true
+          git stash pop || true
+
+      - name: US Market breadth
+        run: python market_breadth.py
+
+      - name: Sync after breadth
+        run: |
+          git stash --include-untracked || true
+          git pull --rebase origin main || true
+          git stash pop || true
+
+      - name: US Aligned screener
+        run: python aligned_screener.py
+
+      - name: Sync after aligned screener
         run: |
           git stash --include-untracked || true
           git pull --rebase origin main || true
