@@ -180,36 +180,50 @@ def get_atm_iv_schwab(ticker, retries=3):
     return None, None
 
 
-def get_atm_iv(ticker):
-    """ATM IV from nearest ~30-day expiry. Routes through Schwab when SCHWAB_DATA=1."""
+def get_atm_iv(ticker, retries=3):
+    """ATM IV from nearest ~30-day expiry. Routes through Schwab when SCHWAB_DATA=1.
+
+    yfinance path retries like get_atm_iv_schwab() above -- added 2026-12-10 after
+    finding MS/C/ADBE/INTU/NOW/INTC/DIS/SNDK (the LAST 8 tickers in SPREAD_UNIVERSE's
+    list order) silently stored null iv/hv/price on 2026-12-09 and 2026-12-10's
+    scheduled runs, while every earlier ticker in the same run succeeded -- no
+    workflow sets SCHWAB_DATA, so the scheduled CI run always takes this yfinance
+    path for all ~33+ tickers sequentially, zero delay, zero retry. A transient
+    rate-limit/throttle landing partway through a 33+-ticker sequential loop with
+    no backoff would hit exactly the tail of the list first, matching the symptom."""
     if _use_schwab():
         return get_atm_iv_schwab(ticker)
     # yfinance path
-    try:
-        stock = yf.Ticker(ticker)
-        exps = stock.options
-        if not exps:
-            return None, None
-        target = datetime.now() + timedelta(days=30)
-        exp = min(exps, key=lambda x: abs((datetime.strptime(x, '%Y-%m-%d') - target).days))
-        chain = stock.option_chain(exp)
-        price = stock.info.get('currentPrice') or stock.info.get('regularMarketPrice')
-        if not price:
-            return None, None
-        calls = chain.calls.copy()
-        puts  = chain.puts.copy()
-        calls['dist'] = abs(calls['strike'] - price)
-        puts['dist']  = abs(puts['strike']  - price)
-        c_iv = calls.loc[calls['dist'].idxmin(), 'impliedVolatility']
-        p_iv = puts.loc[puts['dist'].idxmin(),  'impliedVolatility']
-        # < 0.01 (1% annualized) catches stale after-hours yfinance returns that
-        # are near-zero but not exactly 0 — those slip past the <= 0 check
-        if c_iv < 0.01 or p_iv < 0.01:
-            return None, None
-        atm_iv = round((c_iv + p_iv) / 2 * 100, 2)
-        return atm_iv, round(float(price), 2)
-    except Exception:
-        return None, None
+    import time
+    for attempt in range(retries):
+        try:
+            stock = yf.Ticker(ticker)
+            exps = stock.options
+            if not exps:
+                continue
+            target = datetime.now() + timedelta(days=30)
+            exp = min(exps, key=lambda x: abs((datetime.strptime(x, '%Y-%m-%d') - target).days))
+            chain = stock.option_chain(exp)
+            price = stock.info.get('currentPrice') or stock.info.get('regularMarketPrice')
+            if not price:
+                continue
+            calls = chain.calls.copy()
+            puts  = chain.puts.copy()
+            calls['dist'] = abs(calls['strike'] - price)
+            puts['dist']  = abs(puts['strike']  - price)
+            c_iv = calls.loc[calls['dist'].idxmin(), 'impliedVolatility']
+            p_iv = puts.loc[puts['dist'].idxmin(),  'impliedVolatility']
+            # < 0.01 (1% annualized) catches stale after-hours yfinance returns that
+            # are near-zero but not exactly 0 — those slip past the <= 0 check
+            if c_iv < 0.01 or p_iv < 0.01:
+                continue
+            atm_iv = round((c_iv + p_iv) / 2 * 100, 2)
+            return atm_iv, round(float(price), 2)
+        except Exception:
+            pass
+        if attempt < retries - 1:
+            time.sleep(1.5 * (attempt + 1))
+    return None, None
 
 
 def get_hv30(ticker):
@@ -225,13 +239,18 @@ def get_hv30(ticker):
     for judging an IV/HV ratio as cheap vs fair. Standardizing here rather
     than changing every future manual check to match the old convention.
     """
-    try:
-        hist = yf.Ticker(ticker).history(period='3mo')['Close']
-        ret  = np.log(hist / hist.shift(1)).dropna()
-        hv   = ret.tail(30).std() * np.sqrt(252) * 100
-        return round(float(hv), 2)
-    except Exception:
-        return None
+    import time
+    for attempt in range(3):
+        try:
+            hist = yf.Ticker(ticker).history(period='3mo')['Close']
+            ret  = np.log(hist / hist.shift(1)).dropna()
+            hv   = ret.tail(30).std() * np.sqrt(252) * 100
+            return round(float(hv), 2)
+        except Exception:
+            pass
+        if attempt < 2:
+            time.sleep(1.5 * (attempt + 1))
+    return None
 
 
 def compute_rank(ticker, data, current_iv):
@@ -290,16 +309,25 @@ def main():
         iv, price = get_atm_iv(ticker)
         hv        = get_hv30(ticker)
 
-        # Store today's snapshot
-        if ticker not in data:
-            data[ticker] = {}
-        data[ticker][today] = {'iv': iv, 'hv': hv, 'price': price}
-
         tier = TIERS.get(ticker, '?')
 
         if iv is None:
+            # Skip the write entirely rather than persisting a null placeholder --
+            # fixed 2026-12-10. Writing {'iv': None, ...} under today's date key
+            # still occupies that date in the history dict, which compute_rank()'s
+            # len(values)-of-non-None-iv count correctly filters out, but it also
+            # means a transient fetch failure (now retried 3x in get_atm_iv/get_hv30
+            # above, but still possible) permanently "fills" that calendar day with
+            # nothing -- there's no later retry, cron only runs once a day. Skipping
+            # the write instead means a ticker simply has one fewer stored day
+            # rather than a dead day it can never get real data for again.
             print(f'{ticker:<7} {tier:>4}    — no options data today')
             continue
+
+        # Store today's snapshot -- only on success, see skip above
+        if ticker not in data:
+            data[ticker] = {}
+        data[ticker][today] = {'iv': iv, 'hv': hv, 'price': price}
 
         rank, pct, days = compute_rank(ticker, data, iv)
 

@@ -6972,16 +6972,6 @@
       "iv": 30.68,
       "hv": 39.22,
       "price": 169.2
-    },
-    "2026-12-09": {
-      "iv": null,
-      "hv": null,
-      "price": null
-    },
-    "2026-12-10": {
-      "iv": null,
-      "hv": null,
-      "price": null
     }
   },
   "C": {
@@ -6989,16 +6979,6 @@
       "iv": 31.54,
       "hv": 30.29,
       "price": 116.42
-    },
-    "2026-12-09": {
-      "iv": null,
-      "hv": null,
-      "price": null
-    },
-    "2026-12-10": {
-      "iv": null,
-      "hv": null,
-      "price": null
     }
   },
   "ADBE": {
@@ -7006,16 +6986,6 @@
       "iv": 57.93,
       "hv": 32.13,
       "price": 217.75
-    },
-    "2026-12-09": {
-      "iv": null,
-      "hv": null,
-      "price": null
-    },
-    "2026-12-10": {
-      "iv": null,
-      "hv": null,
-      "price": null
     }
   },
   "INTU": {
@@ -7023,16 +6993,6 @@
       "iv": 46.03,
       "hv": 53.24,
       "price": 275.6
-    },
-    "2026-12-09": {
-      "iv": null,
-      "hv": null,
-      "price": null
-    },
-    "2026-12-10": {
-      "iv": null,
-      "hv": null,
-      "price": null
     }
   },
   "NOW": {
@@ -7040,16 +7000,6 @@
       "iv": 52.73,
       "hv": 96.85,
       "price": 83.3
-    },
-    "2026-12-09": {
-      "iv": null,
-      "hv": null,
-      "price": null
-    },
-    "2026-12-10": {
-      "iv": null,
-      "hv": null,
-      "price": null
     }
   },
   "INTC": {
@@ -7057,16 +7007,6 @@
       "iv": 70.18,
       "hv": 134.57,
       "price": 57.05
-    },
-    "2026-12-09": {
-      "iv": null,
-      "hv": null,
-      "price": null
-    },
-    "2026-12-10": {
-      "iv": null,
-      "hv": null,
-      "price": null
     }
   },
   "IWM": {
@@ -7091,16 +7031,6 @@
       "iv": 24.61,
       "hv": 26.6,
       "price": 129.78
-    },
-    "2026-12-09": {
-      "iv": null,
-      "hv": null,
-      "price": null
-    },
-    "2026-12-10": {
-      "iv": null,
-      "hv": null,
-      "price": null
     }
   },
   "SNDK": {
@@ -7108,16 +7038,6 @@
       "iv": 104.55,
       "hv": 144.15,
       "price": 98.34
-    },
-    "2026-12-09": {
-      "iv": null,
-      "hv": null,
-      "price": null
-    },
-    "2026-12-10": {
-      "iv": null,
-      "hv": null,
-      "price": null
     }
   }
 }
