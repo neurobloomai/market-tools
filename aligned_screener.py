@@ -1385,7 +1385,18 @@ if __name__ == '__main__':
     # aligned_screener.html regardless of this flag — --verbose only affects
     # what prints to the terminal.
     verbose = '--verbose' in sys.argv
-    # Fetch SPY reference once for RS calculation — retry on rate limit
+    # Fetch SPY reference once for RS calculation — retry on rate limit.
+    # Degrade gracefully instead of exiting on failure -- fixed 2026-12-14 after
+    # finding this exact `exit(1)` was the root cause of weekly_us.yml failing
+    # roughly every other week for months (confirmed via run logs on 2026-11-16
+    # and 2026-12-07, same error both times). This script sits early in that
+    # workflow's long sequential pipeline -- a single SPY-fetch rate-limit here
+    # was killing everything downstream, including the India screeners, alert
+    # check, and the newsletter step at the very end, even though SPY's ratio is
+    # only used for one secondary RS calculation, not anything this script's
+    # core output depends on. A neutral ratio (1.0) just means RS reads slightly
+    # less precisely that run -- a real but minor degradation, nowhere near
+    # worth losing the entire week's pipeline over.
     spy_hist = None
     for _att in range(5):
         try:
@@ -1396,9 +1407,11 @@ if __name__ == '__main__':
             print(f"  SPY fetch rate-limited, retrying in {wait}s ...", flush=True)
             _time.sleep(wait)
     if spy_hist is None or spy_hist.empty:
-        print("  ERROR: could not fetch SPY after retries — exiting"); exit(1)
-    spy_close     = spy_hist['Close'].dropna()
-    spy_13w_ratio = float(spy_close.iloc[-1]) / float(spy_close.iloc[-14]) if len(spy_close) >= 14 else 1.0
+        print("  WARNING: could not fetch SPY after retries — continuing with neutral RS ratio (1.0) instead of exiting")
+        spy_13w_ratio = 1.0
+    else:
+        spy_close     = spy_hist['Close'].dropna()
+        spy_13w_ratio = float(spy_close.iloc[-1]) / float(spy_close.iloc[-14]) if len(spy_close) >= 14 else 1.0
     ma_score_fn   = functools.partial(ma_score, spy_13w_ratio=spy_13w_ratio)
 
     print(f"\n  Fetching MA alignment for {len(TICKERS)} tickers ...", flush=True)
