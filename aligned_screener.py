@@ -647,14 +647,32 @@ def build_aligned_html(valid, aligned, grades, partial, promos,
             for r, g in sorted(subset, key=lambda x: x[0]['t']):
                 aligned_rows += aligned_row(r, g)
 
+    def _top_n_plus_mtf(sorted_list, n, mtf_set):
+        """Top-N rows by tightness, plus any MTF-set member whose own rank
+        fell outside that cutoff -- fixed 2026-12-14 after finding a real
+        inconsistency: the '* MULTI-TIMEFRAME SQUEEZE' headline count draws
+        from the raw, unbounded mtf_set (pure threshold pass/fail across all
+        three timeframes), independent of which rows survive each table's
+        top-20/25 truncation by rank. A name genuinely in mtf_set (e.g. HIG,
+        confirmed live: weekly rank 0/572, monthly rank 0/565, but daily rank
+        36/574 -- just outside that table's top 20) could be counted toward
+        the MTF headline while having nowhere to visually appear in one of
+        the three tables a reader would check to confirm it. MTF is explicitly
+        the rarest, highest-conviction signal this screen finds -- it should
+        never be the one case silently excluded from view by a sort cutoff."""
+        top = sorted_list[:n]
+        top_tickers = {r['t'] for r in top}
+        extra = [r for r in sorted_list[n:] if r['t'] in mtf_set and r['t'] not in top_tickers]
+        return top + extra
+
     partial_rows = ''.join(partial_row(r) for r in partial)
-    squeeze_rows = ''.join(squeeze_row(r) for r in squeezed[:25])
+    squeeze_rows = ''.join(squeeze_row(r) for r in _top_n_plus_mtf(squeezed, 25, _mtf))
     st_rows      = ''.join(st_row(r) for r in st_squeezed[:20])
 
     _ds = sorted([r for r in (daily_squeezed or []) if r],   key=lambda r: abs(r['d_spread']))
     _ms = sorted([r for r in (monthly_squeezed or []) if r], key=lambda r: abs(r['m_spread']))
-    daily_rows   = ''.join(daily_row(r) for r in _ds[:20])
-    monthly_rows = ''.join(monthly_row(r) for r in _ms[:20])
+    daily_rows   = ''.join(daily_row(r) for r in _top_n_plus_mtf(_ds, 20, _mtf))
+    monthly_rows = ''.join(monthly_row(r) for r in _top_n_plus_mtf(_ms, 20, _mtf))
 
     mtf_color = '#d29922' if _mtf else '#484f58'
     mtf_section = ''
