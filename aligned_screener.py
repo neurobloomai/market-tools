@@ -1843,6 +1843,31 @@ if __name__ == '__main__':
 
     print(f"\n  [U] = Universe   [W] = Watchlist   [X] = Extra\n")
 
+    # ── Sanity check before writing/committing ────────────────────────────────
+    # Added 2026-12-14 after a real incident: Yahoo rate-limited the per-ticker
+    # fetch loop broadly (same root cause as the SPY-fetch fix earlier that day,
+    # just hitting individual tickers instead) -- each ticker's own failure is
+    # caught silently inside ma_score() and returns None, so the script
+    # "succeeded" with near-zero real data (0 aligned, 0 near-aligned, 0
+    # everything) and happily committed/deployed that garbage over a good page.
+    # A crash would at least have stopped the bad data from ever publishing --
+    # this check restores that protection without reintroducing the old
+    # exit(1)-kills-the-whole-weekly-pipeline problem: it skips the HTML
+    # write/commit (leaving the existing good file in place, stale but not
+    # corrupted) and returns normally so downstream CI steps (India screeners,
+    # newsletter) still run. 400/5 are generous floors, not exact historical
+    # minimums -- every real run checked this session has had len(valid) at
+    # 540+ and len(aligned)+len(partial) in the dozens-to-150+ range; zero on
+    # either is a loud, unambiguous signal something broke, not a quiet week.
+    if len(valid) < 400 or (len(aligned) + len(partial)) < 5:
+        print(f"\n  SANITY CHECK FAILED -- len(valid)={len(valid)} len(aligned)={len(aligned)} "
+              f"len(partial)={len(partial)}. This looks like a broad fetch failure (rate-limited "
+              f"or blocked), not a real quiet week. Skipping HTML write/commit -- leaving the "
+              f"existing aligned_screener.html in place rather than overwriting good data with "
+              f"this run's near-empty results.")
+        import sys as _sys
+        _sys.exit(0)
+
     # ── HTML output ──────────────────────────────────────────────────────────
     import subprocess
     html     = build_aligned_html(valid, aligned, grades, partial, promos,
