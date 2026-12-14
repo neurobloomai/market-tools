@@ -1,15 +1,16 @@
 {
   "setups": {
-    "MSFT": "IN",
     "AAPL": "IN"
   },
   "watchlist": {
     "DIS": 1,
+    "HALO": 1,
     "TCMD": 1,
+    "TPL": 1,
+    "WMG": 1,
     "INGR": 1,
     "EXP": 1,
     "ENTG": 1,
-    "SOLS": 1,
     "DT": 1,
     "HUBS": 1,
     "MKC": 1,
@@ -17,7 +18,10 @@
     "ON": 1,
     "WING": 1,
     "MNDY": 1,
+    "KTB": 1,
+    "LEVI": 1,
     "P": 1,
+    "DELL": 1,
     "RJF": 1,
     "AFRM": 1,
     "ALC": 1,
@@ -42,6 +46,8 @@
     "PYPL": 1,
     "EVTC": 1,
     "LSCC": 1,
+    "HPE": 1,
+    "OKTA": 1,
     "ITRI": 1,
     "AA": 1,
     "CVCO": 1,
@@ -50,7 +56,6 @@
     "TOST": 1,
     "FN": 1,
     "ALB": 1,
-    "GCT": 1,
     "AROC": 1,
     "QCRH": 1,
     "TXRH": 1,
@@ -64,6 +69,7 @@
     "INVA": 1,
     "ZM": 1,
     "NGVT": 1,
+    "HLIO": 1,
     "SMTC": 1,
     "ESLT": 1,
     "WOR": 1,
@@ -83,6 +89,6 @@
     "IBOC": 1,
     "MGY": 1,
     "GEV": 1,
-    "LRN": 1
+    "CHRD": 1
   }
 }
