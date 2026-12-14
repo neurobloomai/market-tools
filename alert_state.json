@@ -1,12 +1,13 @@
 {
   "setups": {
-    "AAPL": "IN"
+    "AAPL": "-EXT"
   },
   "watchlist": {
     "DIS": 1,
     "HALO": 1,
     "TCMD": 1,
     "TPL": 1,
+    "NTCT": 1,
     "WMG": 1,
     "INGR": 1,
     "EXP": 1,
