@@ -286,6 +286,18 @@ def _c_ma(s):
     if s == 3: return '#d29922'
     return '#8b949e'
 
+def _c_spread(v):
+    """Color a squeeze spread by its sign (bullish MA order vs bearish) --
+    added 2026-12-14. The sign already encodes MA order (set in ma_score()/
+    daily_squeeze_data()/monthly_squeeze_data()), but was printed in plain
+    uncolored text, making a bearish/cracked reading (e.g. HIG: w_spread
+    -0.23%, tight only because price broke -6% below the whole MA cluster,
+    not because it was coiling) visually indistinguishable from a genuine
+    bullish coil at a glance -- directly how that got mistaken for a real
+    squeeze. Color, not a logic change -- the ●/○ tightness flag and the
+    MTF gate's own direction requirement are unaffected by this."""
+    return '#3fb950' if v >= 0 else '#f85149'
+
 
 def _c_trend(arrow):
     if arrow == '↑': return '#3fb950'
@@ -554,7 +566,7 @@ def build_aligned_html(valid, aligned, grades, partial, promos,
                 f'<td style="color:#8b949e;font-size:11px">[{src_tag(t)}]</td>'
                 f'<td style="color:{_c_ma(r["s"])}">{r["s"]}/4</td>'
                 f'<td>${r["p"]:,.2f}</td>'
-                f'<td>{flag} {r["w_spread"]:.1f}%</td>'
+                f'<td style="color:{_c_spread(r["w_spread"])}">{flag} {r["w_spread"]:.1f}%</td>'
                 f'<td>{slp}</td>'
                 f'<td style="color:{_c_cmf(cmf)}">{cmf:+.2f}</td>'
                 f'<td style="color:{_c_rs(rs)}">{rs_s}{lag}</td>'
@@ -579,7 +591,7 @@ def build_aligned_html(valid, aligned, grades, partial, promos,
                 f'<td style="color:#8b949e;font-size:11px">[{src_tag(t)}]</td>'
                 f'<td style="color:{_c_ma(r["s"])}">{r["s"]}/4</td>'
                 f'<td>${r["p"]:,.2f}</td>'
-                f'<td>{flag} {r["st_spread"]:.1f}%</td>'
+                f'<td style="color:{_c_spread(r["st_spread"])}">{flag} {r["st_spread"]:.1f}%</td>'
                 f'<td>{slp}</td>'
                 f'<td style="color:{_c_cmf(cmf)}">{cmf:+.2f}</td>'
                 f'<td style="color:{_c_rs(rs)}">{rs_s}{lag}</td>'
@@ -603,7 +615,7 @@ def build_aligned_html(valid, aligned, grades, partial, promos,
                 f'<td style="color:#8b949e;font-size:11px">[{src_tag(t)}]</td>'
                 f'<td style="color:{_c_ma(ws or 0)}">{ws_s}</td>'
                 f'<td>${r["p"]:,.2f}</td>'
-                f'<td>{flag} {r["d_spread"]:.1f}%</td>'
+                f'<td style="color:{_c_spread(r["d_spread"])}">{flag} {r["d_spread"]:.1f}%</td>'
                 f'<td>{slp}</td>'
                 f'<td style="color:{_c_cmf(cmf)}">{cmf:+.2f}</td>'
                 f'<td style="color:{_c_hi(hi)}">{hi:+.1f}%</td>'
@@ -627,7 +639,7 @@ def build_aligned_html(valid, aligned, grades, partial, promos,
                 f'<td style="color:#8b949e;font-size:11px">[{src_tag(t)}]</td>'
                 f'<td style="color:{_c_ma(ws or 0)}">{ws_s}</td>'
                 f'<td>${r["p"]:,.2f}</td>'
-                f'<td>{flag} {r["m_spread"]:.1f}%</td>'
+                f'<td style="color:{_c_spread(r["m_spread"])}">{flag} {r["m_spread"]:.1f}%</td>'
                 f'<td>{slp}</td>'
                 f'<td style="color:{_c_cmf(cmf)}">{cmf:+.2f}</td>'
                 f'<td style="color:{_c_hi(hi)}">{hi:+.1f}%</td>'
@@ -1756,9 +1768,26 @@ if __name__ == '__main__':
     daily_squeezed   = sorted(daily_valid,   key=lambda r: abs(r['d_spread']))
     monthly_squeezed = sorted(monthly_valid, key=lambda r: abs(r['m_spread']))
 
-    weekly_tight  = {r['t'] for r in squeezed         if abs(r['w_spread']) < 3.0}
-    daily_tight   = {r['t'] for r in daily_squeezed   if abs(r['d_spread']) < 2.0}
-    monthly_tight = {r['t'] for r in monthly_squeezed if abs(r['m_spread']) < 3.0}
+    # Fixed 2026-12-14 -- real bug found live on HIG: w_spread/d_spread/m_spread
+    # already encode MA order via their sign ((1 if ma_short>=ma_long else -1) *
+    # magnitude, set in ma_score()/daily_squeeze_data()/monthly_squeeze_data()
+    # above), but these three sets took abs() of that value, discarding the
+    # sign entirely. That let a name with bearish MA order (10w<50w, price well
+    # below a tight-but-still-elevated MA cluster -- a chart that just cracked,
+    # not one coiling) pass the exact same "tight" test as a genuine bullish
+    # coil, and get counted toward the MTF/"rarest, highest-conviction" set.
+    # HIG confirmed live: w_spread -0.23 (bearish order, MAs clustered near
+    # their pre-crash level while price sat -6% below all of them, weekly
+    # closes down ~9.8% over the prior 3 weeks) -- a cracked setup, not a coil,
+    # yet it passed abs(-0.23)<3.0 identically to a real bullish squeeze.
+    # Using the signed value directly (0 <= spread < threshold) requires
+    # bullish order as well as tightness -- the individual squeeze TABLES
+    # still show both directions via their own +/- marker, by design; only
+    # this MTF gate (and the tables' own tightness math elsewhere, left as-is
+    # since they're not making an MTF-style "rarest signal" claim) needed this.
+    weekly_tight  = {r['t'] for r in squeezed         if 0 <= r['w_spread'] < 3.0}
+    daily_tight   = {r['t'] for r in daily_squeezed   if 0 <= r['d_spread'] < 2.0}
+    monthly_tight = {r['t'] for r in monthly_squeezed if 0 <= r['m_spread'] < 3.0}
     mtf_set = weekly_tight & daily_tight & monthly_tight
 
     ws_map = {r['t']: r['s'] for r in valid}
