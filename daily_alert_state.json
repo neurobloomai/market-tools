@@ -2,100 +2,100 @@
   "NVDA": {
     "w_gate": false,
     "band": "-EXT",
-    "slope": -26.36,
-    "pct10w": -27.06,
+    "slope": -29.87,
+    "pct10w": -25.59,
     "above_ma20d": false,
     "above_ma50d": false,
-    "pct_ma20d": -12.4,
-    "pct_ma50d": -30.9,
-    "price": 127.53
+    "pct_ma20d": -13.9,
+    "pct_ma50d": -32.2,
+    "price": 122.15
   },
   "META": {
     "w_gate": false,
-    "band": "+EXT",
-    "slope": -20.3,
-    "pct10w": 6.73,
+    "band": "IN",
+    "slope": -21.63,
+    "pct10w": 4.67,
     "above_ma20d": true,
     "above_ma50d": true,
-    "pct_ma20d": 9.4,
-    "pct_ma50d": 5.0,
-    "price": 687.34
+    "pct_ma20d": 5.9,
+    "pct_ma50d": 2.6,
+    "price": 668.39
   },
   "MSFT": {
     "w_gate": false,
     "band": "-EXT",
-    "slope": -14.18,
-    "pct10w": -12.48,
+    "slope": -24.49,
+    "pct10w": -12.44,
     "above_ma20d": false,
     "above_ma50d": false,
-    "pct_ma20d": -8.7,
-    "pct_ma50d": -13.8,
-    "price": 439.91
+    "pct_ma20d": -8.8,
+    "pct_ma50d": -14.9,
+    "price": 431.06
   },
   "AAPL": {
     "w_gate": true,
-    "band": "IN",
-    "slope": 3.29,
-    "pct10w": -1.99,
+    "band": "-EXT",
+    "slope": 0.44,
+    "pct10w": -4.19,
     "above_ma20d": false,
     "above_ma50d": false,
-    "pct_ma20d": -3.3,
-    "pct_ma50d": -2.1,
-    "price": 338.65
+    "pct_ma20d": -5.0,
+    "pct_ma50d": -4.4,
+    "price": 330.51
   },
   "AMZN": {
     "w_gate": false,
     "band": "IN",
-    "slope": 0.61,
-    "pct10w": -0.42,
+    "slope": -0.23,
+    "pct10w": 0.71,
     "above_ma20d": false,
     "above_ma50d": false,
-    "pct_ma20d": -1.6,
-    "pct_ma50d": -1.6,
-    "price": 252.39
+    "pct_ma20d": -0.5,
+    "pct_ma50d": -0.8,
+    "price": 254.46
   },
   "GOOGL": {
     "w_gate": false,
     "band": "-EXT",
-    "slope": -20.74,
-    "pct10w": -9.33,
+    "slope": -21.73,
+    "pct10w": -7.35,
     "above_ma20d": false,
     "above_ma50d": false,
-    "pct_ma20d": -4.8,
-    "pct_ma50d": -11.8,
-    "price": 268.85
+    "pct_ma20d": -4.7,
+    "pct_ma50d": -11.5,
+    "price": 266.91
   },
   "AVGO": {
     "w_gate": false,
     "band": "+EXT",
-    "slope": -8.46,
-    "pct10w": 7.49,
+    "slope": -4.89,
+    "pct10w": 8.35,
     "above_ma20d": true,
     "above_ma50d": true,
-    "pct_ma20d": 7.4,
-    "pct_ma50d": 4.8,
-    "price": 350.8
+    "pct_ma20d": 7.6,
+    "pct_ma50d": 5.5,
+    "price": 352.62
   },
   "MU": {
     "w_gate": false,
     "band": "+EXT",
-    "slope": -104.17,
-    "pct10w": -3.77,
+    "slope": -93.97,
+    "pct10w": 0.32,
     "above_ma20d": true,
     "above_ma50d": false,
-    "pct_ma20d": 8.4,
-    "pct_ma50d": -7.6,
-    "price": 756.75
+    "pct_ma20d": 9.1,
+    "pct_ma50d": -5.5,
+    "price": 762.15
   },
   "NFLX": {
     "w_gate": false,
-    "band": "+EXT",
-    "slope": -2.92,
-    "pct10w": -2.05,
-    "above_ma20d": true,
+    "band": "IN",
+    "slope": -3.02,
+    "pct10w": -5.78,
+    "above_ma20d": false,
     "above_ma50d": false,
-    "pct_ma20d": 3.5,
-    "pct_ma50d": -3.0,
-    "price": 61.89
+    "pct_ma20d": -1.9,
+    "pct_ma50d": -8.0,
+    "price": 58.41
   }
 }
