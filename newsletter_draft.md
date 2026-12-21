@@ -1,22 +1,22 @@
-**Subject:** Market Pulse — Week ending Dec 11 2026 · Correcting / Breadth Diverging
+**Subject:** Market Pulse — Week ending Dec 18 2026 · Mixed / Aligned
 
 ---
 
 **POSTURE**
 
-US: 27.4% above MA20, 42.1% above MA100 — more names intact long-term than short-term. Short-term pullbacks within healthy structure. 29 names Fully Stacked. India: 60.2% above MA20, 60.2% above MA100 — mixed, structure holding. 18 names Fully Stacked.
+US: 47.3% above MA20, 46.5% above MA100 — short-term momentum leading. 35 names Fully Stacked. India: 60.2% above MA20, 60.2% above MA100 — mixed, structure holding. 18 names Fully Stacked.
 
 
 **WHAT MOVED**
 
-Entered Fully Stacked — Universe: HEI, GD, RMD
-Entered Fully Stacked — Watchlist: DPZ, LDOS, IOT, AMT
-Left Fully Stacked — Universe: V, MA, PG, ABBV, CHKP, WTW, IDXX, SPGI, MSCI, CME, NDAQ, EXPD, ALRM, DOCU, RL, AWI, VRSN, EXEL, GWW, LMT, NBIX, GMAB, SEZL, VCTR, TREX, CSL, VIK, SN, SPOT, IR, AMGN, GCT
-Left Fully Stacked — Watchlist: BILL, ZS, AMG, LNG, CVCO, TDY, VCEL, RCL, CLX
+Entered Fully Stacked — Universe: PG, TMO, TXN, DHR, CHKP, BRK-B, NDAQ, VRSN, EMR, A, COKE, SEZL, SHOP, URI, NUE, ETON, SN, PGNY
+Entered Fully Stacked — Watchlist: CRWD, ZS, WAT, CPAY, DRI, FROG, OKTA, TDY, VCEL
+Left Fully Stacked — Universe: EW, ICE, HEI, GD
+Left Fully Stacked — Watchlist: WMG, COR
 
 **SETUPS WORTH WATCHING**
 
-**AAPL** [Universe] — weekly gate open, -EXT, -3.5% vs MA10w, W.slope +0.71
+**AAPL** [Universe] — weekly gate open, IN, -2.3% vs MA10w, W.slope +1.16
 
 **WATCHLIST WATCH**
 
@@ -27,12 +27,10 @@ Left Fully Stacked — Watchlist: BILL, ZS, AMG, LNG, CVCO, TDY, VCEL, RCL, CLX
 
 **ONE THOUGHT**
 
-# One Thought
-
-The exodus from Fully Stacked this week—40 names leaving versus 7 entering—reveals a market where structure is holding but conviction is narrowing. What's notable isn't the pullback itself, which fits the healthy short-term retracement we've been watching, but *who* left: a cluster of quality names (V, MA, PG, TDY, AMGN) that had been reliable residents alongside defensive and growth stalwarts (SPGI, MSCI, NDAQ). This suggests the market is discriminating less by quality and more by near-term momentum, leaving fewer places where both short and long-term structure remain intact. With 29 names still meeting that standard in the US, opportunity is there—but the bench got meaningfully shorter, and that matters for portfolio construction.
+The posture divergence between US and India masks a meaningful difference in entry quality: US momentum is leading structure (47% above MA20 vs. 46.5% above MA100), suggesting recent strength without deep conviction, yet we're seeing 26 fresh Fully Stacked entries against only 6 exits—the kind of roster expansion that typically accompanies structural shifts rather than momentum chasing. India's perfect alignment (60.2% across both timeframes) with fewer names signals a more selective, structure-first entry pattern. The US composition shift toward names like PG, DHR, and BRK-B (defensive and diversified) alongside defensive plays from exits (EW, ICE, GD) suggests the market is trading *as if* it's rebalancing into structural thesis rather than extending a short-term move.
 
 ---
 
 → Full context: [neurobloom.ai](https://neurobloom.ai)
 
-_Draft generated 2026-12-14 17:52 UTC · Not financial advice_
+_Draft generated 2026-12-21 09:34 UTC · Not financial advice_
