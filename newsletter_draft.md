@@ -1,36 +1,34 @@
-**Subject:** Market Pulse — Week ending Dec 18 2026 · Mixed / Aligned
+**Subject:** Market Pulse — Week ending Dec 25 2026 · Mixed / Short-term Leading
 
 ---
 
 **POSTURE**
 
-US: 47.3% above MA20, 46.5% above MA100 — short-term momentum leading. 35 names Fully Stacked. India: 60.2% above MA20, 60.2% above MA100 — mixed, structure holding. 18 names Fully Stacked.
+US: 59.6% above MA20, 50.7% above MA100 — short-term momentum leading. 54 names Fully Stacked. India: 33.0% above MA20, 52.3% above MA100 — mixed, structure holding. 14 names Fully Stacked.
 
 
 **WHAT MOVED**
 
-Entered Fully Stacked — Universe: PG, TMO, TXN, DHR, CHKP, BRK-B, NDAQ, VRSN, EMR, A, COKE, SEZL, SHOP, URI, NUE, ETON, SN, PGNY
-Entered Fully Stacked — Watchlist: CRWD, ZS, WAT, CPAY, DRI, FROG, OKTA, TDY, VCEL
-Left Fully Stacked — Universe: EW, ICE, HEI, GD
-Left Fully Stacked — Watchlist: WMG, COR
+Entered Fully Stacked — Watchlist: NET, ALC, RVTY, ZBH, TMDX, COR, GTLB, LNG, BDX, TOST, SBUX, WOR
+Left Fully Stacked — Watchlist: LDOS, BBIO
 
 **SETUPS WORTH WATCHING**
 
-**AAPL** [Universe] — weekly gate open, IN, -2.3% vs MA10w, W.slope +1.16
+**AAPL** [Universe] — weekly gate open, IN, -0.1% vs MA10w, W.slope +0.91
 
 **WATCHLIST WATCH**
 
-**AMG** — Debt/EV: 0.244 (gate ≤ 0.20)
+**AMG** — Debt/EV: 0.249 (gate ≤ 0.20)
   _multi-boutique AM (AQR, Tweedy Browne etc.)_
 **AMSC** — Op Margin: 4.4% (gate ≥ 10%)
   _Gate: OM sustaining double digits + margin trend stabilizing rather than continuing to decelerate_
 
 **ONE THOUGHT**
 
-The posture divergence between US and India masks a meaningful difference in entry quality: US momentum is leading structure (47% above MA20 vs. 46.5% above MA100), suggesting recent strength without deep conviction, yet we're seeing 26 fresh Fully Stacked entries against only 6 exits—the kind of roster expansion that typically accompanies structural shifts rather than momentum chasing. India's perfect alignment (60.2% across both timeframes) with fewer names signals a more selective, structure-first entry pattern. The US composition shift toward names like PG, DHR, and BRK-B (defensive and diversified) alongside defensive plays from exits (EW, ICE, GD) suggests the market is trading *as if* it's rebalancing into structural thesis rather than extending a short-term move.
+The posture split between US and India tells a coherent story: US markets have momentum but are thinner on structural confirmation (nearly 60% above MA20 but only about half above MA100), while India presents the inverse—weaker near-term participation but stable intermediate structure. The 12 names entering Fully Stacked in the US, combined with only two departures, suggests that concentrated strength is building *despite* the breadth lag, which typically precedes either a broadening move or a consolidation that tests conviction. If the US setup is to mature, the next variable to watch isn't more momentum—it's whether the lagging 40% of names can follow the leaders higher, or whether this remains a performance concentration game.
 
 ---
 
 → Full context: [neurobloom.ai](https://neurobloom.ai)
 
-_Draft generated 2026-12-21 09:34 UTC · Not financial advice_
+_Draft generated 2026-12-28 10:14 UTC · Not financial advice_
