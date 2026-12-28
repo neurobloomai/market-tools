@@ -8,7 +8,7 @@
     "score": 2
   },
   "AB": {
-    "price": 30.78,
+    "price": 31.29,
     "score": 0
   },
   "AFL": {
@@ -36,8 +36,8 @@
     "score": 1
   },
   "PRU": {
-    "price": 107.65,
-    "score": 1
+    "price": 111.3,
+    "score": 2
   },
   "ERIE": {
     "price": 261.39,
@@ -68,16 +68,16 @@
     "score": 0
   },
   "PFE": {
-    "price": 25.79,
-    "score": 1
+    "price": 26.71,
+    "score": 2
   },
   "CVS": {
-    "price": 79.01,
-    "score": 0
+    "price": 80.43,
+    "score": 1
   },
   "FMS": {
-    "price": 20.83,
-    "score": 0
+    "price": 21.64,
+    "score": 1
   },
   "PG": {
     "price": 161.57,
@@ -96,8 +96,8 @@
     "score": 2
   },
   "KHC": {
-    "price": 23.49,
-    "score": 1
+    "price": 24.57,
+    "score": 3
   },
   "CLX": {
     "price": 88.0,
@@ -124,15 +124,15 @@
     "score": 4
   },
   "KR": {
-    "price": 68.76,
+    "price": 69.17,
     "score": 4
   },
   "GPC": {
-    "price": 115.2,
-    "score": 0
+    "price": 119.51,
+    "score": 1
   },
   "SYY": {
-    "price": 78.66,
+    "price": 78.58,
     "score": 1
   },
   "ITW": {
@@ -172,19 +172,19 @@
     "score": 4
   },
   "CBT": {
-    "price": 62.47,
+    "price": 63.22,
     "score": 0
   },
   "MCD": {
-    "price": 282.6,
-    "score": 3
+    "price": 287.03,
+    "score": 4
   },
   "LEVI": {
     "price": 24.69,
     "score": 4
   },
   "QSR": {
-    "price": 78.68,
+    "price": 80.37,
     "score": 4
   },
   "TXN": {
@@ -200,7 +200,7 @@
     "score": 4
   },
   "FIS": {
-    "price": 24.19,
+    "price": 25.01,
     "score": 0
   },
   "CVX": {
@@ -228,7 +228,7 @@
     "score": 4
   },
   "PNC": {
-    "price": 199.09,
+    "price": 203.0,
     "score": 0
   },
   "CATY": {
@@ -240,7 +240,7 @@
     "score": 0
   },
   "CFG": {
-    "price": 54.71,
+    "price": 55.92,
     "score": 0
   },
   "STT": {
@@ -248,35 +248,35 @@
     "score": 2
   },
   "WFC": {
-    "price": 78.4,
+    "price": 79.84,
     "score": 0
   },
   "BAC": {
-    "price": 46.56,
+    "price": 47.45,
     "score": 0
   },
   "C": {
-    "price": 110.44,
+    "price": 112.22,
     "score": 1
   },
   "EPD": {
-    "price": 36.99,
-    "score": 3
+    "price": 38.17,
+    "score": 4
   },
   "ET": {
-    "price": 19.05,
-    "score": 1
+    "price": 19.63,
+    "score": 3
   },
   "CQP": {
-    "price": 60.6,
-    "score": 1
+    "price": 61.98,
+    "score": 2
   },
   "VZ": {
-    "price": 50.11,
+    "price": 51.29,
     "score": 4
   },
   "CMCSA": {
-    "price": 26.62,
+    "price": 27.36,
     "score": 4
   },
   "NEE": {
@@ -284,24 +284,24 @@
     "score": 3
   },
   "DUK": {
-    "price": 125.48,
-    "score": 3
+    "price": 129.14,
+    "score": 4
   },
   "SO": {
-    "price": 91.78,
-    "score": 3
+    "price": 94.38,
+    "score": 4
   },
   "AEE": {
-    "price": 106.72,
-    "score": 2
+    "price": 109.73,
+    "score": 3
   },
   "AWK": {
-    "price": 153.86,
+    "price": 153.79,
     "score": 4
   },
   "XYL": {
-    "price": 94.58,
-    "score": 0
+    "price": 98.51,
+    "score": 1
   },
   "WEC": {
     "price": 116.07,
@@ -312,44 +312,44 @@
     "score": 4
   },
   "CNP": {
-    "price": 39.77,
-    "score": 2
+    "price": 40.84,
+    "score": 3
   },
   "SRE": {
-    "price": 78.0,
+    "price": 79.34,
     "score": 0
   },
   "SWKS": {
-    "price": 81.02,
-    "score": 3
+    "price": 78.44,
+    "score": 2
   },
   "NKE": {
-    "price": 31.75,
+    "price": 33.29,
     "score": 0
   },
   "GM": {
-    "price": 85.1,
+    "price": 91.67,
     "score": 4
   },
   "F": {
-    "price": 11.86,
-    "score": 0
+    "price": 12.75,
+    "score": 3
   },
   "VFC": {
-    "price": 18.26,
+    "price": 17.83,
     "score": 3
   },
   "FMC": {
-    "price": 4.07,
+    "price": 3.39,
     "score": 0
   },
   "WD": {
-    "price": 47.52,
+    "price": 48.91,
     "score": 3
   },
   "IFF": {
-    "price": 79.3,
-    "score": 2
+    "price": 78.81,
+    "score": 1
   },
   "GFI": {
     "price": 32.92,
@@ -408,7 +408,7 @@
     "score": 2
   },
   "PPG": {
-    "price": 115.92,
+    "price": 116.98,
     "score": 3
   },
   "RPM": {
@@ -416,28 +416,28 @@
     "score": 1
   },
   "FRT": {
-    "price": 108.85,
+    "price": 110.4,
     "score": 1
   },
   "NNN": {
-    "price": 39.98,
-    "score": 0
+    "price": 41.67,
+    "score": 2
   },
   "O": {
-    "price": 58.14,
-    "score": 2
+    "price": 59.93,
+    "score": 4
   },
   "WPC": {
-    "price": 63.69,
-    "score": 0
-  },
-  "EPR": {
-    "price": 58.41,
+    "price": 66.32,
     "score": 3
   },
+  "EPR": {
+    "price": 60.78,
+    "score": 4
+  },
   "RHP": {
-    "price": 125.45,
-    "score": 2
+    "price": 128.87,
+    "score": 3
   },
   "VICI": {
     "price": 24.46,
@@ -448,23 +448,23 @@
     "score": 4
   },
   "STAG": {
-    "price": 36.22,
-    "score": 1
+    "price": 37.91,
+    "score": 4
   },
   "HASI": {
-    "price": 36.38,
-    "score": 1
+    "price": 37.46,
+    "score": 2
   },
   "MAIN": {
-    "price": 57.45,
+    "price": 59.56,
     "score": 4
   },
   "ARCC": {
-    "price": 17.92,
-    "score": 1
+    "price": 18.29,
+    "score": 2
   },
   "BEN": {
-    "price": 31.12,
+    "price": 31.39,
     "score": 2
   },
   "PR": {
@@ -484,7 +484,7 @@
     "score": 3
   },
   "IBM": {
-    "price": 276.58,
+    "price": 284.53,
     "score": 4
   },
   "NSC": {
@@ -492,27 +492,27 @@
     "score": 4
   },
   "DTM": {
-    "price": 121.59,
-    "score": 2
+    "price": 127.8,
+    "score": 3
   },
   "TRP": {
-    "price": 66.57,
+    "price": 68.9,
     "score": 4
   },
   "DLR": {
-    "price": 172.85,
+    "price": 174.65,
     "score": 2
   },
   "CCEP": {
-    "price": 116.08,
+    "price": 116.32,
     "score": 4
   },
   "KRP": {
-    "price": 13.07,
+    "price": 13.48,
     "score": 1
   },
   "TIGO": {
-    "price": 86.41,
+    "price": 88.57,
     "score": 4
   },
   "NVS": {
@@ -532,19 +532,19 @@
     "score": 4
   },
   "CUBE": {
-    "price": 43.26,
-    "score": 3
+    "price": 44.32,
+    "score": 4
   },
   "EXR": {
-    "price": 155.89,
+    "price": 159.13,
     "score": 4
   },
   "BKR": {
-    "price": 47.2,
+    "price": 48.82,
     "score": 0
   },
   "EXC": {
-    "price": 43.43,
-    "score": 0
+    "price": 44.05,
+    "score": 2
   }
 }
