@@ -25457,5 +25457,12 @@
       "GEV": "ma20_50",
       "CHRD": "ma20_only"
     }
+  },
+  {
+    "week": "Week of Dec 28 2026",
+    "date": "2026-12-28",
+    "tiers": {
+      "APO": "ma20_50"
+    }
   }
 ]

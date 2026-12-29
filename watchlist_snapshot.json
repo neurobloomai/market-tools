@@ -30,7 +30,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.36",
+        "0.357",
         "\u2264 0.20"
       ],
       [
@@ -46,7 +46,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.237",
+        "0.235",
         "\u2264 0.20"
       ]
     ],
@@ -88,7 +88,7 @@
       ],
       [
         "P/E",
-        "252.0x",
+        "251.2x",
         "\u2264 100x"
       ]
     ],
@@ -121,7 +121,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.227",
+        "0.216",
         "\u2264 0.20"
       ]
     ],
@@ -158,7 +158,7 @@
       ],
       [
         "FCF Yield",
-        "-3.5%",
+        "-3.3%",
         "> 0%"
       ]
     ],
@@ -190,7 +190,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.338",
+        "0.337",
         "\u2264 0.20"
       ],
       [
@@ -216,7 +216,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.293",
+        "0.285",
         "\u2264 0.20"
       ]
     ],
@@ -227,7 +227,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.334",
+        "0.333",
         "\u2264 0.20"
       ],
       [
@@ -243,7 +243,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.317",
+        "0.314",
         "\u2264 0.20"
       ],
       [
@@ -259,7 +259,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.268",
+        "0.266",
         "\u2264 0.20"
       ]
     ],
@@ -296,7 +296,7 @@
       ],
       [
         "P/E",
-        "153.7x",
+        "156.4x",
         "\u2264 100x"
       ]
     ],
@@ -408,7 +408,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.279",
+        "0.276",
         "\u2264 0.20"
       ]
     ],
@@ -419,7 +419,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.301",
+        "0.295",
         "\u2264 0.20"
       ]
     ],
@@ -441,7 +441,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.235",
+        "0.228",
         "\u2264 0.20"
       ]
     ],
@@ -463,7 +463,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.244",
+        "0.25",
         "\u2264 0.20"
       ]
     ],
@@ -474,7 +474,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.237",
+        "0.235",
         "\u2264 0.20"
       ]
     ],
@@ -485,7 +485,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.35",
+        "0.34",
         "\u2264 0.20"
       ],
       [
@@ -532,7 +532,7 @@
       ],
       [
         "FCF Yield",
-        "-40.7%",
+        "-44.8%",
         "> 0%"
       ]
     ],
@@ -558,7 +558,7 @@
       ],
       [
         "FCF Yield",
-        "-0.8%",
+        "-0.9%",
         "> 0%"
       ]
     ],
@@ -633,7 +633,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.737",
+        "0.736",
         "\u2264 0.20"
       ],
       [
@@ -654,7 +654,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.306",
+        "0.297",
         "\u2264 0.20"
       ]
     ],
@@ -665,7 +665,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.208",
+        "0.202",
         "\u2264 0.20"
       ],
       [
@@ -675,7 +675,7 @@
       ],
       [
         "FCF Yield",
-        "-17.5%",
+        "-17.0%",
         "> 0%"
       ]
     ],
@@ -686,7 +686,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.409",
+        "0.41",
         "\u2264 0.20"
       ],
       [
@@ -717,7 +717,7 @@
       ],
       [
         "P/E",
-        "200.5x",
+        "212.4x",
         "\u2264 100x"
       ]
     ],
@@ -728,7 +728,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.332",
+        "0.33",
         "\u2264 0.20"
       ]
     ],
@@ -739,7 +739,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.441",
+        "0.461",
         "\u2264 0.20"
       ],
       [
@@ -809,7 +809,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.285",
+        "0.279",
         "\u2264 0.20"
       ],
       [
@@ -825,7 +825,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.237",
+        "0.228",
         "\u2264 0.20"
       ]
     ],
@@ -836,7 +836,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.615",
+        "0.452",
         "\u2264 0.20"
       ],
       [
@@ -857,7 +857,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.678",
+        "0.65",
         "\u2264 0.20"
       ],
       [
@@ -899,7 +899,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.222",
+        "0.219",
         "\u2264 0.20"
       ],
       [
@@ -936,7 +936,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.293",
+        "0.294",
         "\u2264 0.20"
       ]
     ],
@@ -1000,7 +1000,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.419",
+        "0.412",
         "\u2264 0.20"
       ],
       [
@@ -1016,12 +1016,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.388",
+        "0.383",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-12.3%",
+        "-12.0%",
         "> 0%"
       ]
     ],
@@ -1032,7 +1032,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.407",
+        "0.401",
         "\u2264 0.20"
       ],
       [
@@ -1048,12 +1048,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.378",
+        "0.372",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-5.2%",
+        "-5.1%",
         "> 0%"
       ]
     ],
@@ -1064,12 +1064,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.412",
+        "0.405",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-8.5%",
+        "-8.3%",
         "> 0%"
       ]
     ],
@@ -1080,12 +1080,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.473",
+        "0.466",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-16.7%",
+        "-16.2%",
         "> 0%"
       ]
     ],
@@ -1096,7 +1096,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.249",
+        "0.25",
         "\u2264 0.20"
       ]
     ],
@@ -1107,7 +1107,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.449",
+        "0.446",
         "\u2264 0.20"
       ]
     ],
@@ -1134,7 +1134,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.288",
+        "0.281",
         "\u2264 0.20"
       ]
     ],
@@ -1145,7 +1145,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.501",
+        "0.496",
         "\u2264 0.20"
       ],
       [
@@ -1166,7 +1166,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.354",
+        "0.337",
         "\u2264 0.20"
       ],
       [
@@ -1192,7 +1192,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.315",
+        "0.302",
         "\u2264 0.20"
       ]
     ],
@@ -1203,7 +1203,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.294",
+        "0.289",
         "\u2264 0.20"
       ]
     ],
@@ -1214,7 +1214,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.286",
+        "0.285",
         "\u2264 0.20"
       ]
     ],
@@ -1267,7 +1267,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.542",
+        "0.532",
         "\u2264 0.20"
       ],
       [
@@ -1287,7 +1287,7 @@
       ],
       [
         "FCF Yield",
-        "-8.6%",
+        "-8.3%",
         "> 0%"
       ]
     ],
@@ -1309,7 +1309,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.54",
+        "0.53",
         "\u2264 0.20"
       ]
     ],
@@ -1358,7 +1358,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.31",
+        "0.303",
         "\u2264 0.20"
       ]
     ],
@@ -1428,7 +1428,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.342",
+        "0.337",
         "\u2264 0.20"
       ],
       [
@@ -1486,7 +1486,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.219",
+        "0.215",
         "\u2264 0.20"
       ],
       [
@@ -1512,7 +1512,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.285",
+        "0.277",
         "\u2264 0.20"
       ]
     ],
@@ -1523,7 +1523,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.459",
+        "0.453",
         "\u2264 0.20"
       ]
     ],
@@ -1582,7 +1582,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.368",
+        "0.373",
         "\u2264 0.20"
       ],
       [
@@ -1635,7 +1635,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.262",
+        "0.251",
         "\u2264 0.20"
       ]
     ],
@@ -1657,7 +1657,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.307",
+        "0.311",
         "\u2264 0.20"
       ]
     ],
@@ -1668,12 +1668,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.281",
+        "0.302",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-4.7%",
+        "-5.1%",
         "> 0%"
       ]
     ],
@@ -1684,7 +1684,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.485",
+        "0.488",
         "\u2264 0.20"
       ]
     ],
@@ -1695,7 +1695,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.233",
+        "0.229",
         "\u2264 0.20"
       ],
       [
@@ -1733,12 +1733,12 @@
     "fails": [
       [
         "Debt/EV",
-        "1.008",
+        "1.022",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-225.9%",
+        "-244.7%",
         "> 0%"
       ]
     ],
@@ -1808,7 +1808,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.301",
+        "0.275",
         "\u2264 0.20"
       ],
       [
@@ -1839,7 +1839,7 @@
       ],
       [
         "FCF Yield",
-        "-2.9%",
+        "-3.3%",
         "> 0%"
       ]
     ],
@@ -1850,7 +1850,7 @@
     "fails": [
       [
         "FCF Yield",
-        "-1.8%",
+        "-2.0%",
         "> 0%"
       ]
     ],
@@ -1945,7 +1945,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.43",
+        "0.429",
         "\u2264 0.20"
       ],
       [
@@ -1961,7 +1961,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.231",
+        "0.232",
         "\u2264 0.20"
       ],
       [
@@ -1987,7 +1987,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.461",
+        "0.451",
         "\u2264 0.20"
       ],
       [
@@ -2003,7 +2003,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.211",
+        "0.209",
         "\u2264 0.20"
       ],
       [
@@ -2045,7 +2045,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.388",
+        "0.371",
         "\u2264 0.20"
       ],
       [
@@ -2055,7 +2055,7 @@
       ],
       [
         "FCF Yield",
-        "-47.7%",
+        "-44.9%",
         "> 0%"
       ]
     ],
@@ -2066,7 +2066,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.481",
+        "0.474",
         "\u2264 0.20"
       ],
       [
@@ -2097,7 +2097,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.398",
+        "0.393",
         "\u2264 0.20"
       ],
       [
@@ -2118,7 +2118,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.328",
+        "0.322",
         "\u2264 0.20"
       ]
     ],
@@ -2160,12 +2160,12 @@
       ],
       [
         "FCF Yield",
-        "-3.6%",
+        "-3.8%",
         "> 0%"
       ],
       [
         "P/E",
-        "317.4x",
+        "304.3x",
         "\u2264 100x"
       ]
     ],
@@ -2191,7 +2191,7 @@
       ],
       [
         "P/E",
-        "173.6x",
+        "153.0x",
         "\u2264 100x"
       ]
     ],
@@ -2228,12 +2228,12 @@
       ],
       [
         "FCF Yield",
-        "-2.4%",
+        "-2.6%",
         "> 0%"
       ],
       [
         "P/E",
-        "871.8x",
+        "820.2x",
         "\u2264 100x"
       ]
     ],
@@ -2259,7 +2259,7 @@
       ],
       [
         "FCF Yield",
-        "-6.8%",
+        "-6.7%",
         "> 0%"
       ]
     ],
@@ -2297,7 +2297,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.26",
+        "0.256",
         "\u2264 0.20"
       ]
     ],
@@ -2308,7 +2308,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.221",
+        "0.225",
         "\u2264 0.20"
       ],
       [
@@ -2324,7 +2324,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.413",
+        "0.401",
         "\u2264 0.20"
       ]
     ],
@@ -2335,7 +2335,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.206",
+        "0.201",
         "\u2264 0.20"
       ]
     ],
@@ -2346,7 +2346,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.277",
+        "0.271",
         "\u2264 0.20"
       ]
     ],
@@ -2389,7 +2389,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.26",
+        "0.265",
         "\u2264 0.20"
       ],
       [
@@ -2415,7 +2415,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.47",
+        "0.456",
         "\u2264 0.20"
       ],
       [
@@ -2431,7 +2431,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.212",
+        "0.22",
         "\u2264 0.20"
       ],
       [
@@ -2468,7 +2468,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.202",
+        "0.22",
         "\u2264 0.20"
       ]
     ],
@@ -2506,7 +2506,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.322",
+        "0.31",
         "\u2264 0.20"
       ]
     ],
@@ -2528,7 +2528,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.401",
+        "0.391",
         "\u2264 0.20"
       ]
     ],
@@ -2566,7 +2566,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.345",
+        "0.344",
         "\u2264 0.20"
       ],
       [
@@ -2582,12 +2582,12 @@
     "fails": [
       [
         "Debt/EV",
-        "0.306",
+        "0.292",
         "\u2264 0.20"
       ],
       [
         "FCF Yield",
-        "-5.1%",
+        "-4.8%",
         "> 0%"
       ]
     ],
@@ -2598,7 +2598,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.23",
+        "0.229",
         "\u2264 0.20"
       ],
       [
@@ -2636,7 +2636,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.299",
+        "0.295",
         "\u2264 0.20"
       ],
       [
@@ -2768,7 +2768,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.465",
+        "0.464",
         "\u2264 0.20"
       ],
       [
@@ -2795,7 +2795,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.225",
+        "0.221",
         "\u2264 0.20"
       ]
     ],
@@ -2806,7 +2806,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.222",
+        "0.22",
         "\u2264 0.20"
       ]
     ],
@@ -2817,7 +2817,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.307",
+        "0.311",
         "\u2264 0.20"
       ]
     ],
@@ -2828,7 +2828,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.528",
+        "0.518",
         "\u2264 0.20"
       ]
     ],
@@ -2839,7 +2839,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.32",
+        "0.314",
         "\u2264 0.20"
       ]
     ],
@@ -2849,9 +2849,9 @@
   "FER": {
     "fails": [
       [
-        "Debt/EV",
-        "0.204",
-        "\u2264 0.20"
+        "Passes all filters",
+        "\u2014",
+        "\u2014"
       ]
     ],
     "note": "Ferrovial N.V. \u2014 European infrastructure, redomiciled Spain -> Netherlands, listed NYSE 2023; user explicitly flagged moat uncertainty, checked directly rather than guessing -- it's a genuine mixed case, not a clean yes or no. Real, strong moat in the concessions arm (Cintra): long-duration (50-99yr) toll-road concessions with government-granted exclusivity -- 407 ETR (Toronto), NTE/LBJ managed lanes (Texas), I-77/I-66 (Virginia/NC) -- plus a ~25% stake in Heathrow Airport, both genuinely hard-to-replicate monopoly infrastructure. Much weaker moat in the construction arm (Budimex/Poland, Webber/US) -- that's competitive-bid construction, no real moat, just execution; GrossM 87.1% almost certainly a yfinance revenue-recognition artifact for a concession-heavy infrastructure operator (not believable for a business that's also a commodity construction contractor, same caution category as the REIT/MLP wrong-lens cases elsewhere in this framework) -- OM 10.4% and NM 6.1% are the more trustworthy numbers; single blocker, genuinely hairline -- D/EV 0.213, just 0.013 over the 0.20 ceiling, and plausibly structural rather than a real quality signal given how much of the balance sheet is project debt against stable, often inflation-linked toll revenue (same structural-leverage read as AMT/SPG below); ROE 11.6% \u2713 clears independently (ROA 2.6% low, capital-intensity, doesn't matter since ROE already passes); grade B; $42.4B market cap; fwdPE 43.8x (rich); -8.2% vs 200d MA; gate to UNIVERSE: D/EV crossing below 0.20, though whether that's even the right bar for a concession-heavy infra operator is itself unresolved; added WATCHLIST 2026-11-04",
@@ -2861,7 +2861,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.288",
+        "0.286",
         "\u2264 0.20"
       ]
     ],
@@ -2872,7 +2872,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.298",
+        "0.304",
         "\u2264 0.20"
       ]
     ],
@@ -2916,12 +2916,12 @@
     "fails": [
       [
         "FCF Yield",
-        "-3.0%",
+        "-2.9%",
         "> 0%"
       ]
     ],
     "note": "FTAI Aviation \u2014 CFM56 engine platform (powers 737/A320, largest narrowbody fleet in the world); buys used engines, refurbishes modules, leases/sells back to airlines at discount to OEM \u2014 toll booth on aviation, not the airline itself; OM 22.5%, NM 18.9%, ROA 11.3%, RevG 65.5%, fwd PE 18.5x; FCF -$320M \u2717 (main blocker \u2014 growth capex consuming cash or structural, unclear); D/EV 0.132 manageable (D/E 809 is buyback-distorted equity, not leverage deterioration); infrastructure segment separation adds complexity; Hindenburg short report (2024) raised accounting concerns \u2014 not fully resolved; down -34% from highs; gate: FCF turning positive + infrastructure separation complete + short report overhang cleared; Buffett/Munger would disapprove (aviation industry) \u2014 but this is the toll booth, not the airline; auto-promoted 2026-07-31 [grade A+, 1/4 MA]; blocking: FCF Yield -3.3%; auto-demoted from UNIVERSE 2026-10-24 [grade A] \u2014 was grade A+, now A",
-    "grade": "A"
+    "grade": "A+"
   },
   "IBOC": {
     "fails": [
@@ -2938,7 +2938,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.254",
+        "0.244",
         "\u2264 0.20"
       ]
     ],
@@ -2960,7 +2960,7 @@
     "fails": [
       [
         "Debt/EV",
-        "0.213",
+        "0.203",
         "\u2264 0.20"
       ]
     ],
